@@ -29,7 +29,7 @@ site.js                                 Shared behaviour (header scroll, mobile 
 about.html  contact.html                Brand + contact
 destinations.html                       Destination grid + Featured Journeys
 ways-to-travel.html                     The six ways to travel
-travel-resources.html                   Pre-trip guides + FAQ
+faqs.html                               Pre-trip guides + FAQs
 
 # Destination detail pages
 everest.html  annapurna.html  langtang.html  manaslu.html

@@ -105,64 +105,17 @@
   .enquiry { position: static; }
 }
 
-/* ---- Itinerary ---- */
-.itinerary { background: var(--cream); padding: clamp(4rem, 8vh, 7rem) 0; }
-.itinerary__head { margin-bottom: clamp(2rem, 4vh, 3rem); max-width: 50ch; }
-.itinerary__head .kicker { margin-bottom: 0.875rem; }
-.itinerary__head h2 {
-  font-weight: 700;
-  font-size: clamp(1.875rem, 3vw, 3rem);
-  line-height: 1.05;
-  letter-spacing: -0.014em;
-  color: var(--green);
-}
-.day {
-  border-top: 1px solid rgba(1,54,49,0.14);
-}
-.day:last-child { border-bottom: 1px solid rgba(1,54,49,0.14); }
-.day summary {
-  list-style: none;
-  cursor: pointer;
-  display: flex;
-  align-items: baseline;
-  gap: clamp(1rem, 2.5vw, 2.5rem);
-  padding: 1.5rem 0;
-  transition: color 200ms;
-}
-.day summary::-webkit-details-marker { display: none; }
-.day summary:hover { color: var(--olive); }
-.day__num {
-  font-family: 'DM Mono', monospace;
-  font-size: 0.6875rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  color: var(--olive);
-  flex-shrink: 0;
-  width: 4.5rem;
-}
-.day__title {
-  font-weight: 600;
-  font-size: clamp(1.1875rem, 1.6vw, 1.5rem);
-  color: var(--green);
-  flex: 1;
-}
-.day__sign {
-  font-family: 'DM Mono', monospace;
-  font-size: 1.25rem;
-  color: var(--green);
-  flex-shrink: 0;
-  transition: transform 240ms var(--ease-out-quart);
-}
-.day[open] .day__sign { transform: rotate(45deg); }
-.day__body {
-  padding: 0 0 1.75rem calc(4.5rem + clamp(1rem, 2.5vw, 2.5rem));
-  max-width: 70ch;
-}
-.day__body p { font-size: 1.0625rem; line-height: 1.7; color: #3a3c37; }
-@media (max-width: 560px) {
-  .day__body { padding-left: 0; }
-  .day__num { width: auto; }
-}
+/* ---- How we travel slowly (principles band) ---- */
+.slowways { background: var(--green); color: #fff; padding: clamp(4.5rem, 9vh, 7.5rem) 0; }
+.slowways__head { max-width: 56ch; margin-bottom: clamp(2.5rem, 5vh, 3.75rem); }
+.slowways__head .kicker { color: var(--gold); margin-bottom: 0.875rem; }
+.slowways__head h2 { font-weight: 700; font-size: clamp(1.875rem, 3vw, 3rem); line-height: 1.05; letter-spacing: -0.02em; color: #fff; text-wrap: balance; }
+.slowways__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(2rem, 4vw, 3.5rem) clamp(2.5rem, 5vw, 5rem); }
+.principle { padding-top: 1.5rem; border-top: 1px solid rgba(254,237,167,0.22); }
+.principle__mark { display: block; font-family: 'DM Mono', monospace; font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.18em; color: var(--gold); margin-bottom: 1rem; }
+.principle__title { font-weight: 600; font-size: clamp(1.375rem, 1.9vw, 1.75rem); line-height: 1.16; letter-spacing: -0.012em; color: #fff; margin-bottom: 0.7rem; text-wrap: balance; }
+.principle__body { font-size: 1.0625rem; line-height: 1.68; color: rgba(255,255,255,0.78); max-width: 48ch; }
+@media (max-width: 720px) { .slowways__grid { grid-template-columns: 1fr; gap: 0; } }
 
 /* ---- Gallery ---- */
 .gallery { padding: clamp(4rem, 8vh, 7rem) 0; }
@@ -217,6 +170,7 @@
   <a href="index.html">Home</a>
   <a href="destinations.html">Destinations</a>
   <a href="ways-to-travel.html">Ways to Travel</a>
+  <a href="faqs.html">FAQs</a>
   <a href="about.html">About</a>
   <a href="contact.html">Contact</a>
 </nav>
@@ -230,6 +184,7 @@
     <a href="index.html">Home</a>
     <a href="destinations.html">Destinations</a>
     <a href="ways-to-travel.html">Ways to Travel</a>
+    <a href="faqs.html">FAQs</a>
     <a href="about.html">About</a>
     <a href="contact.html">Contact</a>
   </nav>
@@ -293,29 +248,34 @@
 </section>
 
 <!-- SLOW WAYS -->
-<section class="itinerary">
+<section class="slowways">
   <div class="container">
-    <div class="itinerary__head reveal">
+    <div class="slowways__head reveal">
       <span class="kicker">Travel Slow</span>
       <h2>How to travel here slowly.</h2>
     </div>
-
-    <details class="day" open>
-      <summary><span class="day__num">Settle by Phoksundo</span><span class="day__sign">+</span></summary>
-      <div class="day__body"><p>Base in Ringmo for several days, walking the turquoise shoreline, visiting the Bon gompa and letting the high desert light change the lake hour by hour.</p></div>
-    </details>
-    <details class="day">
-      <summary><span class="day__num">Days in Dho Tarap</span><span class="day__sign">+</span></summary>
-      <div class="day__body"><p>Stay long enough in the Tarap Valley to share meals, watch the barley harvest and sit through a monastery ritual rather than passing through in an afternoon.</p></div>
-    </details>
-    <details class="day">
-      <summary><span class="day__num">Walk village to village in Limi</span><span class="day__sign">+</span></summary>
-      <div class="day__body"><p>In Humla's Limi Valley, move slowly between Halji, Til and Jang — three ancient Tibetan settlements — on foot and on local time near the Tibetan border.</p></div>
-    </details>
-    <details class="day">
-      <summary><span class="day__num">Linger at Rara Lake</span><span class="day__sign">+</span></summary>
-      <div class="day__body"><p>Camp a few unhurried nights inside Rara National Park, circling the lake on foot, birdwatching the pine forest and watching the water shift from steel to deep blue.</p></div>
-    </details>
+    <div class="slowways__grid">
+      <article class="principle reveal-fade">
+        <span class="principle__mark">01</span>
+        <h3 class="principle__title">Settle by Phoksundo</h3>
+        <p class="principle__body">Base in Ringmo for several days, walking the turquoise shoreline, visiting the Bon gompa and letting the high desert light change the lake hour by hour.</p>
+      </article>
+      <article class="principle reveal-fade">
+        <span class="principle__mark">02</span>
+        <h3 class="principle__title">Days in Dho Tarap</h3>
+        <p class="principle__body">Stay long enough in the Tarap Valley to share meals, watch the barley harvest and sit through a monastery ritual rather than passing through in an afternoon.</p>
+      </article>
+      <article class="principle reveal-fade">
+        <span class="principle__mark">03</span>
+        <h3 class="principle__title">Walk village to village in Limi</h3>
+        <p class="principle__body">In Humla's Limi Valley, move slowly between Halji, Til and Jang — three ancient Tibetan settlements — on foot and on local time near the Tibetan border.</p>
+      </article>
+      <article class="principle reveal-fade">
+        <span class="principle__mark">04</span>
+        <h3 class="principle__title">Linger at Rara Lake</h3>
+        <p class="principle__body">Camp a few unhurried nights inside Rara National Park, circling the lake on foot, birdwatching the pine forest and watching the water shift from steel to deep blue.</p>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -380,19 +340,19 @@
     <div>
       <span class="footer-col-head">Ways to Travel</span>
       <ul class="footer-links">
-        <li><a href="ways-to-travel.html">Treks</a></li>
-        <li><a href="ways-to-travel.html">Culture</a></li>
-        <li><a href="ways-to-travel.html">Experiences</a></li>
-        <li><a href="ways-to-travel.html">City Tours</a></li>
-        <li><a href="ways-to-travel.html">Wildlife</a></li>
-        <li><a href="ways-to-travel.html">Wellness Retreat</a></li>
+        <li><a href="treks.html">Treks</a></li>
+        <li><a href="culture.html">Culture</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="city-tours.html">City Tours</a></li>
+        <li><a href="wildlife.html">Wildlife</a></li>
+        <li><a href="wellness-retreat.html">Wellness Retreat</a></li>
       </ul>
     </div>
     <div>
       <span class="footer-col-head">Quick Links</span>
       <ul class="footer-links">
         <li><a href="destinations.html">Destinations</a></li>
-        <li><a href="travel-resources.html">Travel Resources</a></li>
+        <li><a href="faqs.html">FAQs</a></li>
         <li><a href="about.html">About Us</a></li>
         <li><a href="contact.html">Contact Us</a></li>
         <li><a href="https://pangolinjourneys.com/privacy-policy/">Privacy Policy</a></li>
