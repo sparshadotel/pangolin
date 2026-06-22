@@ -99,13 +99,23 @@
 <body>
 
 <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
-  <button class="mobile-nav__close" id="mobile-nav-close" aria-label="Close menu">&#x2715;</button>
-  <a href="index.html">Home</a>
-  <a href="destinations.html">Destinations</a>
-  <a href="ways-to-travel.html">Ways to Travel</a>
-  <a href="faqs.html">FAQs</a>
-  <a href="about.html">About</a>
-  <a href="contact.html">Contact</a>
+  <div class="mobile-nav__bar">
+    <a href="index.html" class="mobile-nav__logo" aria-label="Pangolin Journeys — Home"><img src="https://pangolinjourneys.com/wp-content/uploads/2026/05/Pangolin-Journeys-Header-Logo-04-e1779293095460.png" alt="Pangolin Journeys" width="150" height="38"></a>
+    <button class="mobile-nav__close" id="mobile-nav-close" aria-label="Close menu"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M5 5l12 12M17 5L5 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+  </div>
+  <ul class="mobile-nav__list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="destinations.html">Destinations</a></li>
+    <li><a href="ways-to-travel.html" aria-current="page">Ways to Travel</a></li>
+    <li><a href="faqs.html">FAQs</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="mobile-nav__foot">
+    <span class="mobile-nav__foot-label">Get in touch</span>
+    <a href="mailto:info@pangolinjourneys.com">info@pangolinjourneys.com</a>
+    <a href="tel:+9779849227573">+977 9849227573</a>
+  </div>
 </nav>
 
 <header class="site-header" id="site-header">

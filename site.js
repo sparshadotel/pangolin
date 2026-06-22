@@ -18,8 +18,8 @@
   const burger = document.getElementById('burger-btn');
   const close = document.getElementById('mobile-nav-close');
   if (!nav) return;
-  const open = () => { nav.classList.add('is-open'); nav.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; };
-  const shut = () => { nav.classList.remove('is-open'); nav.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; };
+  const open = () => { nav.classList.add('is-open'); document.body.classList.add('nav-open'); nav.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; };
+  const shut = () => { nav.classList.remove('is-open'); document.body.classList.remove('nav-open'); nav.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; };
   if (burger) burger.addEventListener('click', open);
   if (close)  close.addEventListener('click', shut);
   document.addEventListener('keydown', e => { if (e.key === 'Escape') shut(); });

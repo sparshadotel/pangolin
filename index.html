@@ -166,36 +166,101 @@ ul { list-style: none; }
 
 /* Mobile nav drawer */
 .mobile-nav {
-  display: none;
   position: fixed;
   inset: 0;
   z-index: 190;
-  background: var(--green);
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem clamp(1.5rem, 6vw, 2.75rem) clamp(2rem, 6vh, 3.25rem);
+  background:
+    radial-gradient(115% 55% at 50% 0%, rgba(2,77,70,0.6) 0%, rgba(1,54,49,0) 62%),
+    var(--green);
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0.985);
+  transition: opacity 200ms var(--ease-out-quart), transform 240ms var(--ease-out-expo), visibility 0s linear 240ms;
+}
+.mobile-nav.is-open {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+  transition: opacity 260ms var(--ease-out-expo), transform 320ms var(--ease-out-expo), visibility 0s;
+}
+.mobile-nav__bar { display: flex; align-items: center; justify-content: space-between; flex-shrink: 0; }
+.mobile-nav__logo { line-height: 0; }
+.mobile-nav__logo img { height: 34px; width: auto; }
+.mobile-nav__close {
+  width: 42px; height: 42px; margin-right: -9px;
+  display: grid; place-items: center;
+  color: var(--cream);
+  border-radius: 50%;
+  transition: background 200ms, transform 140ms var(--ease-out-quart);
+}
+.mobile-nav__close:active { transform: scale(0.9); }
+@media (hover: hover) and (pointer: fine) { .mobile-nav__close:hover { background: rgba(255,255,255,0.08); } }
+.mobile-nav__list {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: center;
-  gap: 2.5rem;
+  padding: clamp(1rem, 3vh, 2rem) 0;
 }
-.mobile-nav.is-open { display: flex; }
-.mobile-nav a {
+.mobile-nav__list li { border-top: 1px solid rgba(254,237,167,0.14); }
+.mobile-nav__list li:last-child { border-bottom: 1px solid rgba(254,237,167,0.14); }
+.mobile-nav__list a {
+  display: flex; align-items: center; gap: 0.85rem;
+  padding: clamp(0.72rem, 2.1vh, 1.15rem) 0.25rem;
   font-family: 'Cormorant Garamond', serif;
-  font-style: italic;
-  font-size: clamp(2.25rem, 5vw, 3.5rem);
-  font-weight: 600;
-  color: var(--gold);
-  letter-spacing: -0.01em;
+  font-style: italic; font-weight: 600;
+  font-size: clamp(1.875rem, 7.5vw, 2.6rem);
+  line-height: 1; letter-spacing: -0.012em;
+  color: var(--cream);
+  transition: color 200ms var(--ease-out-quart), transform 240ms var(--ease-out-quart);
 }
-.mobile-nav a:hover { color: #fff; }
-.mobile-nav__close {
-  position: absolute;
-  top: 1.375rem; right: clamp(1.5rem, 4vw, 4rem);
-  color: rgba(255,255,255,0.7);
-  font-size: 2rem;
-  line-height: 1;
-  transition: color 180ms, transform 140ms var(--ease-out-quart);
+.mobile-nav__list a[aria-current="page"] { color: var(--gold); }
+.mobile-nav__list a[aria-current="page"]::before {
+  content: ''; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--gold); flex-shrink: 0;
 }
-.mobile-nav__close:hover { color: #fff; }
-.mobile-nav__close:active { transform: scale(0.9); }
+.mobile-nav__list a:active { color: var(--gold); transform: translateX(5px); }
+@media (hover: hover) and (pointer: fine) { .mobile-nav__list a:hover { color: var(--gold); transform: translateX(5px); } }
+.mobile-nav__foot { flex-shrink: 0; display: flex; flex-direction: column; gap: 0.4rem; }
+.mobile-nav__foot-label {
+  font-family: 'DM Mono', monospace; font-size: 0.625rem; font-weight: 500;
+  letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold);
+  margin-bottom: 0.35rem;
+}
+.mobile-nav__foot a { font-size: 1.0625rem; color: rgba(255,255,255,0.72); transition: color 200ms; }
+.mobile-nav__foot a:active { color: #fff; }
+@media (hover: hover) and (pointer: fine) { .mobile-nav__foot a:hover { color: #fff; } }
+
+/* Header hides while the mobile menu is open (prevents burger/logo overlapping the overlay) */
+body.nav-open .site-header { opacity: 0; pointer-events: none; }
+
+/* Staggered entrance for the menu items */
+@media (prefers-reduced-motion: no-preference) {
+  .mobile-nav__list li, .mobile-nav__foot { opacity: 0; transform: translateY(14px); }
+  .mobile-nav.is-open .mobile-nav__list li,
+  .mobile-nav.is-open .mobile-nav__foot {
+    opacity: 1; transform: none;
+    transition: opacity 440ms var(--ease-out-expo), transform 440ms var(--ease-out-expo);
+  }
+  .mobile-nav.is-open .mobile-nav__list li:nth-child(1) { transition-delay: 70ms; }
+  .mobile-nav.is-open .mobile-nav__list li:nth-child(2) { transition-delay: 110ms; }
+  .mobile-nav.is-open .mobile-nav__list li:nth-child(3) { transition-delay: 150ms; }
+  .mobile-nav.is-open .mobile-nav__list li:nth-child(4) { transition-delay: 190ms; }
+  .mobile-nav.is-open .mobile-nav__list li:nth-child(5) { transition-delay: 230ms; }
+  .mobile-nav.is-open .mobile-nav__list li:nth-child(6) { transition-delay: 270ms; }
+  .mobile-nav.is-open .mobile-nav__foot { transition-delay: 320ms; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mobile-nav { transform: none; transition: opacity 120ms linear, visibility 0s linear 120ms; }
+  .mobile-nav.is-open { transition: opacity 120ms linear, visibility 0s; }
+}
 
 @media (max-width: 1024px) {
   .header-nav { display: none; }
@@ -727,13 +792,23 @@ ul { list-style: none; }
      MOBILE NAV OVERLAY
      ============================================= -->
 <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
-  <button class="mobile-nav__close" id="mobile-nav-close" aria-label="Close menu">&#x2715;</button>
-  <a href="index.html">Home</a>
-  <a href="destinations.html">Destinations</a>
-  <a href="ways-to-travel.html">Ways to Travel</a>
-  <a href="faqs.html">FAQs</a>
-  <a href="about.html">About</a>
-  <a href="contact.html">Contact</a>
+  <div class="mobile-nav__bar">
+    <a href="index.html" class="mobile-nav__logo" aria-label="Pangolin Journeys — Home"><img src="https://pangolinjourneys.com/wp-content/uploads/2026/05/Pangolin-Journeys-Header-Logo-04-e1779293095460.png" alt="Pangolin Journeys" width="150" height="38"></a>
+    <button class="mobile-nav__close" id="mobile-nav-close" aria-label="Close menu"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M5 5l12 12M17 5L5 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+  </div>
+  <ul class="mobile-nav__list">
+    <li><a href="index.html" aria-current="page">Home</a></li>
+    <li><a href="destinations.html">Destinations</a></li>
+    <li><a href="ways-to-travel.html">Ways to Travel</a></li>
+    <li><a href="faqs.html">FAQs</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="mobile-nav__foot">
+    <span class="mobile-nav__foot-label">Get in touch</span>
+    <a href="mailto:info@pangolinjourneys.com">info@pangolinjourneys.com</a>
+    <a href="tel:+9779849227573">+977 9849227573</a>
+  </div>
 </nav>
 
 <!-- =============================================
@@ -1180,8 +1255,8 @@ ul { list-style: none; }
   const nav = document.getElementById('mobile-nav');
   const burger = document.getElementById('burger-btn');
   const close = document.getElementById('mobile-nav-close');
-  const open = () => { nav.classList.add('is-open'); nav.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; };
-  const shut = () => { nav.classList.remove('is-open'); nav.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; };
+  const open = () => { nav.classList.add('is-open'); document.body.classList.add('nav-open'); nav.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; };
+  const shut = () => { nav.classList.remove('is-open'); document.body.classList.remove('nav-open'); nav.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; };
   if (burger) burger.addEventListener('click', open);
   if (close)  close.addEventListener('click', shut);
   document.addEventListener('keydown', e => { if (e.key === 'Escape') shut(); });
