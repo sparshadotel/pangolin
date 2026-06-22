@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Resources — Pangolin Journeys</title>
+<link rel="icon" href="https://pangolinjourneys.com/wp-content/uploads/2026/05/cropped-cropped-Pangolin-Journeys-Official-Small-03-e1779293490560-32x32.png" sizes="32x32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+/* ---- Guides ---- */
+.guides { background: var(--cream); padding: clamp(4rem, 9vh, 7.5rem) 0 clamp(2.5rem, 5vh, 4rem); }
+.guides__head { max-width: 52ch; margin-bottom: clamp(2.5rem, 5vh, 4rem); }
+.guides__head .kicker { margin-bottom: 0.875rem; }
+.guides__head h2 {
+  font-weight: 700;
+  font-size: clamp(1.875rem, 3vw, 3rem);
+  line-height: 1.05;
+  letter-spacing: -0.014em;
+  color: var(--green);
+}
+.guides__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: clamp(1.25rem, 2.5vw, 2rem);
+}
+.guide {
+  display: block;
+  background: #fff;
+  border: 1px solid rgba(1,54,49,0.1);
+  padding: clamp(1.5rem, 2.5vw, 2.25rem);
+  transition: transform 320ms var(--ease-out-quart), box-shadow 320ms var(--ease-out-quart);
+}
+.guide:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(1,54,49,0.1); }
+.guide__tag {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.5625rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--olive);
+  display: block;
+  margin-bottom: 1rem;
+}
+.guide h3 {
+  font-weight: 700;
+  font-size: clamp(1.375rem, 1.8vw, 1.625rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--green);
+  margin-bottom: 0.625rem;
+}
+.guide p {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: #3a3c37;
+  margin-bottom: 1.25rem;
+}
+.guide__link {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.625rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--green);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: gap 240ms var(--ease-out-quart);
+}
+.guide:hover .guide__link { gap: 0.9rem; }
+
+/* ---- FAQ ---- */
+.faq { padding: clamp(4rem, 8vh, 7rem) 0; }
+.faq__grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: start;
+}
+.faq__head .kicker { margin-bottom: 0.875rem; }
+.faq__head h2 {
+  font-weight: 700;
+  font-size: clamp(1.875rem, 2.75vw, 2.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.014em;
+  color: var(--green);
+  text-wrap: balance;
+}
+.faq__head p {
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: #3a3c37;
+  margin-top: 1rem;
+  max-width: 38ch;
+}
+.faq__head a { color: var(--green); border-bottom: 1.5px solid var(--green); padding-bottom: 1px; }
+.qa { border-top: 1px solid rgba(1,54,49,0.14); }
+.qa:last-child { border-bottom: 1px solid rgba(1,54,49,0.14); }
+.qa summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  align-items: baseline;
+  padding: 1.375rem 0;
+  font-weight: 600;
+  font-size: clamp(1.125rem, 1.5vw, 1.375rem);
+  color: var(--green);
+  transition: color 200ms;
+}
+.qa summary::-webkit-details-marker { display: none; }
+.qa summary:hover { color: var(--olive); }
+.qa__sign { font-family: 'DM Mono', monospace; font-size: 1.25rem; flex-shrink: 0; transition: transform 240ms var(--ease-out-quart); }
+.qa[open] .qa__sign { transform: rotate(45deg); }
+.qa__body { padding: 0 0 1.5rem; max-width: 64ch; }
+.qa__body p { font-size: 1.0625rem; line-height: 1.7; color: #3a3c37; }
+@media (max-width: 820px) { .faq__grid { grid-template-columns: 1fr; gap: 2rem; } }
+
+.cta-band { background: var(--green); color: #fff; text-align: center; padding: clamp(4.5rem, 9vh, 7rem) 0; }
+.cta-band .kicker { color: var(--gold); justify-content: center; display: flex; margin-bottom: 1rem; }
+.cta-band h2 { font-weight: 700; font-size: clamp(2rem, 3vw, 3.25rem); line-height: 1.05; letter-spacing: -0.012em; margin-bottom: 0.875rem; text-wrap: balance; }
+.cta-band p { font-style: italic; font-size: clamp(1.0625rem, 1.2vw, 1.2rem); color: rgba(255,255,255,0.68); margin-bottom: 2.25rem; }
+</style>
+</head>
+<body>
+
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+  <button class="mobile-nav__close" id="mobile-nav-close" aria-label="Close menu">&#x2715;</button>
+  <a href="index.html">Home</a>
+  <a href="destinations.html">Destinations</a>
+  <a href="ways-to-travel.html">Ways to Travel</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<header class="site-header" id="site-header">
+  <a href="index.html" class="header-logo" aria-label="Pangolin Journeys — Home">
+    <img class="logo-light" src="https://pangolinjourneys.com/wp-content/uploads/2026/05/Pangolin-Journeys-Header-Logo-03-e1779293275939.png" alt="Pangolin Journeys" width="160" height="40">
+    <img class="logo-dark" src="https://pangolinjourneys.com/wp-content/uploads/2026/05/Pangolin-Journeys-Header-Logo-04-e1779293095460.png" alt="Pangolin Journeys" width="160" height="40">
+  </a>
+  <nav class="header-nav" aria-label="Primary">
+    <a href="index.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="ways-to-travel.html">Ways to Travel</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button class="header-burger" aria-label="Open menu" id="burger-btn"><span></span><span></span><span></span></button>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="page-hero page-hero--image">
+  <img class="page-hero__bg"
+       src="https://images.unsplash.com/photo-1511215579272-6192432f83bc?auto=format&fit=crop&w=2560&q=80"
+       srcset="https://images.unsplash.com/photo-1511215579272-6192432f83bc?auto=format&fit=crop&w=1280&q=80 1280w,
+              https://images.unsplash.com/photo-1511215579272-6192432f83bc?auto=format&fit=crop&w=1920&q=80 1920w,
+              https://images.unsplash.com/photo-1511215579272-6192432f83bc?auto=format&fit=crop&w=2560&q=80 2560w,
+              https://images.unsplash.com/photo-1511215579272-6192432f83bc?auto=format&fit=crop&w=3840&q=80 3840w"
+       sizes="100vw"
+       alt="Namche Bazaar, the Sherpa town terraced into a Himalayan hillside, Khumbu, Nepal" loading="eager" fetchpriority="high">
+  <div class="page-hero__inner container">
+    <span class="kicker">Good to Know</span>
+    <h1>Travel resources.</h1>
+    <p>Everything you need to know, before you go and while you're on the trail — gathered from years of walking these valleys.</p>
+  </div>
+</section>
+
+<!-- GUIDES -->
+<section class="guides">
+  <div class="container">
+    <div class="guides__head reveal">
+      <span class="kicker">Before You Go</span>
+      <h2>The practical things, explained plainly.</h2>
+    </div>
+    <div class="guides__grid">
+      <a href="#" class="guide reveal-fade">
+        <span class="guide__tag">Paperwork</span>
+        <h3>Visas &amp; permits</h3>
+        <p>Tourist visas on arrival, TIMS cards, and the restricted-area permits some valleys require. We handle the trekking permits; here's what you sort yourself.</p>
+        <span class="guide__link">Read the guide &rarr;</span>
+      </a>
+      <a href="#" class="guide reveal-fade">
+        <span class="guide__tag">Health</span>
+        <h3>Altitude &amp; acclimatisation</h3>
+        <p>How we pace ascents, the signs to watch for, and why "slow is fast" above 3,000 metres. The single most important read before a high trek.</p>
+        <span class="guide__link">Read the guide &rarr;</span>
+      </a>
+      <a href="#" class="guide reveal-fade">
+        <span class="guide__tag">Timing</span>
+        <h3>When to travel</h3>
+        <p>Spring rhododendrons, the crisp clarity of autumn, monsoon greens, winter quiet. A month-by-month look at what each season gives — and costs.</p>
+        <span class="guide__link">Read the guide &rarr;</span>
+      </a>
+      <a href="#" class="guide reveal-fade">
+        <span class="guide__tag">Packing</span>
+        <h3>What to bring</h3>
+        <p>A real, tested kit list for trek, culture, and wildlife journeys — layered for the Himalaya, light enough to carry, nothing you won't use.</p>
+        <span class="guide__link">Read the guide &rarr;</span>
+      </a>
+      <a href="#" class="guide reveal-fade">
+        <span class="guide__tag">Ethics</span>
+        <h3>Responsible travel</h3>
+        <p>How we keep groups small, money local, and our footprint light — and how you can travel these places without wearing them down.</p>
+        <span class="guide__link">Read the guide &rarr;</span>
+      </a>
+      <a href="#" class="guide reveal-fade">
+        <span class="guide__tag">Money &amp; connectivity</span>
+        <h3>Cash, SIMs &amp; Wi-Fi</h3>
+        <p>Where ATMs run out, how much to carry on trek, getting a local SIM, and where the signal genuinely disappears (sometimes a gift).</p>
+        <span class="guide__link">Read the guide &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="container">
+    <div class="faq__grid">
+      <div class="faq__head reveal">
+        <span class="kicker">Questions</span>
+        <h2>The things people ask us most.</h2>
+        <p>Can't find it here? <a href="contact.html">Just ask</a> — a real person answers.</p>
+      </div>
+      <div class="faq__list">
+        <details class="qa" open>
+          <summary>Do I need to be very fit to trek with you?<span class="qa__sign">+</span></summary>
+          <div class="qa__body"><p>For most journeys, no — you need to be comfortable walking five to seven hours a day on uneven ground, and willing to go slow. We design itineraries around proper acclimatisation, not heroics. The harder, higher treks are clearly marked, and we'll tell you honestly if one isn't the right fit yet.</p></div>
+        </details>
+        <details class="qa">
+          <summary>Are your trips private or in groups?<span class="qa__sign">+</span></summary>
+          <div class="qa__body"><p>Both. Every journey can be run privately for you, your family, or your friends. We also run small scheduled departures — never more than eight people — for travellers who'd like company on the trail.</p></div>
+        </details>
+        <details class="qa">
+          <summary>How far in advance should I book?<span class="qa__sign">+</span></summary>
+          <div class="qa__body"><p>For the popular autumn and spring windows, two to four months gives the best choice of dates and the smoothest permit process. That said, we've put good trips together on shorter notice — get in touch and we'll tell you what's possible.</p></div>
+        </details>
+        <details class="qa">
+          <summary>Can you tailor an itinerary for me?<span class="qa__sign">+</span></summary>
+          <div class="qa__body"><p>That's the default, not the exception. Every journey on the site is a starting point. Tell us your pace, your interests, and how far off the map you want to be, and we'll shape something that fits.</p></div>
+        </details>
+        <details class="qa">
+          <summary>Is travel insurance required?<span class="qa__sign">+</span></summary>
+          <div class="qa__body"><p>Yes. We ask every traveller to carry insurance that covers high-altitude trekking and, crucially, helicopter evacuation. We're happy to point you toward providers other travellers have used.</p></div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="container">
+    <span class="kicker">Still Planning?</span>
+    <h2>We'll help you sort the details.</h2>
+    <p>From permits to packing, ask us anything — there's no such thing as too early.</p>
+    <a href="contact.html" class="btn btn--outline-cream">Ask a Question</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid container">
+    <div class="footer-brand">
+      <img src="https://pangolinjourneys.com/wp-content/uploads/2026/05/Pangolin-Journeys-Header-Logo-03-e1779293275939.png" alt="Pangolin Journeys" width="140" height="35" loading="lazy">
+      <p>Curated, nature-first trips for those who want to be in it, not just see it.<br>Nepal and beyond.</p>
+    </div>
+    <div>
+      <span class="footer-col-head">Ways to Travel</span>
+      <ul class="footer-links">
+        <li><a href="ways-to-travel.html">Treks</a></li>
+        <li><a href="ways-to-travel.html">Culture</a></li>
+        <li><a href="ways-to-travel.html">Experiences</a></li>
+        <li><a href="ways-to-travel.html">City Tours</a></li>
+        <li><a href="ways-to-travel.html">Wildlife</a></li>
+        <li><a href="ways-to-travel.html">Wellness Retreat</a></li>
+      </ul>
+    </div>
+    <div>
+      <span class="footer-col-head">Quick Links</span>
+      <ul class="footer-links">
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="travel-resources.html">Travel Resources</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="https://pangolinjourneys.com/privacy-policy/">Privacy Policy</a></li>
+      </ul>
+    </div>
+    <div>
+      <span class="footer-col-head">Contact</span>
+      <div class="footer-contact-item">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M7 1C4.79 1 3 2.79 3 5c0 3 4 8 4 8s4-5 4-8c0-2.21-1.79-4-4-4zm0 5.5A1.5 1.5 0 1 1 7 3.5a1.5 1.5 0 0 1 0 3z" fill="currentColor" opacity=".6"/></svg>
+        Chabahil, Kathmandu
+      </div>
+      <div class="footer-contact-item">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M2 2h3l1.5 3.5L5 7a9 9 0 0 0 2 2l1.5-1.5L12 9v3a1 1 0 0 1-1 1A10 10 0 0 1 1 3a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.2" opacity=".6"/></svg>
+        <span><a href="tel:+9779849227573">+977 9849227573</a></span>
+      </div>
+      <div class="footer-contact-item">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><rect x="1" y="3" width="12" height="8" rx="1" stroke="currentColor" stroke-width="1.2" opacity=".6"/><path d="M1 4l6 4 6-4" stroke="currentColor" stroke-width="1.2" opacity=".6"/></svg>
+        <span><a href="mailto:info@pangolinjourneys.com">info@pangolinjourneys.com</a></span>
+      </div>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/pangolinjourneys/" class="footer-social-link" aria-label="Instagram" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="https://wa.me/9779849227573" class="footer-social-link" aria-label="WhatsApp" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.965 9.965 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 8.5s.5 1 2 2.5S13.5 13 14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+        <a href="https://www.youtube.com/@pangolinjourneys" class="footer-social-link" aria-label="YouTube" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M10 9.5l5 2.5-5 2.5V9.5z" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom container">Copyright &copy; 2026 Pangolin Journeys</div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+# ── OS / editor cruft ──────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# ── Logs ───────────────────────────────────────────
+*.log
+npm-debug.log*
+
+# ── Node (if any tooling is added later) ───────────
+node_modules/
+
+# ── Claude Code machine-local settings ─────────────
+.claude/settings.local.json
+
+# ── Reference snapshot of the original WordPress site ─
+# Kept on disk for reference, not part of the rebuilt site.
+original.html
+
+# ── Scratch screenshots / scratch HTML ─────────────
+# The site uses remote imagery only — no local raster assets are committed.
+*.png
+*.jpg
+*.jpeg
+*.webp
+_shot*.html

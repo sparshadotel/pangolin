@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pangolin Journeys — Slow Travel. Nepal &amp; Beyond.</title>
+<link rel="icon" href="https://pangolinjourneys.com/wp-content/uploads/2026/05/cropped-cropped-Pangolin-Journeys-Official-Small-03-e1779293490560-32x32.png" sizes="32x32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ============================
+   Reset & Base
+   ============================ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.125rem;
+  color: #1B1D1A;
+  background: #fff;
+  overflow-x: hidden;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; border: none; background: none; font: inherit; }
+ul { list-style: none; }
+
+/* ============================
+   Design Tokens
+   ============================ */
+:root {
+  --green: #013631;
+  --green-hover: #024d46;
+  --gold: #FEEDA7;
+  --cream: #FBF8EE;
+  --ink: #1B1D1A;
+  --white: #fff;
+  --olive: #465B2D;
+
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --container-width: min(1280px, 100% - clamp(3rem, 8vw, 10rem));
+}
+
+/* ============================
+   Utility
+   ============================ */
+.container { width: var(--container-width); margin-inline: auto; }
+
+.kicker {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--olive);
+  display: block;
+}
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+}
+
+/* ============================
+   Buttons
+   ============================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.9em 1.9em;
+  transition: background 240ms var(--ease-out-quart), color 240ms var(--ease-out-quart), border-color 240ms, transform 140ms var(--ease-out-quart);
+}
+.btn:active { transform: scale(0.97); }
+
+.btn--solid-green {
+  background: var(--green);
+  color: var(--gold);
+  border: 1.5px solid var(--green);
+}
+.btn--solid-green:hover { background: var(--green-hover); border-color: var(--green-hover); }
+
+.btn--outline-green {
+  color: var(--green);
+  border: 1.5px solid var(--green);
+}
+.btn--outline-green:hover { background: var(--green); color: var(--gold); }
+
+.btn--outline-cream {
+  color: var(--cream);
+  border: 1.5px solid rgba(251,248,238,0.45);
+}
+.btn--outline-cream:hover { background: var(--cream); color: var(--green); border-color: var(--cream); }
+
+/* ============================
+   Site Header
+   ============================ */
+.site-header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 1.375rem clamp(1.5rem, 4vw, 4rem);
+  transition:
+    background 380ms var(--ease-out-quart),
+    padding 380ms var(--ease-out-quart);
+}
+.site-header.is-scrolled {
+  background: var(--green);
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+
+.header-logo {
+  flex-shrink: 0;
+  line-height: 0;
+}
+.header-logo img { height: 40px; width: auto; }
+.header-logo .logo-dark { display: none; }
+.site-header.is-scrolled .logo-light { display: none; }
+.site-header.is-scrolled .logo-dark { display: block; }
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.5rem, 2.25vw, 2.5rem);
+}
+.header-nav a {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.6875rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  opacity: 0.88;
+  transition: opacity 180ms;
+}
+.header-nav a:hover { opacity: 1; }
+
+.header-burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5.5px;
+  width: 26px; height: 26px;
+  flex-shrink: 0;
+  transition: transform 140ms var(--ease-out-quart);
+}
+.header-burger:active { transform: scale(0.9); }
+.header-burger span {
+  display: block;
+  height: 1.5px;
+  background: #fff;
+  transition: transform 280ms var(--ease-out-quart), opacity 200ms;
+}
+
+/* Mobile nav drawer */
+.mobile-nav {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 190;
+  background: var(--green);
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5rem;
+}
+.mobile-nav.is-open { display: flex; }
+.mobile-nav a {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  font-weight: 600;
+  color: var(--gold);
+  letter-spacing: -0.01em;
+}
+.mobile-nav a:hover { color: #fff; }
+.mobile-nav__close {
+  position: absolute;
+  top: 1.375rem; right: clamp(1.5rem, 4vw, 4rem);
+  color: rgba(255,255,255,0.7);
+  font-size: 2rem;
+  line-height: 1;
+  transition: color 180ms, transform 140ms var(--ease-out-quart);
+}
+.mobile-nav__close:hover { color: #fff; }
+.mobile-nav__close:active { transform: scale(0.9); }
+
+@media (max-width: 1024px) {
+  .header-nav { display: none; }
+  .header-burger { display: flex; }
+}
+
+/* ============================
+   Hero
+   ============================ */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: flex-end;
+  color: #fff;
+  background:
+    linear-gradient(-100deg, transparent 38%, rgba(0,0,0,0.52) 68%),
+    url('https://pangolinjourneys.com/wp-content/uploads/2025/12/Frame-1000004340.webp') bottom center / cover no-repeat;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  padding: clamp(5rem, 9vh, 9rem) clamp(1.5rem, 4vw, 5rem);
+  max-width: min(560px, 100%);
+}
+
+.hero__kicker {
+  color: var(--gold);
+  margin-bottom: 1.375rem;
+}
+
+.hero h1 {
+  font-style: italic;
+  font-weight: 700;
+  font-size: clamp(3.75rem, 5.75vw, 7.5rem);
+  line-height: 0.93;
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+  margin-bottom: 1.25rem;
+}
+
+.hero__sub {
+  font-style: italic;
+  font-size: clamp(1rem, 1.35vw, 1.2rem);
+  line-height: 1.6;
+  opacity: 0.82;
+  max-width: 42ch;
+  margin-bottom: 2.25rem;
+}
+
+/* ============================
+   Philosophy
+   ============================ */
+.philosophy {
+  background: var(--cream);
+  padding: clamp(5rem, 10vh, 9rem) 0 clamp(6rem, 11vh, 10rem);
+  position: relative;
+}
+
+.philosophy__inner {
+  display: grid;
+  grid-template-columns: 55fr 45fr;
+  gap: clamp(3rem, 6vw, 7rem);
+  align-items: center;
+}
+
+.philosophy__text { padding-right: clamp(0px, 2vw, 3rem); }
+
+.philosophy__text .kicker { margin-bottom: 1.125rem; }
+
+.philosophy__text h2 {
+  font-weight: 700;
+  font-size: clamp(1.875rem, 2.75vw, 3.25rem);
+  line-height: 1.08;
+  letter-spacing: -0.012em;
+  color: var(--green);
+  text-wrap: balance;
+  margin-bottom: 1.5rem;
+}
+
+.philosophy__text p {
+  font-size: clamp(1.0625rem, 1.2vw, 1.25rem);
+  line-height: 1.72;
+  color: #323430;
+  max-width: 52ch;
+  margin-bottom: 2.25rem;
+}
+
+.philosophy__image img {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .philosophy__inner {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .philosophy__image { order: -1; }
+  .philosophy__image img { aspect-ratio: 16/9; }
+  .philosophy__text { padding-right: 0; }
+}
+
+/* ============================
+   Ways to Travel
+   ============================ */
+.ways {
+  background: var(--white);
+  padding: clamp(5rem, 10vh, 9rem) 0 clamp(5.5rem, 10vh, 9rem);
+}
+
+.ways__header {
+  margin-bottom: clamp(2rem, 4vh, 3.5rem);
+}
+.ways__header .kicker { margin-bottom: 0.875rem; }
+.ways__header h2 {
+  font-weight: 700;
+  font-size: clamp(2rem, 3.25vw, 3.75rem);
+  line-height: 1.02;
+  letter-spacing: -0.012em;
+  color: var(--green);
+  margin-bottom: 0.625rem;
+}
+.ways__header p {
+  font-style: italic;
+  font-size: clamp(1.0625rem, 1.2vw, 1.2rem);
+  color: #555751;
+}
+
+.ways__grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.625rem;
+}
+
+.way-card {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 2/3;
+  display: block;
+  cursor: pointer;
+}
+.way-card img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 640ms var(--ease-out-quart);
+}
+.way-card:hover img { transform: scale(1.07); }
+.way-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(1,54,49,0.82) 0%, rgba(1,54,49,0.18) 45%, transparent 70%);
+}
+.way-card__label {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  z-index: 2;
+  padding: 1rem 0.625rem 1.125rem;
+  text-align: center;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.625rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+@media (max-width: 1100px) { .ways__grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 600px)  { .ways__grid { grid-template-columns: repeat(2, 1fr); } }
+
+/* ============================
+   Destinations
+   ============================ */
+.destinations {
+  background: var(--cream);
+  padding: clamp(5rem, 10vh, 9rem) 0;
+  overflow: hidden;
+}
+
+.destinations__top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: clamp(2rem, 4vh, 3rem);
+}
+
+.destinations__top-left .kicker { margin-bottom: 0.875rem; }
+.destinations__top-left h2 {
+  font-weight: 700;
+  font-size: clamp(2rem, 3.25vw, 3.75rem);
+  line-height: 1.02;
+  letter-spacing: -0.012em;
+  color: var(--green);
+  margin-bottom: 0.625rem;
+}
+.destinations__top-left p {
+  font-style: italic;
+  font-size: clamp(1.0625rem, 1.2vw, 1.2rem);
+  color: #555751;
+}
+
+.carousel-arrows {
+  display: flex;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+.carousel-arrow {
+  width: 46px; height: 46px;
+  border: 1.5px solid var(--green);
+  display: grid;
+  place-items: center;
+  color: var(--green);
+  transition: background 200ms, color 200ms, transform 140ms var(--ease-out-quart);
+}
+.carousel-arrow:hover { background: var(--green); color: var(--gold); }
+.carousel-arrow:active { transform: scale(0.92); }
+
+.destinations__scroll {
+  display: flex;
+  gap: clamp(0.75rem, 1.25vw, 1rem);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  /* Bleed past container, align with content start */
+  padding-left: max(1.5rem, calc((100vw - 1280px) / 2 + clamp(1.5rem, 4vw, 5rem)));
+  padding-right: clamp(1.5rem, 4vw, 5rem);
+  padding-bottom: 0.25rem;
+}
+.destinations__scroll::-webkit-scrollbar { display: none; }
+
+.dest-card {
+  scroll-snap-align: start;
+  flex-shrink: 0;
+  width: clamp(200px, 20vw, 280px);
+  cursor: pointer;
+}
+.dest-card__img-wrap { overflow: hidden; margin-bottom: 0.75rem; }
+.dest-card img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  display: block;
+  transition: transform 640ms var(--ease-out-quart);
+}
+.dest-card:hover img { transform: scale(1.05); }
+.dest-card__name {
+  font-weight: 600;
+  font-size: 1.125rem;
+  color: var(--green);
+  transition: color 200ms;
+}
+.dest-card:hover .dest-card__name { color: var(--olive); }
+
+/* ============================
+   Journeys
+   ============================ */
+.journeys {
+  background: var(--white);
+  padding: clamp(5rem, 10vh, 9rem) 0;
+  overflow: hidden;
+}
+
+.journeys__top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: clamp(2rem, 4vh, 3rem);
+}
+.journeys__top-left .kicker { margin-bottom: 0.875rem; }
+.journeys__top-left h2 {
+  font-weight: 700;
+  font-size: clamp(2rem, 3.25vw, 3.75rem);
+  line-height: 1.02;
+  letter-spacing: -0.012em;
+  color: var(--green);
+}
+
+.journeys__scroll {
+  display: flex;
+  gap: clamp(1rem, 1.5vw, 1.25rem);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-left: max(1.5rem, calc((100vw - 1280px) / 2 + clamp(1.5rem, 4vw, 5rem)));
+  padding-right: clamp(1.5rem, 4vw, 5rem);
+  padding-bottom: 0.25rem;
+}
+.journeys__scroll::-webkit-scrollbar { display: none; }
+
+.journey-card {
+  scroll-snap-align: start;
+  flex-shrink: 0;
+  width: clamp(270px, 26vw, 360px);
+  border: 1px solid rgba(1,54,49,0.1);
+  overflow: hidden;
+  cursor: pointer;
+  transition: box-shadow 340ms var(--ease-out-quart),
+              transform 340ms var(--ease-out-quart);
+}
+.journey-card:hover {
+  box-shadow: 0 6px 28px rgba(1,54,49,0.12);
+  transform: translateY(-2px);
+}
+.journey-card__img-wrap { overflow: hidden; }
+.journey-card__img-wrap img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  display: block;
+  transition: transform 640ms var(--ease-out-quart);
+}
+.journey-card:hover .journey-card__img-wrap img { transform: scale(1.05); }
+
+.journey-card__body { padding: 1.125rem 1.25rem 1.5rem; }
+
+.journey-card__loc {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.5625rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--olive);
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.journey-card__loc::before {
+  content: '';
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: var(--olive);
+  flex-shrink: 0;
+}
+
+.journey-card__title {
+  font-size: 1.1875rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--green);
+  margin-bottom: 1rem;
+}
+
+.journey-card__meta {
+  display: flex;
+  gap: 1.5rem;
+  padding-top: 0.875rem;
+  border-top: 1px solid rgba(1,54,49,0.09);
+}
+.journey-card__meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.225rem;
+}
+.journey-card__meta-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.5rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #999;
+}
+.journey-card__meta-value {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+/* Explore CTA */
+.journeys__cta {
+  text-align: center;
+  margin-top: clamp(2.5rem, 5vh, 4rem);
+}
+
+/* ============================
+   Resources
+   ============================ */
+.resources {
+  background: var(--green);
+  padding: clamp(5rem, 10vh, 8rem) 0;
+  text-align: center;
+  color: #fff;
+}
+.resources .kicker { color: var(--gold); margin-bottom: 1rem; justify-content: center; }
+.resources h2 {
+  font-weight: 700;
+  font-size: clamp(2rem, 3.25vw, 3.75rem);
+  line-height: 1.02;
+  letter-spacing: -0.012em;
+  color: #fff;
+  margin-bottom: 0.875rem;
+}
+.resources p {
+  font-style: italic;
+  font-size: clamp(1.0625rem, 1.2vw, 1.2rem);
+  color: rgba(255,255,255,0.68);
+  margin-bottom: 2.5rem;
+}
+
+/* ============================
+   Footer
+   ============================ */
+.site-footer {
+  background: var(--green);
+  border-top: 1px solid rgba(254,237,167,0.12);
+  padding: clamp(3.5rem, 8vh, 6rem) 0 2.25rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: clamp(2rem, 4.5vw, 5rem);
+  margin-bottom: 3rem;
+}
+
+.footer-brand img {
+  height: 40px; width: auto;
+  margin-bottom: 1.375rem;
+  opacity: 0.88;
+}
+.footer-brand p {
+  font-style: italic;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.58);
+  max-width: 28ch;
+}
+
+.footer-col-head {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.625rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1.125rem;
+  display: block;
+}
+.footer-links { display: flex; flex-direction: column; gap: 0.6rem; }
+.footer-links a {
+  font-size: 0.9375rem;
+  color: rgba(255,255,255,0.6);
+  transition: color 200ms;
+}
+.footer-links a:hover { color: #fff; }
+
+.footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.9375rem;
+  color: rgba(255,255,255,0.6);
+}
+.footer-contact-item a { color: inherit; transition: color 200ms; }
+.footer-contact-item a:hover { color: #fff; }
+
+.footer-socials {
+  display: flex;
+  gap: 0.625rem;
+  margin-top: 1.375rem;
+}
+.footer-social-link {
+  width: 36px; height: 36px;
+  border: 1px solid rgba(254,237,167,0.2);
+  display: grid; place-items: center;
+  color: rgba(255,255,255,0.58);
+  font-size: 0.8125rem;
+  transition: border-color 200ms, color 200ms, transform 140ms var(--ease-out-quart);
+}
+.footer-social-link:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.footer-social-link:active { transform: scale(0.92); }
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding-top: 1.625rem;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.5625rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.3);
+  text-align: center;
+}
+
+@media (max-width: 1100px) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-brand { grid-column: 1 / -1; } }
+@media (max-width: 600px)  { .footer-grid { grid-template-columns: 1fr; } }
+
+/* ============================
+   Scroll Reveal
+   ============================ */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(26px);
+    transition:
+      opacity  680ms var(--ease-out-expo),
+      transform 680ms var(--ease-out-expo);
+  }
+  .reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+  .reveal-fade {
+    opacity: 0;
+    transition: opacity 580ms var(--ease-out-expo);
+  }
+  .reveal-fade.is-visible { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .reveal-fade { opacity: 1; transform: none; }
+  /* Keep colour/opacity feedback; drop transform-based motion */
+  .btn:active, .header-burger:active,
+  .mobile-nav__close:active, .carousel-arrow:active, .footer-social-link:active { transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- =============================================
+     MOBILE NAV OVERLAY
+     ============================================= -->
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+  <button class="mobile-nav__close" id="mobile-nav-close" aria-label="Close menu">&#x2715;</button>
+  <a href="index.html">Home</a>
+  <a href="destinations.html">Destinations</a>
+  <a href="ways-to-travel.html">Ways to Travel</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<!-- =============================================
+     HEADER
+     ============================================= -->
+<header class="site-header" id="site-header">
+  <a href="index.html" class="header-logo" aria-label="Pangolin Journeys — Home">
+    <img class="logo-light"
+         src="https://pangolinjourneys.com/wp-content/uploads/2026/05/Pangolin-Journeys-Header-Logo-03-e1779293275939.png"
+         alt="Pangolin Journeys" width="160" height="40">
+    <img class="logo-dark"
+         src="https://pangolinjourneys.com/wp-content/uploads/2026/05/Pangolin-Journeys-Header-Logo-04-e1779293095460.png"
+         alt="Pangolin Journeys" width="160" height="40">
+  </a>
+  <nav class="header-nav" aria-label="Primary">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="ways-to-travel.html">Ways to Travel</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button class="header-burger" aria-label="Open menu" id="burger-btn">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+<!-- =============================================
+     HERO
+     ============================================= -->
+<section class="hero" id="home">
+  <div class="hero__content">
+    <span class="kicker hero__kicker">Mountain. Culture. Experience. Wildlife.</span>
+    <h1>Travel Slowly.<br>Connect Deeply.</h1>
+    <p class="hero__sub">Slow, intentional, nature-first travel designed for meaningful experiences and deeper connections.</p>
+    <a href="#journeys" class="btn btn--solid-green">See Our Journeys</a>
+  </div>
+</section>
+
+<!-- =============================================
+     PHILOSOPHY
+     ============================================= -->
+<section class="philosophy">
+  <div class="philosophy__inner container">
+    <div class="philosophy__text reveal">
+      <span class="kicker">What We Believe</span>
+      <h2>Slow Pace. Wild Terrain. Real Connection.</h2>
+      <p>Most travel is extraction — you arrive, you take photographs, you leave. Pangolin Journeys is built on a different idea: that travel should change you, slowly and without announcement. We move at the pace of the land. We eat what the valley grows. We stop when something is worth stopping for.</p>
+      <a href="about.html" class="btn btn--outline-green">More About Us</a>
+    </div>
+    <div class="philosophy__image reveal">
+      <img src="https://pangolinjourneys.com/wp-content/uploads/2025/07/Gray-Temple-Scenery-1024x683-1.webp"
+           alt="Temple scenery in Nepal, mountain light at dusk"
+           loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- =============================================
+     WAYS TO TRAVEL
+     ============================================= -->
+<section class="ways">
+  <div class="ways__header container reveal">
+    <span class="kicker">Ways to Travel</span>
+    <h2>How We Go</h2>
+    <p>Slow down. Go deeper. Be somewhere, fully.</p>
+  </div>
+  <div class="ways__grid container">
+    <a href="ways-to-travel.html" class="way-card reveal-fade">
+      <img src="https://images.unsplash.com/photo-1554710869-95f3df6a3197?auto=format&fit=crop&w=2000&h=1333&q=80" alt="Trekkers crossing a suspension bridge on a high Himalayan trail, Nepal" loading="lazy">
+      <span class="way-card__label">Treks</span>
+    </a>
+    <a href="ways-to-travel.html" class="way-card reveal-fade">
+      <img src="https://images.unsplash.com/photo-1620830634203-a92da9e0aab8?auto=format&fit=crop&w=2000&h=1333&q=80" alt="Performers in traditional costume at a street festival in Bhaktapur, Nepal" loading="lazy">
+      <span class="way-card__label">Culture</span>
+    </a>
+    <a href="ways-to-travel.html" class="way-card reveal-fade">
+      <img src="https://images.unsplash.com/photo-1534215782964-d58601aa091c?auto=format&fit=crop&w=2000&h=1333&q=80" alt="A one-horned rhino grazing in tall grassland, Chitwan, Nepal" loading="lazy">
+      <span class="way-card__label">Wildlife</span>
+    </a>
+    <a href="ways-to-travel.html" class="way-card reveal-fade">
+      <img src="https://images.unsplash.com/photo-1654607343741-6da30c83e500?auto=format&fit=crop&w=2000&h=1333&q=80" alt="Aerial view of Pokhara along the shore of Phewa Lake, Nepal" loading="lazy">
+      <span class="way-card__label">City Tours</span>
+    </a>
+    <a href="ways-to-travel.html" class="way-card reveal-fade">
+      <img src="https://images.unsplash.com/photo-1546006200-f8c574598b28?auto=format&fit=crop&w=2000&h=1333&q=80" alt="A potter's hands shaping wet clay on a wheel in Bhaktapur, Nepal" loading="lazy">
+      <span class="way-card__label">Experiences</span>
+    </a>
+    <a href="ways-to-travel.html" class="way-card reveal-fade">
+      <img src="https://images.unsplash.com/photo-1593811167562-9cef47bfc4d7?auto=format&fit=crop&w=2000&h=1333&q=80" alt="Hands cradling a Tibetan singing bowl in soft light, Nepal" loading="lazy">
+      <span class="way-card__label">Wellness Retreat</span>
+    </a>
+  </div>
+</section>
+
+<!-- =============================================
+     DESTINATIONS
+     ============================================= -->
+<section class="destinations">
+  <div class="destinations__top container">
+    <div class="destinations__top-left reveal">
+      <span class="kicker">Beyond Ordinary</span>
+      <h2>Destinations</h2>
+      <p>Places that invite you to slow down and experience more.</p>
+    </div>
+    <div class="carousel-arrows" aria-label="Scroll destinations">
+      <button class="carousel-arrow" id="dest-prev" aria-label="Previous destinations">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M10 13L5 8L10 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <button class="carousel-arrow" id="dest-next" aria-label="Next destinations">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+  <div class="destinations__scroll" id="dest-track">
+    <a href="destinations.html" class="dest-card reveal-fade">
+      <div class="dest-card__img-wrap">
+        <img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/Sunset_view_of_Everest-600x810.jpg" alt="Everest at sunset, golden light on the summit" loading="lazy">
+      </div>
+      <span class="dest-card__name">Everest</span>
+    </a>
+    <a href="destinations.html" class="dest-card reveal-fade">
+      <div class="dest-card__img-wrap">
+        <img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/Annapurna_Base_Camp_Ghandruk_Nepal_Unsplash-600x810.jpg" alt="Annapurna Base Camp, Ghandruk, Nepal" loading="lazy">
+      </div>
+      <span class="dest-card__name">Annapurna</span>
+    </a>
+    <a href="destinations.html" class="dest-card reveal-fade">
+      <div class="dest-card__img-wrap">
+        <img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/1653081220971-600x810.jpg" alt="Langtang Valley" loading="lazy">
+      </div>
+      <span class="dest-card__name">Langtang</span>
+    </a>
+    <a href="destinations.html" class="dest-card reveal-fade">
+      <div class="dest-card__img-wrap">
+        <img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/Manaslu-600x810.png" alt="Manaslu Circuit" loading="lazy">
+      </div>
+      <span class="dest-card__name">Manaslu</span>
+    </a>
+    <a href="destinations.html" class="dest-card reveal-fade">
+      <div class="dest-card__img-wrap">
+        <img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/1636308583380-600x810.jpg" alt="Lo Manthang, Upper Mustang" loading="lazy">
+      </div>
+      <span class="dest-card__name">Mustang</span>
+    </a>
+    <a href="destinations.html" class="dest-card reveal-fade">
+      <div class="dest-card__img-wrap">
+        <img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/Chorten_Dolpo_Dho-Tarap-valley-600x810.jpg" alt="Remote Dolpo, chorten in the valley" loading="lazy">
+      </div>
+      <span class="dest-card__name">Remote Nepal</span>
+    </a>
+    <a href="destinations.html" class="dest-card reveal-fade">
+      <div class="dest-card__img-wrap">
+        <img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/Chitwan_national_Park-600x810.jpg" alt="Chitwan National Park" loading="lazy">
+      </div>
+      <span class="dest-card__name">Chitwan</span>
+    </a>
+    <a href="destinations.html" class="dest-card reveal-fade">
+      <div class="dest-card__img-wrap">
+        <img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/Screenshot-2026-06-15-210727-600x810.png" alt="Boudhanath Stupa, Kathmandu Valley" loading="lazy">
+      </div>
+      <span class="dest-card__name">Kathmandu Valley</span>
+    </a>
+  </div>
+</section>
+
+<!-- =============================================
+     FEATURED JOURNEYS
+     ============================================= -->
+<section class="journeys" id="journeys">
+  <div class="journeys__top container">
+    <div class="journeys__top-left reveal">
+      <span class="kicker">Our Journeys</span>
+      <h2>Featured Journeys</h2>
+    </div>
+    <div class="carousel-arrows" aria-label="Scroll journeys">
+      <button class="carousel-arrow" id="jour-prev" aria-label="Previous journeys">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M10 13L5 8L10 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <button class="carousel-arrow" id="jour-next" aria-label="Next journeys">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+  <div class="journeys__scroll" id="jour-track">
+    <a href="pottery-making-and-heritage.html" class="journey-card">
+      <div class="journey-card__img-wrap">
+        <img class="journey-card__img-wrap" src="https://pangolinjourneys.com/wp-content/uploads/2026/06/1646750033013-600x810.jpg" alt="Pottery Making and Heritage" loading="lazy">
+      </div>
+      <div class="journey-card__body">
+        <p class="journey-card__loc">Kathmandu Valley, Nepal</p>
+        <h3 class="journey-card__title">Pottery Making and Heritage</h3>
+        <div class="journey-card__meta">
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Duration</span>
+            <span class="journey-card__meta-value">3 Days</span>
+          </div>
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Activity</span>
+            <span class="journey-card__meta-value">Experiences</span>
+          </div>
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Altitude</span>
+            <span class="journey-card__meta-value">1,400 m</span>
+          </div>
+        </div>
+      </div>
+    </a>
+    <a href="day-retreat-in-kathmandu.html" class="journey-card">
+      <div class="journey-card__img-wrap">
+        <img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/dremati-rudraksha-4762245_1920-600x810.jpg" alt="Day Retreat in Kathmandu" loading="lazy">
+      </div>
+      <div class="journey-card__body">
+        <p class="journey-card__loc">Kathmandu Valley, Nepal</p>
+        <h3 class="journey-card__title">Day Retreat in Kathmandu</h3>
+        <div class="journey-card__meta">
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Duration</span>
+            <span class="journey-card__meta-value">5 Days</span>
+          </div>
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Activity</span>
+            <span class="journey-card__meta-value">Wellness</span>
+          </div>
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Altitude</span>
+            <span class="journey-card__meta-value">1,400 m</span>
+          </div>
+        </div>
+      </div>
+    </a>
+    <a href="kathmandu-valley-heritage-tour.html" class="journey-card">
+      <div class="journey-card__img-wrap">
+        <img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/Screenshot-2026-06-15-210727-600x810.png" alt="Kathmandu Valley Heritage Tour" loading="lazy">
+      </div>
+      <div class="journey-card__body">
+        <p class="journey-card__loc">Kathmandu Valley, Nepal</p>
+        <h3 class="journey-card__title">Kathmandu Valley Heritage Tour</h3>
+        <div class="journey-card__meta">
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Duration</span>
+            <span class="journey-card__meta-value">5 Days</span>
+          </div>
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Activity</span>
+            <span class="journey-card__meta-value">Culture</span>
+          </div>
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Altitude</span>
+            <span class="journey-card__meta-value">1,400 m</span>
+          </div>
+        </div>
+      </div>
+    </a>
+    <a href="chitwan-national-park-wildlife-trip.html" class="journey-card">
+      <div class="journey-card__img-wrap">
+        <img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/Chitwan_national_Park-600x810.jpg" alt="Chitwan National Park Wildlife Trip" loading="lazy">
+      </div>
+      <div class="journey-card__body">
+        <p class="journey-card__loc">Chitwan, Nepal</p>
+        <h3 class="journey-card__title">Chitwan National Park Wildlife Trip</h3>
+        <div class="journey-card__meta">
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Duration</span>
+            <span class="journey-card__meta-value">5 Days</span>
+          </div>
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Activity</span>
+            <span class="journey-card__meta-value">Wildlife</span>
+          </div>
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Altitude</span>
+            <span class="journey-card__meta-value">416 m</span>
+          </div>
+        </div>
+      </div>
+    </a>
+    <a href="nar-phu-valley-trek.html" class="journey-card">
+      <div class="journey-card__img-wrap">
+        <img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/Chorten_Dolpo_Dho-Tarap-valley-600x810.jpg" alt="Nar Phu Valley Trek" loading="lazy">
+      </div>
+      <div class="journey-card__body">
+        <p class="journey-card__loc">Nepal, Remote</p>
+        <h3 class="journey-card__title">Nar Phu Valley Trek</h3>
+        <div class="journey-card__meta">
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Duration</span>
+            <span class="journey-card__meta-value">18 Days</span>
+          </div>
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Activity</span>
+            <span class="journey-card__meta-value">Treks</span>
+          </div>
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Altitude</span>
+            <span class="journey-card__meta-value">5,416 m</span>
+          </div>
+        </div>
+      </div>
+    </a>
+    <a href="upper-mustang-forbidden-trek.html" class="journey-card">
+      <div class="journey-card__img-wrap">
+        <img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/1636308583380-600x810.jpg" alt="Upper Mustang Forbidden Trek" loading="lazy">
+      </div>
+      <div class="journey-card__body">
+        <p class="journey-card__loc">Mustang, Nepal</p>
+        <h3 class="journey-card__title">Upper Mustang Forbidden Trek</h3>
+        <div class="journey-card__meta">
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Duration</span>
+            <span class="journey-card__meta-value">16 Days</span>
+          </div>
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Activity</span>
+            <span class="journey-card__meta-value">Treks</span>
+          </div>
+          <div class="journey-card__meta-item">
+            <span class="journey-card__meta-label">Altitude</span>
+            <span class="journey-card__meta-value">3,840 m</span>
+          </div>
+        </div>
+      </div>
+    </a>
+  </div>
+  <div class="journeys__cta reveal">
+    <a href="#journeys" class="btn btn--outline-green">Explore All Journeys</a>
+  </div>
+</section>
+
+<!-- =============================================
+     TRAVEL RESOURCES
+     ============================================= -->
+<section class="resources">
+  <div class="resources__inner container reveal">
+    <span class="kicker" style="justify-content:center;display:flex">Good to Know</span>
+    <h2>Travel Resources</h2>
+    <p>Everything you need to know, before you go and while you're on the trail.</p>
+    <a href="travel-resources.html" class="btn btn--outline-cream">Explore Travel Resources</a>
+  </div>
+</section>
+
+<!-- =============================================
+     FOOTER
+     ============================================= -->
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid container">
+    <div class="footer-brand">
+      <img src="https://pangolinjourneys.com/wp-content/uploads/2026/05/Pangolin-Journeys-Header-Logo-03-e1779293275939.png"
+           alt="Pangolin Journeys" width="140" height="35" loading="lazy">
+      <p>Curated, nature-first trips for those who want to be in it, not just see it.<br>Nepal and beyond.</p>
+    </div>
+    <div>
+      <span class="footer-col-head">Ways to Travel</span>
+      <ul class="footer-links">
+        <li><a href="ways-to-travel.html">Treks</a></li>
+        <li><a href="ways-to-travel.html">Culture</a></li>
+        <li><a href="ways-to-travel.html">Experiences</a></li>
+        <li><a href="ways-to-travel.html">City Tours</a></li>
+        <li><a href="ways-to-travel.html">Wildlife</a></li>
+        <li><a href="ways-to-travel.html">Wellness Retreat</a></li>
+      </ul>
+    </div>
+    <div>
+      <span class="footer-col-head">Quick Links</span>
+      <ul class="footer-links">
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="https://pangolinjourneys.com/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="https://pangolinjourneys.com/terms-and-conditions/">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+    <div>
+      <span class="footer-col-head">Contact</span>
+      <div class="footer-contact-item">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M7 1C4.79 1 3 2.79 3 5c0 3 4 8 4 8s4-5 4-8c0-2.21-1.79-4-4-4zm0 5.5A1.5 1.5 0 1 1 7 3.5a1.5 1.5 0 0 1 0 3z" fill="currentColor" opacity=".6"/></svg>
+        Chabahil, Kathmandu
+      </div>
+      <div class="footer-contact-item">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M2 2h3l1.5 3.5L5 7a9 9 0 0 0 2 2l1.5-1.5L12 9v3a1 1 0 0 1-1 1A10 10 0 0 1 1 3a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.2" opacity=".6"/></svg>
+        <span><a href="tel:+9779849227573">+977 9849227573</a></span>
+      </div>
+      <div class="footer-contact-item">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M2 2h3l1.5 3.5L5 7a9 9 0 0 0 2 2l1.5-1.5L12 9v3a1 1 0 0 1-1 1A10 10 0 0 1 1 3a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.2" opacity=".6"/></svg>
+        <span><a href="tel:+9779841950302">+977 9841950302</a></span>
+      </div>
+      <div class="footer-contact-item">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><rect x="1" y="3" width="12" height="8" rx="1" stroke="currentColor" stroke-width="1.2" opacity=".6"/><path d="M1 4l6 4 6-4" stroke="currentColor" stroke-width="1.2" opacity=".6"/></svg>
+        <span><a href="mailto:info@pangolinjourneys.com">info@pangolinjourneys.com</a></span>
+      </div>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/pangolinjourneys/" class="footer-social-link" aria-label="Instagram" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="https://wa.me/9779849227573" class="footer-social-link" aria-label="WhatsApp" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.965 9.965 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 8.5s.5 1 2 2.5S13.5 13 14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </a>
+        <a href="https://www.tripadvisor.com/members/pangolinjourneys" class="footer-social-link" aria-label="TripAdvisor" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 11a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM15.5 11a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z" stroke="currentColor" stroke-width="1.4"/></svg>
+        </a>
+        <a href="https://www.youtube.com/@pangolinjourneys" class="footer-social-link" aria-label="YouTube" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M10 9.5l5 2.5-5 2.5V9.5z" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    Copyright &copy; 2026 Pangolin Journeys
+  </div>
+</footer>
+
+<script>
+/* ============================
+   Header: transparent → solid on scroll
+   ============================ */
+(function () {
+  const header = document.getElementById('site-header');
+  const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 48);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+})();
+
+/* ============================
+   Mobile nav toggle
+   ============================ */
+(function () {
+  const nav = document.getElementById('mobile-nav');
+  const burger = document.getElementById('burger-btn');
+  const close = document.getElementById('mobile-nav-close');
+  const open = () => { nav.classList.add('is-open'); nav.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; };
+  const shut = () => { nav.classList.remove('is-open'); nav.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; };
+  if (burger) burger.addEventListener('click', open);
+  if (close)  close.addEventListener('click', shut);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') shut(); });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', shut));
+})();
+
+/* ============================
+   Carousels (destinations + journeys)
+   ============================ */
+function initCarousel(trackId, prevId, nextId) {
+  const track = document.getElementById(trackId);
+  const prev  = document.getElementById(prevId);
+  const next  = document.getElementById(nextId);
+  if (!track || !prev || !next) return;
+  const scrollBy = () => {
+    const card = track.querySelector('[class*="-card"]');
+    if (!card) return 0;
+    return card.offsetWidth + parseInt(getComputedStyle(track).gap || 16, 10);
+  };
+  prev.addEventListener('click', () => track.scrollBy({ left: -scrollBy() * 2, behavior: 'smooth' }));
+  next.addEventListener('click', () => track.scrollBy({ left:  scrollBy() * 2, behavior: 'smooth' }));
+}
+initCarousel('dest-track', 'dest-prev', 'dest-next');
+initCarousel('jour-track', 'jour-prev', 'jour-next');
+
+/* ============================
+   Scroll reveal (position-based, motion-aware)
+   ============================ */
+(function () {
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduced) return;
+
+  const items = [];
+  document.querySelectorAll('.reveal').forEach(el => items.push({ el, done: false }));
+  document.querySelectorAll('.reveal-fade').forEach((el, i) => items.push({ el, done: false, delay: Math.min(i % 6, 5) * 60 }));
+
+  const check = () => {
+    const trigger = window.innerHeight * 0.9;
+    for (const item of items) {
+      if (!item.done && item.el.getBoundingClientRect().top < trigger) {
+        item.done = true;
+        if (item.delay) {
+          setTimeout(() => item.el.classList.add('is-visible'), item.delay);
+        } else {
+          item.el.classList.add('is-visible');
+        }
+      }
+    }
+  };
+
+  let ticking = false;
+  window.addEventListener('scroll', () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => { check(); ticking = false; });
+  }, { passive: true });
+  window.addEventListener('resize', check, { passive: true });
+  check();
+})();
+</script>
+</body>
+</html>

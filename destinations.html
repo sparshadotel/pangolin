@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destinations — Pangolin Journeys</title>
+<link rel="icon" href="https://pangolinjourneys.com/wp-content/uploads/2026/05/cropped-cropped-Pangolin-Journeys-Official-Small-03-e1779293490560-32x32.png" sizes="32x32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+/* ---- Destinations grid ---- */
+.dest-list { background: var(--cream); padding: clamp(4rem, 9vh, 7rem) 0 clamp(5rem, 10vh, 9rem); }
+
+.dest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.dest-tile {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 3/2;
+  color: #fff;
+}
+/* First tile spans full width — editorial emphasis */
+.dest-tile--feature { grid-column: 1 / -1; aspect-ratio: 21/9; }
+
+.dest-tile img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 720ms var(--ease-out-quart);
+}
+.dest-tile:hover img { transform: scale(1.05); }
+.dest-tile::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(1,54,49,0.85) 0%, rgba(1,54,49,0.2) 50%, rgba(1,54,49,0.05) 100%);
+}
+.dest-tile__body {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  z-index: 2;
+  padding: clamp(1.5rem, 3vw, 2.75rem);
+}
+.dest-tile__meta {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.625rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.6rem;
+  display: block;
+}
+.dest-tile__name {
+  font-style: italic;
+  font-weight: 700;
+  font-size: clamp(1.625rem, 2.5vw, 2.75rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+}
+.dest-tile__desc {
+  font-size: clamp(1rem, 1.1vw, 1.125rem);
+  line-height: 1.5;
+  color: rgba(255,255,255,0.82);
+  max-width: 46ch;
+}
+.dest-tile__arrow {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.625rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #fff;
+  margin-top: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 320ms var(--ease-out-quart), transform 320ms var(--ease-out-quart);
+}
+.dest-tile:hover .dest-tile__arrow { opacity: 1; transform: translateY(0); }
+
+@media (max-width: 720px) {
+  .dest-grid { grid-template-columns: 1fr; }
+  .dest-tile, .dest-tile--feature { aspect-ratio: 3/2; grid-column: auto; }
+}
+
+/* ---- CTA band ---- */
+.cta-band {
+  background: var(--green);
+  color: #fff;
+  text-align: center;
+  padding: clamp(4.5rem, 9vh, 7rem) 0;
+}
+.cta-band .kicker { color: var(--gold); justify-content: center; display: flex; margin-bottom: 1rem; }
+.cta-band h2 {
+  font-weight: 700;
+  font-size: clamp(2rem, 3vw, 3.25rem);
+  line-height: 1.05;
+  letter-spacing: -0.012em;
+  margin-bottom: 0.875rem;
+  text-wrap: balance;
+}
+.cta-band p {
+  font-style: italic;
+  font-size: clamp(1.0625rem, 1.2vw, 1.2rem);
+  color: rgba(255,255,255,0.68);
+  margin-bottom: 2.25rem;
+}
+</style>
+</head>
+<body>
+
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+  <button class="mobile-nav__close" id="mobile-nav-close" aria-label="Close menu">&#x2715;</button>
+  <a href="index.html">Home</a>
+  <a href="destinations.html">Destinations</a>
+  <a href="ways-to-travel.html">Ways to Travel</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<header class="site-header" id="site-header">
+  <a href="index.html" class="header-logo" aria-label="Pangolin Journeys — Home">
+    <img class="logo-light" src="https://pangolinjourneys.com/wp-content/uploads/2026/05/Pangolin-Journeys-Header-Logo-03-e1779293275939.png" alt="Pangolin Journeys" width="160" height="40">
+    <img class="logo-dark" src="https://pangolinjourneys.com/wp-content/uploads/2026/05/Pangolin-Journeys-Header-Logo-04-e1779293095460.png" alt="Pangolin Journeys" width="160" height="40">
+  </a>
+  <nav class="header-nav" aria-label="Primary">
+    <a href="index.html">Home</a>
+    <a href="destinations.html" aria-current="page">Destinations</a>
+    <a href="ways-to-travel.html">Ways to Travel</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button class="header-burger" aria-label="Open menu" id="burger-btn"><span></span><span></span><span></span></button>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="page-hero page-hero--image">
+  <img class="page-hero__bg"
+       src="https://images.unsplash.com/photo-1778003586047-69c68f764af5?auto=format&fit=crop&w=2560&q=80"
+       srcset="https://images.unsplash.com/photo-1778003586047-69c68f764af5?auto=format&fit=crop&w=1280&q=80 1280w,
+              https://images.unsplash.com/photo-1778003586047-69c68f764af5?auto=format&fit=crop&w=1920&q=80 1920w,
+              https://images.unsplash.com/photo-1778003586047-69c68f764af5?auto=format&fit=crop&w=2560&q=80 2560w,
+              https://images.unsplash.com/photo-1778003586047-69c68f764af5?auto=format&fit=crop&w=3840&q=80 3840w"
+       sizes="100vw"
+       alt="Mount Everest glowing in golden first light at sunrise, Khumbu, Nepal" loading="eager" fetchpriority="high">
+  <div class="page-hero__inner container">
+    <span class="kicker">Beyond Ordinary</span>
+    <h1>Where the journey takes you.</h1>
+    <p>From the roof of the world to the grasslands of the Terai, each region we travel asks something different of you — and gives back more.</p>
+  </div>
+</section>
+
+<!-- DESTINATIONS GRID -->
+<section class="dest-list">
+  <div class="container">
+    <div class="dest-grid">
+      <a href="everest.html" class="dest-tile dest-tile--feature reveal-fade">
+        <img src="https://images.unsplash.com/photo-1533130061792-64b345e4a833?auto=format&fit=crop&w=2000&q=80" alt="Ama Dablam at golden light above the Khumbu, Nepal" loading="lazy">
+        <div class="dest-tile__body">
+          <span class="dest-tile__meta">Solu-Khumbu · 8,849 m</span>
+          <h2 class="dest-tile__name">Everest</h2>
+          <p class="dest-tile__desc">The high Khumbu — Sherpa villages, glacial moraine, and the mountain that needs no introduction. Walked slowly, the way it should be.</p>
+          <span class="dest-tile__arrow">Explore Everest &rarr;</span>
+        </div>
+      </a>
+
+      <a href="annapurna.html" class="dest-tile reveal-fade">
+        <img src="https://images.unsplash.com/photo-1704180724080-c923aa1ee129?auto=format&fit=crop&w=1600&q=80" alt="Stone Gurung houses of Ghandruk village, Annapurna region, Nepal" loading="lazy">
+        <div class="dest-tile__body">
+          <span class="dest-tile__meta">Gandaki · Sanctuary</span>
+          <h2 class="dest-tile__name">Annapurna</h2>
+          <p class="dest-tile__desc">Rhododendron forests, terraced hills, and an amphitheatre of peaks.</p>
+          <span class="dest-tile__arrow">Explore Annapurna &rarr;</span>
+        </div>
+      </a>
+
+      <a href="langtang.html" class="dest-tile reveal-fade">
+        <img src="https://images.unsplash.com/photo-1643548947288-fbf86caf414a?auto=format&fit=crop&w=1600&q=80" alt="The green Langtang valley with Himalayan peaks behind, Nepal" loading="lazy">
+        <div class="dest-tile__body">
+          <span class="dest-tile__meta">Bagmati · Valley of Glaciers</span>
+          <h2 class="dest-tile__name">Langtang</h2>
+          <p class="dest-tile__desc">Close to Kathmandu, far from everything. Tamang heartland.</p>
+          <span class="dest-tile__arrow">Explore Langtang &rarr;</span>
+        </div>
+      </a>
+
+      <a href="manaslu.html" class="dest-tile reveal-fade">
+        <img src="https://images.unsplash.com/photo-1531719555052-632b0348c404?auto=format&fit=crop&w=1600&q=80" alt="Stone Himalayan village beneath snow-dusted peaks, Manaslu region, Nepal" loading="lazy">
+        <div class="dest-tile__body">
+          <span class="dest-tile__meta">Gorkha · Eighth-highest</span>
+          <h2 class="dest-tile__name">Manaslu</h2>
+          <p class="dest-tile__desc">A circuit that still feels like a secret. Tea-house quiet.</p>
+          <span class="dest-tile__arrow">Explore Manaslu &rarr;</span>
+        </div>
+      </a>
+
+      <a href="mustang.html" class="dest-tile reveal-fade">
+        <img src="https://images.unsplash.com/photo-1516009183258-eaca18512e83?auto=format&fit=crop&w=1600&q=80" alt="Ochre wind-carved cliffs of the Mustang badlands, Nepal" loading="lazy">
+        <div class="dest-tile__body">
+          <span class="dest-tile__meta">Mustang · Forbidden Kingdom</span>
+          <h2 class="dest-tile__name">Mustang</h2>
+          <p class="dest-tile__desc">A high desert of ochre cliffs and walled cities. Tibetan to the bone.</p>
+          <span class="dest-tile__arrow">Explore Mustang &rarr;</span>
+        </div>
+      </a>
+
+      <a href="chitwan.html" class="dest-tile reveal-fade">
+        <img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/Chitwan_national_Park-600x810.jpg" alt="Chitwan National Park" loading="lazy">
+        <div class="dest-tile__body">
+          <span class="dest-tile__meta">Terai · 416 m</span>
+          <h2 class="dest-tile__name">Chitwan</h2>
+          <p class="dest-tile__desc">Rhino, gharial, and tiger in the subtropical lowland jungle.</p>
+          <span class="dest-tile__arrow">Explore Chitwan &rarr;</span>
+        </div>
+      </a>
+
+      <a href="kathmandu-valley.html" class="dest-tile reveal-fade">
+        <img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/Screenshot-2026-06-15-210727-600x810.png" alt="Boudhanath Stupa, Kathmandu Valley" loading="lazy">
+        <div class="dest-tile__body">
+          <span class="dest-tile__meta">Bagmati · Seven World Heritage sites</span>
+          <h2 class="dest-tile__name">Kathmandu Valley</h2>
+          <p class="dest-tile__desc">Newar courtyards, living temples, and the slow craft of the old city.</p>
+          <span class="dest-tile__arrow">Explore the Valley &rarr;</span>
+        </div>
+      </a>
+
+      <a href="remote-nepal.html" class="dest-tile reveal-fade">
+        <img src="https://images.unsplash.com/photo-1609224584184-893bc7157d54?auto=format&fit=crop&w=1600&q=80" alt="Turquoise Phoksundo Lake in Dolpo, remote Nepal" loading="lazy">
+        <div class="dest-tile__body">
+          <span class="dest-tile__meta">Dolpo &amp; the far west</span>
+          <h2 class="dest-tile__name">Remote Nepal</h2>
+          <p class="dest-tile__desc">Beyond the trail map — Dolpo, Humla, and valleys few ever reach.</p>
+          <span class="dest-tile__arrow">Explore Remote Nepal &rarr;</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- FEATURED JOURNEYS -->
+<section class="jrn-section" id="journeys">
+  <div class="container">
+    <div class="jrn-section__head reveal">
+      <span class="kicker">Our Journeys</span>
+      <h2>Featured journeys</h2>
+      <p>Hand-shaped slow journeys across these regions — each one unhurried, local-led, and built around the pace of the land.</p>
+    </div>
+    <div class="jrn-grid">
+      <a href="pottery-making-and-heritage.html" class="journey-card reveal-fade">
+        <div class="journey-card__img-wrap"><img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/1646750033013-600x810.jpg" alt="Pottery Making and Heritage" loading="lazy"></div>
+        <div class="journey-card__body">
+          <p class="journey-card__loc">Kathmandu Valley, Nepal</p>
+          <h3 class="journey-card__title">Pottery Making and Heritage</h3>
+          <div class="journey-card__meta">
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Duration</span><span class="journey-card__meta-value">3 Days</span></div>
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Activity</span><span class="journey-card__meta-value">Experiences</span></div>
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Altitude</span><span class="journey-card__meta-value">1,400 m</span></div>
+          </div>
+        </div>
+      </a>
+      <a href="day-retreat-in-kathmandu.html" class="journey-card reveal-fade">
+        <div class="journey-card__img-wrap"><img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/dremati-rudraksha-4762245_1920-600x810.jpg" alt="Day Retreat in Kathmandu" loading="lazy"></div>
+        <div class="journey-card__body">
+          <p class="journey-card__loc">Kathmandu Valley, Nepal</p>
+          <h3 class="journey-card__title">Day Retreat in Kathmandu</h3>
+          <div class="journey-card__meta">
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Duration</span><span class="journey-card__meta-value">5 Days</span></div>
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Activity</span><span class="journey-card__meta-value">Wellness</span></div>
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Altitude</span><span class="journey-card__meta-value">1,400 m</span></div>
+          </div>
+        </div>
+      </a>
+      <a href="kathmandu-valley-heritage-tour.html" class="journey-card reveal-fade">
+        <div class="journey-card__img-wrap"><img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/Screenshot-2026-06-15-210727-600x810.png" alt="Kathmandu Valley Heritage Tour" loading="lazy"></div>
+        <div class="journey-card__body">
+          <p class="journey-card__loc">Kathmandu Valley, Nepal</p>
+          <h3 class="journey-card__title">Kathmandu Valley Heritage Tour</h3>
+          <div class="journey-card__meta">
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Duration</span><span class="journey-card__meta-value">5 Days</span></div>
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Activity</span><span class="journey-card__meta-value">Culture</span></div>
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Altitude</span><span class="journey-card__meta-value">1,400 m</span></div>
+          </div>
+        </div>
+      </a>
+      <a href="chitwan-national-park-wildlife-trip.html" class="journey-card reveal-fade">
+        <div class="journey-card__img-wrap"><img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/Chitwan_national_Park-600x810.jpg" alt="Chitwan National Park Wildlife Trip" loading="lazy"></div>
+        <div class="journey-card__body">
+          <p class="journey-card__loc">Chitwan, Nepal</p>
+          <h3 class="journey-card__title">Chitwan National Park Wildlife Trip</h3>
+          <div class="journey-card__meta">
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Duration</span><span class="journey-card__meta-value">5 Days</span></div>
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Activity</span><span class="journey-card__meta-value">Wildlife</span></div>
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Altitude</span><span class="journey-card__meta-value">416 m</span></div>
+          </div>
+        </div>
+      </a>
+      <a href="nar-phu-valley-trek.html" class="journey-card reveal-fade">
+        <div class="journey-card__img-wrap"><img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/Chorten_Dolpo_Dho-Tarap-valley-600x810.jpg" alt="Nar Phu Valley Trek" loading="lazy"></div>
+        <div class="journey-card__body">
+          <p class="journey-card__loc">Nepal, Remote</p>
+          <h3 class="journey-card__title">Nar Phu Valley Trek</h3>
+          <div class="journey-card__meta">
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Duration</span><span class="journey-card__meta-value">18 Days</span></div>
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Activity</span><span class="journey-card__meta-value">Treks</span></div>
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Altitude</span><span class="journey-card__meta-value">5,416 m</span></div>
+          </div>
+        </div>
+      </a>
+      <a href="upper-mustang-forbidden-trek.html" class="journey-card reveal-fade">
+        <div class="journey-card__img-wrap"><img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/1636308583380-600x810.jpg" alt="Upper Mustang Forbidden Trek" loading="lazy"></div>
+        <div class="journey-card__body">
+          <p class="journey-card__loc">Mustang, Nepal</p>
+          <h3 class="journey-card__title">Upper Mustang Forbidden Trek</h3>
+          <div class="journey-card__meta">
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Duration</span><span class="journey-card__meta-value">16 Days</span></div>
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Activity</span><span class="journey-card__meta-value">Treks</span></div>
+            <div class="journey-card__meta-item"><span class="journey-card__meta-label">Altitude</span><span class="journey-card__meta-value">3,840 m</span></div>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="container">
+    <span class="kicker">Not sure where to begin?</span>
+    <h2>Tell us how you like to travel.</h2>
+    <p>We'll match you to the valley, the season, and the pace that fits.</p>
+    <a href="contact.html" class="btn btn--outline-cream">Start a Conversation</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid container">
+    <div class="footer-brand">
+      <img src="https://pangolinjourneys.com/wp-content/uploads/2026/05/Pangolin-Journeys-Header-Logo-03-e1779293275939.png" alt="Pangolin Journeys" width="140" height="35" loading="lazy">
+      <p>Curated, nature-first trips for those who want to be in it, not just see it.<br>Nepal and beyond.</p>
+    </div>
+    <div>
+      <span class="footer-col-head">Ways to Travel</span>
+      <ul class="footer-links">
+        <li><a href="ways-to-travel.html">Treks</a></li>
+        <li><a href="ways-to-travel.html">Culture</a></li>
+        <li><a href="ways-to-travel.html">Experiences</a></li>
+        <li><a href="ways-to-travel.html">City Tours</a></li>
+        <li><a href="ways-to-travel.html">Wildlife</a></li>
+        <li><a href="ways-to-travel.html">Wellness Retreat</a></li>
+      </ul>
+    </div>
+    <div>
+      <span class="footer-col-head">Quick Links</span>
+      <ul class="footer-links">
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="https://pangolinjourneys.com/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="https://pangolinjourneys.com/terms-and-conditions/">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+    <div>
+      <span class="footer-col-head">Contact</span>
+      <div class="footer-contact-item">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M7 1C4.79 1 3 2.79 3 5c0 3 4 8 4 8s4-5 4-8c0-2.21-1.79-4-4-4zm0 5.5A1.5 1.5 0 1 1 7 3.5a1.5 1.5 0 0 1 0 3z" fill="currentColor" opacity=".6"/></svg>
+        Chabahil, Kathmandu
+      </div>
+      <div class="footer-contact-item">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M2 2h3l1.5 3.5L5 7a9 9 0 0 0 2 2l1.5-1.5L12 9v3a1 1 0 0 1-1 1A10 10 0 0 1 1 3a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.2" opacity=".6"/></svg>
+        <span><a href="tel:+9779849227573">+977 9849227573</a></span>
+      </div>
+      <div class="footer-contact-item">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><rect x="1" y="3" width="12" height="8" rx="1" stroke="currentColor" stroke-width="1.2" opacity=".6"/><path d="M1 4l6 4 6-4" stroke="currentColor" stroke-width="1.2" opacity=".6"/></svg>
+        <span><a href="mailto:info@pangolinjourneys.com">info@pangolinjourneys.com</a></span>
+      </div>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/pangolinjourneys/" class="footer-social-link" aria-label="Instagram" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="https://wa.me/9779849227573" class="footer-social-link" aria-label="WhatsApp" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.965 9.965 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 8.5s.5 1 2 2.5S13.5 13 14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+        <a href="https://www.youtube.com/@pangolinjourneys" class="footer-social-link" aria-label="YouTube" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M10 9.5l5 2.5-5 2.5V9.5z" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom container">Copyright &copy; 2026 Pangolin Journeys</div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

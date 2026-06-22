@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Pangolin Journeys</title>
+<link rel="icon" href="https://pangolinjourneys.com/wp-content/uploads/2026/05/cropped-cropped-Pangolin-Journeys-Official-Small-03-e1779293490560-32x32.png" sizes="32x32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.contact { background: var(--cream); padding: clamp(4.5rem, 9vh, 8rem) 0; }
+.contact__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: clamp(2.5rem, 6vw, 6rem);
+  align-items: start;
+}
+@media (max-width: 880px) { .contact__grid { grid-template-columns: 1fr; gap: 3rem; } }
+
+/* Left rail */
+.contact__intro h2 {
+  font-weight: 700;
+  font-size: clamp(1.75rem, 2.75vw, 2.75rem);
+  line-height: 1.08;
+  letter-spacing: -0.014em;
+  color: var(--green);
+  margin-bottom: 1rem;
+  text-wrap: balance;
+}
+.contact__intro p {
+  font-size: clamp(1.0625rem, 1.2vw, 1.2rem);
+  line-height: 1.7;
+  color: #3a3c37;
+  max-width: 44ch;
+  margin-bottom: 2.5rem;
+}
+.contact__detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.875rem;
+  padding: 1.125rem 0;
+  border-top: 1px solid rgba(1,54,49,0.12);
+}
+.contact__detail:last-of-type { border-bottom: 1px solid rgba(1,54,49,0.12); }
+.contact__detail svg { color: var(--olive); flex-shrink: 0; margin-top: 3px; }
+.contact__detail-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.5625rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--olive);
+  display: block;
+  margin-bottom: 0.2rem;
+}
+.contact__detail-value { font-size: 1.0625rem; color: var(--ink); }
+.contact__detail-value a { transition: color 200ms; }
+.contact__detail-value a:hover { color: var(--green); }
+
+.contact__socials { display: flex; gap: 0.625rem; margin-top: 2rem; }
+.contact__social {
+  width: 40px; height: 40px;
+  border: 1.5px solid rgba(1,54,49,0.2);
+  display: grid; place-items: center;
+  color: var(--green);
+  transition: background 200ms, color 200ms, border-color 200ms, transform 140ms var(--ease-out-quart);
+}
+.contact__social:hover { background: var(--green); color: var(--gold); border-color: var(--green); }
+.contact__social:active { transform: scale(0.92); }
+
+/* Form card */
+.contact__form {
+  background: #fff;
+  padding: clamp(1.75rem, 3.5vw, 2.75rem);
+  border: 1px solid rgba(1,54,49,0.1);
+}
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+@media (max-width: 480px) { .form-row { grid-template-columns: 1fr; } }
+.field { margin-bottom: 1.25rem; }
+.field label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.625rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--olive);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.0625rem;
+  color: var(--ink);
+  background: var(--cream);
+  border: 1px solid rgba(1,54,49,0.15);
+  padding: 0.75rem 0.9rem;
+  transition: border-color 200ms, box-shadow 200ms;
+}
+.field input::placeholder,
+.field textarea::placeholder { color: #8a8c86; }
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px rgba(1,54,49,0.08);
+}
+.field textarea { resize: vertical; min-height: 130px; }
+.contact__form .btn { width: 100%; justify-content: center; margin-top: 0.5rem; }
+.form-note {
+  font-size: 0.9375rem;
+  color: #555751;
+  text-align: center;
+  margin-top: 1rem;
+  font-style: italic;
+}
+.form-success {
+  display: none;
+  background: var(--green);
+  color: var(--gold);
+  padding: 1rem 1.25rem;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.8125rem;
+  letter-spacing: 0.05em;
+  margin-top: 1.25rem;
+}
+.form-success.is-shown { display: block; }
+</style>
+</head>
+<body>
+
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+  <button class="mobile-nav__close" id="mobile-nav-close" aria-label="Close menu">&#x2715;</button>
+  <a href="index.html">Home</a>
+  <a href="destinations.html">Destinations</a>
+  <a href="ways-to-travel.html">Ways to Travel</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<header class="site-header" id="site-header">
+  <a href="index.html" class="header-logo" aria-label="Pangolin Journeys — Home">
+    <img class="logo-light" src="https://pangolinjourneys.com/wp-content/uploads/2026/05/Pangolin-Journeys-Header-Logo-03-e1779293275939.png" alt="Pangolin Journeys" width="160" height="40">
+    <img class="logo-dark" src="https://pangolinjourneys.com/wp-content/uploads/2026/05/Pangolin-Journeys-Header-Logo-04-e1779293095460.png" alt="Pangolin Journeys" width="160" height="40">
+  </a>
+  <nav class="header-nav" aria-label="Primary">
+    <a href="index.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="ways-to-travel.html">Ways to Travel</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+  </nav>
+  <button class="header-burger" aria-label="Open menu" id="burger-btn"><span></span><span></span><span></span></button>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="page-hero page-hero--image">
+  <img class="page-hero__bg"
+       src="https://images.unsplash.com/photo-1623268964161-a4d07243f8cc?auto=format&fit=crop&w=2560&q=80"
+       srcset="https://images.unsplash.com/photo-1623268964161-a4d07243f8cc?auto=format&fit=crop&w=1280&q=80 1280w,
+              https://images.unsplash.com/photo-1623268964161-a4d07243f8cc?auto=format&fit=crop&w=1920&q=80 1920w,
+              https://images.unsplash.com/photo-1623268964161-a4d07243f8cc?auto=format&fit=crop&w=2560&q=80 2560w,
+              https://images.unsplash.com/photo-1623268964161-a4d07243f8cc?auto=format&fit=crop&w=3840&q=80 3840w"
+       sizes="100vw"
+       alt="Boudhanath Stupa with prayer flags rising over the Kathmandu Valley, Nepal" loading="eager" fetchpriority="high">
+  <div class="page-hero__inner container">
+    <span class="kicker">Say Hello</span>
+    <h1>Let's plan something slow.</h1>
+    <p>Tell us where your mind wanders — a peak, a valley, a festival you read about. We'll write back, not auto-reply.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+  <div class="container">
+    <div class="contact__grid">
+      <div class="contact__intro reveal">
+        <h2>We're a small team, and a real person reads every message.</h2>
+        <p>Based in Chabahil, Kathmandu — usually somewhere between the office and a trailhead. Expect a reply within a day or two.</p>
+
+        <div class="contact__detail">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 1.5C6 1.5 3.75 3.75 3.75 6.75c0 4 5.25 9.75 5.25 9.75s5.25-5.75 5.25-9.75C14.25 3.75 12 1.5 9 1.5z" stroke="currentColor" stroke-width="1.3"/><circle cx="9" cy="6.75" r="1.9" stroke="currentColor" stroke-width="1.3"/></svg>
+          <div><span class="contact__detail-label">Studio</span><span class="contact__detail-value">Chabahil, Kathmandu, Nepal</span></div>
+        </div>
+        <div class="contact__detail">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2.5 2.5h4l1.9 4.5L6.4 9a11 11 0 0 0 2.6 2.6l2-2 4.5 1.9v4a1.3 1.3 0 0 1-1.3 1.3A13 13 0 0 1 1.2 3.8 1.3 1.3 0 0 1 2.5 2.5z" stroke="currentColor" stroke-width="1.3"/></svg>
+          <div><span class="contact__detail-label">Phone &amp; WhatsApp</span><span class="contact__detail-value"><a href="tel:+9779849227573">+977 9849227573</a> · <a href="tel:+9779841950302">+977 9841950302</a></span></div>
+        </div>
+        <div class="contact__detail">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="1.5" y="3.5" width="15" height="11" rx="1.2" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 5l7.5 5 7.5-5" stroke="currentColor" stroke-width="1.3"/></svg>
+          <div><span class="contact__detail-label">Email</span><span class="contact__detail-value"><a href="mailto:info@pangolinjourneys.com">info@pangolinjourneys.com</a></span></div>
+        </div>
+
+        <div class="contact__socials">
+          <a href="https://www.instagram.com/pangolinjourneys/" class="contact__social" aria-label="Instagram" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://wa.me/9779849227573" class="contact__social" aria-label="WhatsApp" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.965 9.965 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 8.5s.5 1 2 2.5S13.5 13 14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+          <a href="https://www.youtube.com/@pangolinjourneys" class="contact__social" aria-label="YouTube" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M10 9.5l5 2.5-5 2.5V9.5z" fill="currentColor"/></svg></a>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <form class="contact__form reveal" id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Sherpa" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@email.com" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="interest">I'm interested in</label>
+            <select id="interest" name="interest">
+              <option>Treks</option>
+              <option>Culture</option>
+              <option>Wildlife</option>
+              <option>City Tours</option>
+              <option>Experiences</option>
+              <option>Wellness Retreat</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="when">Rough timing</label>
+            <input type="text" id="when" name="when" placeholder="e.g. Oct 2026">
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Tell us what you're dreaming of</label>
+          <textarea id="message" name="message" placeholder="A few weeks in the Annapurnas, a festival in the valley, somewhere genuinely remote…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--solid-green">Send Message</button>
+        <p class="form-note">We reply personally — usually within a day or two.</p>
+        <div class="form-success" id="form-success" role="status">Thanks — your message is on its way. We'll be in touch shortly.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid container">
+    <div class="footer-brand">
+      <img src="https://pangolinjourneys.com/wp-content/uploads/2026/05/Pangolin-Journeys-Header-Logo-03-e1779293275939.png" alt="Pangolin Journeys" width="140" height="35" loading="lazy">
+      <p>Curated, nature-first trips for those who want to be in it, not just see it.<br>Nepal and beyond.</p>
+    </div>
+    <div>
+      <span class="footer-col-head">Ways to Travel</span>
+      <ul class="footer-links">
+        <li><a href="ways-to-travel.html">Treks</a></li>
+        <li><a href="ways-to-travel.html">Culture</a></li>
+        <li><a href="ways-to-travel.html">Experiences</a></li>
+        <li><a href="ways-to-travel.html">City Tours</a></li>
+        <li><a href="ways-to-travel.html">Wildlife</a></li>
+        <li><a href="ways-to-travel.html">Wellness Retreat</a></li>
+      </ul>
+    </div>
+    <div>
+      <span class="footer-col-head">Quick Links</span>
+      <ul class="footer-links">
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="https://pangolinjourneys.com/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="https://pangolinjourneys.com/terms-and-conditions/">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+    <div>
+      <span class="footer-col-head">Contact</span>
+      <div class="footer-contact-item">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M7 1C4.79 1 3 2.79 3 5c0 3 4 8 4 8s4-5 4-8c0-2.21-1.79-4-4-4zm0 5.5A1.5 1.5 0 1 1 7 3.5a1.5 1.5 0 0 1 0 3z" fill="currentColor" opacity=".6"/></svg>
+        Chabahil, Kathmandu
+      </div>
+      <div class="footer-contact-item">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M2 2h3l1.5 3.5L5 7a9 9 0 0 0 2 2l1.5-1.5L12 9v3a1 1 0 0 1-1 1A10 10 0 0 1 1 3a1 1 0 0 1 1-1z" stroke="currentColor" stroke-width="1.2" opacity=".6"/></svg>
+        <span><a href="tel:+9779849227573">+977 9849227573</a></span>
+      </div>
+      <div class="footer-contact-item">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><rect x="1" y="3" width="12" height="8" rx="1" stroke="currentColor" stroke-width="1.2" opacity=".6"/><path d="M1 4l6 4 6-4" stroke="currentColor" stroke-width="1.2" opacity=".6"/></svg>
+        <span><a href="mailto:info@pangolinjourneys.com">info@pangolinjourneys.com</a></span>
+      </div>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/pangolinjourneys/" class="footer-social-link" aria-label="Instagram" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="https://wa.me/9779849227573" class="footer-social-link" aria-label="WhatsApp" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.965 9.965 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 8.5s.5 1 2 2.5S13.5 13 14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+        <a href="https://www.youtube.com/@pangolinjourneys" class="footer-social-link" aria-label="YouTube" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M10 9.5l5 2.5-5 2.5V9.5z" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom container">Copyright &copy; 2026 Pangolin Journeys</div>
+</footer>
+
+<script src="site.js"></script>
+<script>
+/* Client-side form feedback (no backend) */
+(function () {
+  const form = document.getElementById('contact-form');
+  const success = document.getElementById('form-success');
+  if (!form) return;
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    success.classList.add('is-shown');
+    form.querySelector('button[type="submit"]').textContent = 'Sent';
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>
