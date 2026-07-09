@@ -1,0 +1,812 @@
+[
+  {
+    "slug": "pottery-making-and-heritage",
+    "title": "Pottery Making and Heritage",
+    "way_slug": "experiences",
+    "destination_slug": "kathmandu-valley",
+    "location": "Kathmandu Valley, Nepal",
+    "hero_image": "https://images.unsplash.com/photo-1663060010422-a4b846aa1037?auto=format&fit=crop&w=2560&q=80",
+    "hero_image_alt": "Ornate pagoda temple with a gilded statue in Bhaktapur Durbar Square, Kathmandu Valley",
+    "tagline": "Three unhurried days in medieval Bhaktapur, your hands learning the wheel beside a Prajapati potter family while the old brick city turns slowly around you.",
+    "facts": [
+      {
+        "label": "Duration",
+        "value": "3 Days"
+      },
+      {
+        "label": "Max Altitude",
+        "value": "1,400 m"
+      },
+      {
+        "label": "Activity",
+        "value": "Experiences"
+      },
+      {
+        "label": "Region",
+        "value": "Bhaktapur"
+      },
+      {
+        "label": "Group Size",
+        "value": "2–6"
+      },
+      {
+        "label": "Best Season",
+        "value": "Oct–Apr"
+      }
+    ],
+    "overview_kicker": "The Journey",
+    "overview_title": "Three days, one medieval city, clay under your hands.",
+    "overview_body": "<p>Bhaktapur is the most intact of the Kathmandu Valley's three medieval cities, a UNESCO-listed warren of brick lanes, carved wooden windows and temple-lined squares where daily life still moves to the rhythm of ritual and craft. We base ourselves here for three full days, long enough for the city to stop being a sight and start becoming familiar.</p><p>At the heart of the journey is Pottery Square, where the Prajapati community has thrown clay for generations. You will not watch from behind a rope. A potter family takes you on as a beginner: wedging local valley clay, centring it on the kick-wheel, coaxing up the walls of a simple bowl or oil lamp, then carrying it out to dry in the sun among rows of finished pots.</p><p>Between sessions at the wheel we wander the living heritage that surrounds you — the five-tiered Nyatapola in Taumadhi Square, the wood-carved Dattatreya temple and its quiet eastern lanes, and a cup of thick, clay-set juju dhau, the king of yoghurts. Few places, long stays, the pace of the land.</p>",
+    "price_currency": "$",
+    "price_from": 640,
+    "price_per": "per person · small group",
+    "highlights": [
+      "Hands-on with a Prajapati potter family",
+      "Three nights, one medieval city",
+      "UNESCO Durbar and Taumadhi squares",
+      "Slow, local-led, genuinely unhurried"
+    ],
+    "itinerary": [
+      {
+        "days_label": "Day 1",
+        "title": "Arrive into the old city",
+        "body": "Settle into a restored Newar guesthouse inside the walls and let the afternoon be slow. We walk Durbar Square and Taumadhi Square at golden hour, standing beneath the towering Nyatapola, and end with juju dhau in a courtyard as the bells start for evening puja."
+      },
+      {
+        "days_label": "Day 2",
+        "title": "At the wheel in Pottery Square",
+        "body": "The full day belongs to clay. With the Prajapati family you wedge valley clay, centre it on the kick-wheel and throw your first vessels, breaking only for a homemade Newar lunch. By late afternoon your pots join the rows drying in the square."
+      },
+      {
+        "days_label": "Day 3",
+        "title": "Wood, carving and a last firing",
+        "body": "We walk east to quieter Dattatreya Square to read its astonishing wood-carved facades and the Peacock Window, then return to glaze and see our pieces through the traditional straw-and-sawdust kiln. A final unhurried wander before farewells."
+      }
+    ],
+    "included_title": "What's included",
+    "whats_included": [
+      "3 nights in a restored Newar heritage guesthouse",
+      "Multi-session private pottery tuition with a Prajapati family",
+      "All clay, tools, firing and your finished pieces to keep",
+      "Daily breakfast and two home-cooked Newar meals",
+      "Local English-speaking guide and Bhaktapur entry permit"
+    ],
+    "not_included_title": "Not included",
+    "not_included": [
+      "International and domestic flights to Kathmandu",
+      "Nepal entry visa fees",
+      "Airport and intercity transfers (arranged on request)",
+      "Lunches and dinners not specified above",
+      "Travel insurance, tips and personal expenses"
+    ],
+    "cta_kicker": "Ready When You Are",
+    "cta_title": "Let's find the right window for this one.",
+    "cta_body": "Tell us your rough dates and group size — we'll shape the rest around you.",
+    "card_image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/1646750033013-600x810.jpg",
+    "card_image_alt": "Pottery Making and Heritage",
+    "card_meta": [
+      {
+        "label": "Duration",
+        "value": "3 Days"
+      },
+      {
+        "label": "Activity",
+        "value": "Experiences"
+      },
+      {
+        "label": "Altitude",
+        "value": "1,400 m"
+      }
+    ],
+    "duration_days": 3,
+    "is_featured": true,
+    "order": 0,
+    "gallery": [
+      {
+        "image": "https://images.unsplash.com/photo-1663060010422-a4b846aa1037?auto=format&fit=crop&w=2000&q=80",
+        "alt": "Ornate pagoda temple with a gilded statue in Bhaktapur Durbar Square, Kathmandu Valley"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1753164725849-54c0698969e5?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A potter's clay-covered hands shaping a vessel on a spinning pottery wheel"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1764507768797-5b7de6eedcb7?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Hands centring and pulling up wet clay on a traditional potter's wheel"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1667800579976-23c3e0aaa602?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Brick temple with a steep stone stairway in a Bhaktapur heritage square"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1650731657583-c97ae3e9916b?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Tiered Newar temple with a red-tiled roof in the old city of Bhaktapur"
+      }
+    ]
+  },
+  {
+    "slug": "day-retreat-in-kathmandu",
+    "title": "Day Retreat in Kathmandu",
+    "way_slug": "wellness-retreat",
+    "destination_slug": "kathmandu-valley",
+    "location": "Kathmandu Valley, Nepal",
+    "hero_image": "https://images.unsplash.com/photo-1486911278844-a81c5267e227?auto=format&fit=crop&w=2560&q=80",
+    "hero_image_alt": "A snow-capped Himalayan peak rising into a moody dawn sky above the Kathmandu Valley",
+    "tagline": "Five unhurried days along the quiet rim of the Kathmandu Valley, where mornings begin with mountain light and breath, and the days are built to genuinely reset you.",
+    "facts": [
+      {
+        "label": "Duration",
+        "value": "5 Days"
+      },
+      {
+        "label": "Max Altitude",
+        "value": "1,400 m"
+      },
+      {
+        "label": "Activity",
+        "value": "Wellness"
+      },
+      {
+        "label": "Region",
+        "value": "Kathmandu Valley"
+      },
+      {
+        "label": "Group Size",
+        "value": "2–8"
+      },
+      {
+        "label": "Best Season",
+        "value": "Year-round · best Oct–Apr"
+      }
+    ],
+    "overview_kicker": "The Journey",
+    "overview_title": "Days built around stillness, not sights.",
+    "overview_body": "<p>This is a retreat in the truest sense: not a tour of temples, but a slow settling into the valley's quieter edges. We base ourselves away from Kathmandu's noise, on hillsides where the mornings open onto the Himalaya and the loudest sound is wind through prayer flags. The days are spaced to leave room for nothing in particular.</p><p>Each day is shaped around stillness rather than sights. Gentle yoga and guided breathwork at first light, simple sattvic meals cooked with intention, long unhurried afternoons, and time at genuinely sacred places: the hilltop monastery at Namobuddha, the cave at Pharping where Padmasambhava is said to have meditated, the calm of Neydo's courtyards. A local Ayurvedic practitioner and a meditation teacher travel the journey with you.</p><p>We keep the group small and the schedule loose on purpose. There is nothing to rush toward and nothing to tick off. By the time you close with a dawn kora at Boudhanath, the pace will have done its quiet work, and you'll leave rested in a way a weekend never manages.</p>",
+    "price_currency": "$",
+    "price_from": 980,
+    "price_per": "per person · small group",
+    "highlights": [
+      "Daily yoga, breathwork and guided meditation",
+      "Sacred valley-edge places, away from the crowds",
+      "Sattvic meals and a personal Ayurveda consultation",
+      "Deliberately slow — fewer places, real rest"
+    ],
+    "itinerary": [
+      {
+        "days_label": "Day 1",
+        "title": "Arrival & settling — Dhulikhel hillside",
+        "body": "A gentle drive east out of the city to the hillside above Dhulikhel, where the valley opens to the eastern Himalaya. The afternoon is yours to unwind. We meet for a quiet breathwork session at dusk, a light sattvic supper, and an early night — the retreat begins by slowing down, not starting up."
+      },
+      {
+        "days_label": "Day 2",
+        "title": "Mountain mornings & Ayurveda",
+        "body": "Wake before the light for gentle yoga on the terrace as the peaks from Langtang to Numbur turn gold. After a slow breakfast, a one-to-one consultation with our Ayurvedic practitioner shapes the food and rest of your week. The afternoon is unstructured: walk the ridge trails, sit, or simply do nothing at all."
+      },
+      {
+        "days_label": "Day 3",
+        "title": "Namobuddha — stillness on the hill",
+        "body": "A short journey to Namobuddha, the hilltop monastery of Thrangu Tashi Yangtse, one of the valley's most sacred sites. We join the rhythm of the place — meditation, the low sound of monks at prayer, a simple monastery-style lunch — and walk the kora at our own pace. Long, quiet, restorative."
+      },
+      {
+        "days_label": "Day 4",
+        "title": "Pharping & Neydo — caves and courtyards",
+        "body": "To the valley's southern rim and Pharping, where Guru Padmasambhava is said to have meditated in the Asura cave. We sit in the cave's cool quiet, then move to the calm courtyards of Neydo monastery for guided practice and rest. An afternoon of gentle yoga and a sound-bowl meditation closes the day."
+      },
+      {
+        "days_label": "Day 5",
+        "title": "Boudhanath dawn kora & farewell",
+        "body": "An early start for the dawn kora at Boudhanath, walking the great stupa clockwise with the morning crowd of pilgrims as butter lamps flicker and the city wakes slowly around it. A final unhurried breakfast, a closing sit, and onward travel — carrying the quiet with you."
+      }
+    ],
+    "included_title": "What's included",
+    "whats_included": [
+      "4 nights in calm, locally-run hillside and valley-edge stays",
+      "All sattvic meals, herbal teas and a personal Ayurveda consultation",
+      "Daily guided yoga, breathwork and meditation with a resident teacher",
+      "Private transfers throughout the valley and all monastery entry fees",
+      "A local guide and small group size (2–8 guests)"
+    ],
+    "not_included_title": "Not included",
+    "not_included": [
+      "International and domestic flights to and from Kathmandu",
+      "Nepal entry visa and travel insurance",
+      "Optional Ayurvedic spa treatments and massages",
+      "Personal expenses, donations and tips",
+      "Anything not specified as included above"
+    ],
+    "cta_kicker": "Ready When You Are",
+    "cta_title": "Let's find the right window for this one.",
+    "cta_body": "Tell us your rough dates and group size — we'll shape the rest around you.",
+    "card_image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/dremati-rudraksha-4762245_1920-600x810.jpg",
+    "card_image_alt": "Day Retreat in Kathmandu",
+    "card_meta": [
+      {
+        "label": "Duration",
+        "value": "5 Days"
+      },
+      {
+        "label": "Activity",
+        "value": "Wellness"
+      },
+      {
+        "label": "Altitude",
+        "value": "1,400 m"
+      }
+    ],
+    "duration_days": 5,
+    "is_featured": true,
+    "order": 1,
+    "gallery": [
+      {
+        "image": "https://images.unsplash.com/photo-1486911278844-a81c5267e227?auto=format&fit=crop&w=2000&q=80",
+        "alt": "A snow-capped Himalayan peak rising into a moody dawn sky above the Kathmandu Valley"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Cloud drifting across high snow-covered Himalayan peaks seen from a quiet valley ridge"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A white Buddhist stupa with prayer flags on a hillside, snow mountains rising behind it"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1593811167562-9cef47bfc4d7?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A person seated cross-legged holding a Tibetan singing bowl, incense smoke curling in soft light"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1605640840605-14ac1855827b?w=1600&q=80&auto=format&fit=crop",
+        "alt": "The golden-spired Boudhanath stupa at warm light, ringed by the rooftops of Kathmandu"
+      }
+    ]
+  },
+  {
+    "slug": "kathmandu-valley-heritage-tour",
+    "title": "Kathmandu Valley Heritage Tour",
+    "way_slug": "culture",
+    "destination_slug": "kathmandu-valley",
+    "location": "Kathmandu Valley, Nepal",
+    "hero_image": "https://images.unsplash.com/photo-1585597800810-07a63ea8e983?auto=format&fit=crop&w=2560&q=80",
+    "hero_image_alt": "Patan Durbar Square at dusk, the stone Krishna Mandir and a gilded Newar pagoda glowing over the brick plaza",
+    "tagline": "Five unhurried days among the valley's seven UNESCO monument zones, taking each Durbar Square, stupa and temple one at a time, with long hours in living Newar courtyards and craft lanes.",
+    "facts": [
+      {
+        "label": "Duration",
+        "value": "5 Days"
+      },
+      {
+        "label": "Max Altitude",
+        "value": "1,400 m"
+      },
+      {
+        "label": "Activity",
+        "value": "Culture"
+      },
+      {
+        "label": "Region",
+        "value": "Kathmandu Valley"
+      },
+      {
+        "label": "Group Size",
+        "value": "2–8"
+      },
+      {
+        "label": "Best Season",
+        "value": "Year-round · best Oct–Apr"
+      }
+    ],
+    "overview_kicker": "The Journey",
+    "overview_title": "Seven World Heritage sites, read one at a time.",
+    "overview_body": "<p>The Kathmandu Valley holds seven UNESCO World Heritage monument zones within an hour of one another: the three royal Durbar Squares of Kathmandu, Patan and Bhaktapur; the hilltop stupa of Swayambhunath and the great dome of Boudhanath; the riverside shrine of Pashupatinath; and Changu Narayan, the valley's oldest standing temple. Most tours try to tick all seven in two frantic days. We give them five.</p><p>Our pace is deliberately slow: one site in the morning, perhaps a second after lunch, and the rest of the day spent in the neighbourhoods that built them. You sit in a Patan bahal while a metalworker finishes a deity by the lost-wax method, watch clay turn on the wheel at Bhaktapur's Pottery Square, and lose an afternoon in the brick lanes of Kirtipur, where the crowds thin and Newar life carries on as it has for centuries.</p><p>A resident Newar guide travels with you throughout, and time is left open for tea, for courtyards you stumble upon, for conversations that don't fit an itinerary. This is the valley read as a living culture rather than a checklist of monuments — fewer places, longer stays, and the room to actually understand what you are looking at.</p>",
+    "price_currency": "$",
+    "price_from": 940,
+    "price_per": "per person · small group",
+    "highlights": [
+      "All seven UNESCO monument zones, unhurried",
+      "Resident Newar guide and time in working bahals",
+      "Gentle valley altitude, comfortable for all",
+      "Clearest light and skies, October to April"
+    ],
+    "itinerary": [
+      {
+        "days_label": "Day 1",
+        "title": "Kathmandu Durbar Square & old-city lanes",
+        "body": "Arrive and settle, then walk into Hanuman Dhoka — the old royal complex with its tiered pagodas, the Kumari Ghar (home of the living goddess) and Kasthamandap. We move slowly through the surrounding lanes of Asan and Indra Chowk, ending with tea as the square empties of day-trippers."
+      },
+      {
+        "days_label": "Day 2",
+        "title": "Swayambhunath & a Newar afternoon",
+        "body": "A morning climb to Swayambhunath, the gilded hilltop stupa watched over by the Buddha's eyes and circled by pilgrims, prayer flags and resident monkeys. Afternoon is unstructured: a quiet wander through nearby neighbourhoods, a butter-lamp lit at dusk, and time simply to sit with the view over the valley."
+      },
+      {
+        "days_label": "Day 3",
+        "title": "Patan — Lalitpur, the city of art",
+        "body": "A full day in Patan, the valley's artistic heart and a designated World Craft City. We linger in Patan Durbar Square and its courtyards, then step into working bahals to watch metalworkers cast deities by the lost-wax method and thangka painters at their fine detail. Lunch is Newar; the afternoon unfolds at its own pace."
+      },
+      {
+        "days_label": "Day 4",
+        "title": "Bhaktapur & Pottery Square",
+        "body": "The best-preserved of the three royal cities. We give Bhaktapur a whole day — Durbar Square, the five-storey Nyatapola temple, and the clay wheels of Pottery Square, where potters work as they have for generations. Between sites, we slow down for juju dhau and the rhythm of the brick squares."
+      },
+      {
+        "days_label": "Day 5",
+        "title": "Changu Narayan, Boudhanath & Pashupatinath",
+        "body": "We finish with the valley's spiritual triangle. Morning at Changu Narayan, the oldest temple in the valley, rich with early stone and woodwork. Then the great stupa of Boudhanath for a kora among Tibetan pilgrims, and Pashupatinath on the Bagmati at dusk, where the evening aarti closes the journey."
+      }
+    ],
+    "included_title": "What's included",
+    "whats_included": [
+      "All UNESCO monument-zone entry fees for the seven sites",
+      "Resident Newar guide throughout the five days",
+      "Private vehicle and driver for all valley transfers",
+      "Daily breakfast plus selected Newar lunches and a welcome dinner",
+      "Craft-workshop and courtyard visits with local artisans"
+    ],
+    "not_included_title": "Not included",
+    "not_included": [
+      "International flights and Nepal visa",
+      "Accommodation (curated boutique options on request)",
+      "Lunches and dinners not specified above",
+      "Travel insurance, tips and personal expenses",
+      "Optional activities and inner-sanctum access (Hindus only)"
+    ],
+    "cta_kicker": "Ready When You Are",
+    "cta_title": "Let's find the right window for this one.",
+    "cta_body": "Tell us your rough dates and group size — we'll shape the rest around you.",
+    "card_image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/Screenshot-2026-06-15-210727-600x810.png",
+    "card_image_alt": "Kathmandu Valley Heritage Tour",
+    "card_meta": [
+      {
+        "label": "Duration",
+        "value": "5 Days"
+      },
+      {
+        "label": "Activity",
+        "value": "Culture"
+      },
+      {
+        "label": "Altitude",
+        "value": "1,400 m"
+      }
+    ],
+    "duration_days": 5,
+    "is_featured": true,
+    "order": 2,
+    "gallery": [
+      {
+        "image": "https://images.unsplash.com/photo-1585597800810-07a63ea8e983?auto=format&fit=crop&w=2000&q=80",
+        "alt": "Patan Durbar Square at dusk, the stone Krishna Mandir and a gilded Newar pagoda glowing over the brick plaza"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1623492701902-47dc207df5dc?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A tiered Newar pagoda rising above Bhaktapur's tiled rooftops with the valley hills behind in golden light"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1718208012892-b1356bebf854?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Carved wooden struts and stacked roofs of a Newar pagoda temple in Kathmandu's old city"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1655827660902-fd200443d7b9?w=1600&q=80&auto=format&fit=crop",
+        "alt": "The golden pagoda roof of Pashupatinath temple rising above the rooftops of Kathmandu"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1581590883185-76ddc504f9c8?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A street corner in Bhaktapur with old Newar brick houses and a porter carrying a traditional doko basket"
+      }
+    ]
+  },
+  {
+    "slug": "chitwan-national-park-wildlife-trip",
+    "title": "Chitwan National Park Wildlife Trip",
+    "way_slug": "wildlife",
+    "destination_slug": "chitwan",
+    "location": "Chitwan, Nepal",
+    "hero_image": "https://images.unsplash.com/photo-1541414779316-956a5084c0d4?auto=format&fit=crop&w=2560&q=80",
+    "hero_image_alt": "A greater one-horned rhinoceros standing in tall grassland in the Terai lowlands of Nepal",
+    "tagline": "Five unhurried days in Nepal's subtropical Terai, tracking one-horned rhino, gharial and birdlife on foot, by canoe and in the quiet hours wildlife actually moves.",
+    "facts": [
+      {
+        "label": "Duration",
+        "value": "5 Days"
+      },
+      {
+        "label": "Max Altitude",
+        "value": "416 m"
+      },
+      {
+        "label": "Activity",
+        "value": "Wildlife"
+      },
+      {
+        "label": "Region",
+        "value": "Chitwan"
+      },
+      {
+        "label": "Group Size",
+        "value": "2–8"
+      },
+      {
+        "label": "Best Season",
+        "value": "Oct–Mar"
+      }
+    ],
+    "overview_kicker": "The Journey",
+    "overview_title": "The jungle, watched well rather than ticked off.",
+    "overview_body": "<p>Chitwan is Nepal's first national park and one of South Asia's last great stands of lowland sal forest, riverine grassland and oxbow marsh. It holds roughly 700 greater one-horned rhino, around 500 recorded bird species, gharial and mugger crocodile along the Rapti and Narayani rivers, and a thin, real chance of Bengal tiger. We come here to slow down inside it, not to tick it off.</p><p>This is a walking-and-water journey, not a checklist safari. With a licensed naturalist we move on foot through the buffer-zone forest, drift the Rapti in a dugout canoe at first light, and take a single measured jeep transect into the core. There is no elephant-back riding here; instead we visit the elephant breeding and conservation context on foot and let the animals keep their distance and their dignity.</p><p>Based in and around Sauraha on the park's northern edge, days are built around the cool hours when wildlife is active and long unhurried middles for the riverbank, the Tharu villages, and the gharial breeding centre that has quietly pulled the species back from near-extinction. Fewer sightings chased harder, more time spent watching well.</p>",
+    "price_currency": "$",
+    "price_from": 890,
+    "price_per": "per person · small group",
+    "highlights": [
+      "Patient, naturalist-led time — walks, canoe, one core jeep",
+      "Ethical, walking-based — no elephant-back riding",
+      "Dugout canoe on the Rapti for gharial and birdlife",
+      "An evening with a local Tharu community"
+    ],
+    "itinerary": [
+      {
+        "days_label": "Day 1",
+        "title": "Arrival in Sauraha & the Rapti at dusk",
+        "body": "Transfer to Sauraha on Chitwan's northern edge and settle into our riverside base. As the heat eases, an unhurried walk along the Rapti riverbank with our naturalist for an orientation to the park's grasslands and the rhino, deer and birds that gather at the water's edge at sundown."
+      },
+      {
+        "days_label": "Day 2",
+        "title": "Canoe at first light & jungle on foot",
+        "body": "Pre-dawn down to the river for a silent dugout-canoe drift on the Rapti — gharial and mugger basking, kingfishers and storks waking. We land and continue on a slow guided jungle walk through sal forest and grassland, reading tracks and alarm calls rather than racing between sightings."
+      },
+      {
+        "days_label": "Day 3",
+        "title": "Into the core & the gharial breeding centre",
+        "body": "A single measured jeep transect into the park's core zone for the best chance of rhino in the open and, if the day grants it, the rare flicker of tiger. We visit the gharial breeding centre — where hatchlings are raised for release into the rivers — for the conservation story behind the water."
+      },
+      {
+        "days_label": "Day 4",
+        "title": "Bis Hazari lakes & a Tharu evening",
+        "body": "A slower morning birding the Bishazari Tal wetland, a Ramsar site rich in migratory and resident species, then time on foot among Tharu farmsteads and mustard fields. The evening is spent with a local Tharu community — food, stick dance and the lived history of people who have shared this forest for generations."
+      },
+      {
+        "days_label": "Day 5",
+        "title": "Dawn walk & elephant conservation, departure",
+        "body": "A final early walk for the cool active hours, then a visit to the elephant conservation and breeding context — entirely on foot, no riding — to understand the work and the welfare questions around these animals. Late breakfast by the river before onward transfer."
+      }
+    ],
+    "included_title": "What's included",
+    "whats_included": [
+      "National park entry permits and all buffer-zone fees",
+      "Licensed naturalist wildlife guide throughout",
+      "4 nights riverside lodge accommodation near Sauraha",
+      "All activities: canoe, jungle walks, one core jeep, gharial centre, Tharu evening",
+      "All meals as per itinerary and in-park transport"
+    ],
+    "not_included_title": "Not included",
+    "not_included": [
+      "International and domestic flights to and from Nepal",
+      "Transport between Kathmandu/Pokhara and Chitwan (on request)",
+      "Travel insurance and any medical costs",
+      "Personal expenses, drinks and gratuities",
+      "Nepal visa fees and items of a personal nature"
+    ],
+    "cta_kicker": "Ready When You Are",
+    "cta_title": "Let's find the right window for this one.",
+    "cta_body": "Tell us your rough dates and group size — we'll shape the rest around you.",
+    "card_image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/Chitwan_national_Park-600x810.jpg",
+    "card_image_alt": "Chitwan National Park Wildlife Trip",
+    "card_meta": [
+      {
+        "label": "Duration",
+        "value": "5 Days"
+      },
+      {
+        "label": "Activity",
+        "value": "Wildlife"
+      },
+      {
+        "label": "Altitude",
+        "value": "416 m"
+      }
+    ],
+    "duration_days": 5,
+    "is_featured": true,
+    "order": 3,
+    "gallery": [
+      {
+        "image": "https://images.unsplash.com/photo-1541414779316-956a5084c0d4?auto=format&fit=crop&w=2000&q=80",
+        "alt": "A greater one-horned rhinoceros standing in tall grassland in the Terai lowlands of Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1696482394240-6a57f0e00186?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A one-horned rhino grazing in subtropical grassland"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1640636013456-05de539773b8?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A quiet jungle river winding through dense green riverine forest"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1444464666168-49d633b86797?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A brightly coloured kingfisher perched by the water, one of Chitwan's many bird species"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1468221296755-1c53a9dbcd54?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A wooden dugout canoe on a calm river at first light"
+      }
+    ]
+  },
+  {
+    "slug": "nar-phu-valley-trek",
+    "title": "Nar Phu Valley Trek",
+    "way_slug": "treks",
+    "destination_slug": null,
+    "location": "Nepal, Remote",
+    "hero_image": "https://images.unsplash.com/photo-1608275565739-c0be72b1da5e?auto=format&fit=crop&w=2560&q=80",
+    "hero_image_alt": "Buddhist chorten in a high desert valley, Upper Mustang, Nepal Himalaya",
+    "tagline": "Eighteen days into one of the last restricted valleys of the Annapurna region — medieval villages, a high pass, and Tibetan Buddhist life lived much as it was centuries ago.",
+    "facts": [
+      {
+        "label": "Duration",
+        "value": "18 Days"
+      },
+      {
+        "label": "Max Altitude",
+        "value": "5,416 m"
+      },
+      {
+        "label": "Activity",
+        "value": "Trekking"
+      },
+      {
+        "label": "Region",
+        "value": "Nar Phu"
+      },
+      {
+        "label": "Group Size",
+        "value": "2–8"
+      },
+      {
+        "label": "Best Season",
+        "value": "Mar–May · Sep–Nov"
+      }
+    ],
+    "overview_kicker": "The Journey",
+    "overview_title": "A valley that time forgot, walked at the pace it deserves.",
+    "overview_body": "<p>Tucked behind the Annapurnas and only opened to travellers in 2003, the Nar Phu valley is a pocket of old Tibet inside Nepal. Stone-and-timber villages cling to cliffs, prayer flags snap over high pastures, and the trail sees a fraction of the foot traffic of the famous circuits.</p><p>We cross the Kang La pass at 5,416 metres, spend unhurried days in Nar and Phu themselves — not just passing through — and acclimatise the way the body actually needs to. Nights are in tea houses and homestays; meals are what the valley grows. A local guide who knows these families walks with you the whole way.</p><p>This is a journey for people who'd rather earn their solitude than queue for a view. It asks for time and a willingness to go slow. It gives back something most travel never touches.</p>",
+    "price_currency": "$",
+    "price_from": 2480,
+    "price_per": "per person · small group",
+    "highlights": [
+      "Private & small-group departures",
+      "Restricted-area permits handled",
+      "Local guide & porter support",
+      "Fully customisable dates"
+    ],
+    "itinerary": [
+      {
+        "days_label": "Days 1–2",
+        "title": "Kathmandu & the drive to Koto",
+        "body": "Settle into Kathmandu, sort permits, and meet your guide over dinner. The next morning we drive west along the Marsyangdi to Koto, where the Nar Phu trail leaves the main Annapurna circuit behind."
+      },
+      {
+        "days_label": "Days 3–5",
+        "title": "Into the gorge — Koto to Phu",
+        "body": "A steep, dramatic climb through a forested gorge, past waterfalls and the first chortens. We reach Phu, a fortress-like village of around forty houses, and spend a full day there — exploring Tashi Lhakhang monastery and simply being present in a place few outsiders see."
+      },
+      {
+        "days_label": "Days 6–8",
+        "title": "Phu to Nar via Mahendra Pul",
+        "body": "We traverse to Nar, crossing the high suspension bridge at Mahendra Pul and climbing past a cluster of monasteries. Nar is greener, gentler — terraced barley fields and a warm welcome. An acclimatisation day here sets us up for the pass."
+      },
+      {
+        "days_label": "Days 9–11",
+        "title": "Kang La pass — 5,416 m",
+        "body": "An early, cold start for the Kang La. The reward at the top: a full panorama of Annapurna II, Gangapurna, and Tilicho Peak. We descend to Ngawal and rejoin the wider world at Manang, where the apple pie is, frankly, excellent."
+      },
+      {
+        "days_label": "Days 12–16",
+        "title": "Manang to Tilicho & back to road",
+        "body": "An optional side trip toward Tilicho Lake — one of the highest lakes in the world — before the long, scenic descent back toward the roadhead. The landscape softens by the day, from high desert to forest to terraced farmland."
+      },
+      {
+        "days_label": "Days 17–18",
+        "title": "Return to Kathmandu",
+        "body": "Drive back to Kathmandu for a hot shower, a final dinner together, and a day to wander the old city before flights home — or onward to wherever the next journey takes you."
+      }
+    ],
+    "included_title": "What's included",
+    "whats_included": [
+      "All restricted-area permits & TIMS",
+      "Licensed local guide & porter support",
+      "Tea-house & homestay accommodation",
+      "All ground transport to and from the trail",
+      "Meals on trek & daily breakfast in the city"
+    ],
+    "not_included_title": "Not included",
+    "not_included": [
+      "International flights to Kathmandu",
+      "Travel & high-altitude insurance",
+      "Nepal entry visa",
+      "Lunches & dinners in Kathmandu",
+      "Tips for guide and porters"
+    ],
+    "cta_kicker": "Ready When You Are",
+    "cta_title": "Let's find the right window for this one.",
+    "cta_body": "Tell us your rough dates and group size — we'll shape the rest around you.",
+    "card_image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/Chorten_Dolpo_Dho-Tarap-valley-600x810.jpg",
+    "card_image_alt": "Nar Phu Valley Trek",
+    "card_meta": [
+      {
+        "label": "Duration",
+        "value": "18 Days"
+      },
+      {
+        "label": "Activity",
+        "value": "Treks"
+      },
+      {
+        "label": "Altitude",
+        "value": "5,416 m"
+      }
+    ],
+    "duration_days": 18,
+    "is_featured": true,
+    "order": 4,
+    "gallery": [
+      {
+        "image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/Chorten_Dolpo_Dho-Tarap-valley-600x810.jpg",
+        "alt": "Chorten in the high valley"
+      },
+      {
+        "image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/Manaslu-600x810.png",
+        "alt": "Snow peaks above the trail"
+      },
+      {
+        "image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/1653081220971-600x810.jpg",
+        "alt": "High valley village"
+      },
+      {
+        "image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/Annapurna_Base_Camp_Ghandruk_Nepal_Unsplash-600x810.jpg",
+        "alt": "Annapurna panorama"
+      },
+      {
+        "image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/1636308583380-600x810.jpg",
+        "alt": "Walled village in the high desert"
+      }
+    ]
+  },
+  {
+    "slug": "upper-mustang-forbidden-trek",
+    "title": "Upper Mustang Forbidden Trek",
+    "way_slug": "treks",
+    "destination_slug": "mustang",
+    "location": "Mustang, Nepal",
+    "hero_image": "https://images.unsplash.com/photo-1619463206719-f87a692cdd7a?auto=format&fit=crop&w=2560&q=80",
+    "hero_image_alt": "Trekkers walking a sandy trail through the eroded ochre cliffs and high desert of Upper Mustang, Nepal",
+    "tagline": "Sixteen unhurried days walking north into the old Kingdom of Lo, where ochre cliffs, cave gompas and the walled city of Lo Manthang sit in Annapurna's rain-shadow.",
+    "facts": [
+      {
+        "label": "Duration",
+        "value": "16 Days"
+      },
+      {
+        "label": "Max Altitude",
+        "value": "3,840 m"
+      },
+      {
+        "label": "Activity",
+        "value": "Trekking"
+      },
+      {
+        "label": "Region",
+        "value": "Mustang"
+      },
+      {
+        "label": "Group Size",
+        "value": "2–8"
+      },
+      {
+        "label": "Best Season",
+        "value": "Mar–Nov (rain-shadow)"
+      }
+    ],
+    "overview_kicker": "The Journey",
+    "overview_title": "Into the old Kingdom of Lo, walked the way it asks.",
+    "overview_body": "<p>Upper Mustang was closed to outsiders until 1992, and it still feels held apart from the rest of Nepal. North of the Annapurna massif, in the deep rain-shadow of the Himalaya, the green hills give way to a high Tibetan desert of wind-carved ochre cliffs, eroded canyons and walled villages where Lo's Buddhist culture has carried on largely undisturbed for six centuries.</p><p>We walk it slowly, the way the terrain and the altitude ask to be walked. From Kagbeni we follow the old salt-trade trail up the Kali Gandaki through Chele, Syangboche, Ghami and Tsarang, never pushing the climb, building proper acclimatisation into the rhythm rather than racing for the gate of Lo Manthang. Days are spent crossing wide passes, dropping into hidden hamlets and pausing in courtyards where life moves at the pace of the seasons.</p><p>Lo Manthang itself, the still-inhabited walled capital at 3,840 m, earns a couple of full days. There is time for the 15th-century frescoes of Thubchen and Jampa gompas, the sky-caves of Chhoser cut into vertical cliff, and quiet hours simply being present in a place few travellers ever reach — led throughout by local guides whose families have lived this landscape for generations.</p>",
+    "price_currency": "$",
+    "price_from": 2650,
+    "price_per": "per person · small group",
+    "highlights": [
+      "Restricted-area permit and ACAP handled for you",
+      "Slow pacing with two full days in Lo Manthang",
+      "Small groups led by local Lo and Mustang guides",
+      "Can be timed to the Tiji festival — ask us"
+    ],
+    "itinerary": [
+      {
+        "days_label": "Days 1–2",
+        "title": "Pokhara & the flight to Jomsom, on to Kagbeni",
+        "body": "We gather in Pokhara, run through kit and permits, then take the short mountain flight to Jomsom (2,720 m). An easy first walk up the Kali Gandaki brings us to the medieval village of Kagbeni (2,800 m), gateway to the restricted area, where we settle in and let the altitude register."
+      },
+      {
+        "days_label": "Days 3–5",
+        "title": "Into Lo: Kagbeni to Chele and Syangboche",
+        "body": "Past the checkpost we enter Upper Mustang proper, the river canyon widening into ochre and grey badlands. We climb gently to Chele (3,050 m), then over windy passes toward Syangboche (around 3,800 m), keeping the days short and the gains modest so bodies adjust to the thin, dry air."
+      },
+      {
+        "days_label": "Days 6–8",
+        "title": "Ghami, the long mani wall and Tsarang",
+        "body": "We cross high ridges into Ghami (3,520 m), passing one of Nepal's longest mani walls and the red cliffs of Dhakmar. A measured stage brings us to Tsarang (3,560 m), once a royal seat, where an old fort and gompa look out over the valley and there is time to wander before the final push north."
+      },
+      {
+        "days_label": "Days 9–11",
+        "title": "Lo Manthang — the walled city, unhurried",
+        "body": "A morning's walk lifts us to Lo Manthang (3,840 m), the still-walled capital of the old kingdom. Two full days here: the 15th-century frescoes of Thubchen and Jampa gompas, the royal palace, the morning rhythm of the lanes, and unhurried time to simply be in a place that stayed closed to the world for so long."
+      },
+      {
+        "days_label": "Days 12–14",
+        "title": "Sky-caves of Chhoser & the return south",
+        "body": "We ride or walk out to Chhoser to climb the multi-storey sky-caves carved into the cliff, then begin the journey south on a varied route through villages such as Dhakmar and Ghiling, the light and the eroded country looking entirely different on the way back."
+      },
+      {
+        "days_label": "Days 15–16",
+        "title": "Back to Jomsom, fly to Pokhara",
+        "body": "A final stage down the Kali Gandaki returns us to Jomsom and the edge of the restricted area. We fly back to Pokhara for a hot shower and a last evening together, trip notes and farewells before onward travel."
+      }
+    ],
+    "included_title": "What's included",
+    "whats_included": [
+      "Upper Mustang restricted-area permit (RAP) and ACAP entry permit",
+      "All trek accommodation and Pokhara nights on a twin-share basis",
+      "Licensed local Lo/Mustang guide and porter support throughout",
+      "Pokhara–Jomsom–Pokhara flights and all ground transfers in the itinerary",
+      "All meals (breakfast, lunch, dinner) during the trek"
+    ],
+    "not_included_title": "Not included",
+    "not_included": [
+      "International flights and Nepal visa fees",
+      "Travel and high-altitude evacuation insurance (mandatory)",
+      "Meals in Pokhara other than where specified, and all drinks",
+      "Tiji festival supplement and extra nights from flight delays",
+      "Tips for guides and porters, and personal expenses"
+    ],
+    "cta_kicker": "Ready When You Are",
+    "cta_title": "Let's find the right window for this one.",
+    "cta_body": "Tell us your rough dates and group size — we'll shape the rest around you.",
+    "card_image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/1636308583380-600x810.jpg",
+    "card_image_alt": "Upper Mustang Forbidden Trek",
+    "card_meta": [
+      {
+        "label": "Duration",
+        "value": "16 Days"
+      },
+      {
+        "label": "Activity",
+        "value": "Treks"
+      },
+      {
+        "label": "Altitude",
+        "value": "3,840 m"
+      }
+    ],
+    "duration_days": 16,
+    "is_featured": true,
+    "order": 5,
+    "gallery": [
+      {
+        "image": "https://images.unsplash.com/photo-1619463206719-f87a692cdd7a?auto=format&fit=crop&w=2000&q=80",
+        "alt": "Trekkers walking a sandy trail through the eroded ochre cliffs and high desert of Upper Mustang, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1540876508220-988a11575ed6?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A stone-built Tibetan-Buddhist village with prayer flags in a Mustang valley at dusk"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1540876391606-b23004064563?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Dramatic golden and ochre eroded cliffs rising above the high desert of Upper Mustang"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1611824323451-66d7b690224d?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A wide Mustang high-desert valley with chortens and a line of layered ochre hills"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1571330177234-54304dac2beb?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Yaks grazing on a ridge with snow-capped Himalayan peaks behind, Mustang region, Nepal"
+      }
+    ]
+  }
+]

@@ -1,0 +1,938 @@
+[
+  {
+    "slug": "everest",
+    "name": "Everest",
+    "region_kicker": "Khumbu",
+    "hero_image": "https://images.unsplash.com/photo-1533130061792-64b345e4a833?auto=format&fit=crop&w=2560&q=80",
+    "hero_image_alt": "Ama Dablam's summit catching golden sunset light through cloud, Khumbu, Sagarmatha National Park, Nepal",
+    "tagline": "Sherpa homeland of high villages, ancient monasteries and glacier valleys beneath Ama Dablam and Everest — a region to inhabit slowly, not a summit to chase.",
+    "facts": [
+      {
+        "label": "Best Season",
+        "value": "Mar–May · Sep–Nov"
+      },
+      {
+        "label": "Altitude",
+        "value": "Up to 5,364 m"
+      },
+      {
+        "label": "Region",
+        "value": "Khumbu"
+      },
+      {
+        "label": "Getting There",
+        "value": "Fly to Lukla"
+      },
+      {
+        "label": "Ideal Stay",
+        "value": "12–18 days"
+      },
+      {
+        "label": "Permits",
+        "value": "Sagarmatha NP + Khumbu"
+      }
+    ],
+    "overview_kicker": "The Region",
+    "overview_title": "The Sherpa homeland, walked at altitude's pace.",
+    "overview_body": "<p>The Khumbu is the Sherpa homeland that climbs from Lukla into the heart of Sagarmatha National Park, a UNESCO World Heritage landscape of glacier valleys, prayer-flagged ridgelines and some of the highest mountains on earth. Namche Bazaar (3,440 m) is its hub — a stone amphitheatre of lodges, bakeries and Saturday markets folded into the hillside.</p><p>Travel here is governed by altitude, and that is its gift: you cannot rush. The body needs days to adjust, so the rhythm is built around rest, short acclimatisation walks and time in villages rather than relentless forward motion.</p><p>What you remember is rarely the base camp cairn. It is butter lamps at Tengboche, the slow grind of a yak train, Ama Dablam catching the last light, and tea in a Sherpa kitchen while the kettle ticks and the peaks turn pink outside.</p>",
+    "at_glance_title": "At a glance",
+    "at_glance": [
+      "Sherpa villages and Saturday markets",
+      "Tengboche monastery butter lamps",
+      "Ama Dablam and Everest views",
+      "Gokyo lakes and glacier valleys"
+    ],
+    "slowways_kicker": "Travel Slow",
+    "slowways_title": "How to travel here slowly.",
+    "principles": [
+      {
+        "mark": "01",
+        "title": "Acclimatise, don't rush",
+        "body": "Build in rest days at Namche and Dingboche and walk high, sleep low. The altitude sets the pace, and honouring it is what keeps the whole journey enjoyable and safe."
+      },
+      {
+        "mark": "02",
+        "title": "Stay in Sherpa villages",
+        "body": "Linger in Namche, Khumjung and Phortse rather than ticking off stages. Lodge with local families, and let market days and monastery routines shape your hours."
+      },
+      {
+        "mark": "03",
+        "title": "Sit with the monasteries",
+        "body": "Time mornings or evenings at Tengboche and Khumjung gompas for prayers and butter lamps. These are living places of worship, not photo stops — arrive quietly and stay a while."
+      },
+      {
+        "mark": "04",
+        "title": "Choose your season",
+        "body": "Spring (Mar–May) brings rhododendron and warmer days; autumn (Sep–Nov) brings the clearest air and crisp light. Both reward unhurried plans over fixed dates."
+      }
+    ],
+    "gallery": [
+      {
+        "image": "https://images.unsplash.com/photo-1533130061792-64b345e4a833?auto=format&fit=crop&w=2000&q=80",
+        "alt": "Ama Dablam's summit catching golden sunset light through cloud, Khumbu, Sagarmatha National Park, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1511215579272-6192432f83bc?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Colourful tin-roofed lodges of Namche Bazaar set in its hillside amphitheatre, Khumbu, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Whitewashed stupa and prayer flags on a ridge below the snow wall of Everest and Lhotse, Khumbu, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1637928114342-05b15ee4034e?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Starlit night over the Khumbu glacier and high peaks above Everest Base Camp, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1522587180053-786eaea555b2?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Snow-plumed summit ridge of Ama Dablam against deep blue sky, Khumbu, Nepal"
+      }
+    ],
+    "dont_miss_title": "Don't miss",
+    "dont_miss": [
+      "Namche Bazaar — the Sherpa capital, its Saturday market and bakeries clinging to a natural amphitheatre",
+      "Tengboche Monastery (3,867 m) — the spiritual heart of the Khumbu, framed by Ama Dablam and Everest",
+      "Khumjung village — the Hillary school, the gompa, and quieter days off the main trail",
+      "Gokyo lakes and Gokyo Ri — turquoise glacial lakes beside the Himalaya's longest glacier",
+      "Everest Base Camp (5,364 m) and Kala Patthar — the classic finish, earned slowly"
+    ],
+    "know_before_title": "Know before you go",
+    "know_before": [
+      "You need a Sagarmatha National Park permit and a Khumbu Pasang Lhamu municipality permit (bought in Lukla); carry your passport.",
+      "Altitude is the real challenge, not distance — acclimatisation days are non-negotiable above Namche.",
+      "Getting there means the short, weather-dependent flight from Kathmandu to Lukla; build buffer days for delays.",
+      "Best seasons are spring (Mar–May) and autumn (Sep–Nov); winter is bitterly cold, the summer monsoon brings cloud and flight disruption.",
+      "Connectivity is patchy and costly higher up; carry cash, as there are no reliable ATMs past Namche."
+    ],
+    "cta_kicker": "Travel With Us",
+    "cta_title": "Ready to go slow in the Khumbu?",
+    "cta_body": "Tell us your dates and how you like to travel — we'll shape a slow journey through this region around you.",
+    "card_meta": "Solu-Khumbu · 8,849 m",
+    "card_blurb": "The high Khumbu — Sherpa villages, glacial moraine, and the mountain that needs no introduction. Walked slowly, the way it should be.",
+    "card_image": "https://images.unsplash.com/photo-1533130061792-64b345e4a833?auto=format&fit=crop&w=2000&q=80",
+    "card_image_alt": "Ama Dablam at golden light above the Khumbu, Nepal",
+    "thumb_image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/Sunset_view_of_Everest-600x810.jpg",
+    "thumb_image_alt": "Everest at sunset, golden light on the summit",
+    "is_featured": true,
+    "order": 0
+  },
+  {
+    "slug": "annapurna",
+    "name": "Annapurna",
+    "region_kicker": "Gandaki",
+    "hero_image": "https://images.unsplash.com/photo-1704180724080-c923aa1ee129?auto=format&fit=crop&w=2560&q=80",
+    "hero_image_alt": "Stone-roofed Gurung houses of Ghandruk village clustered on a forested hillside in the Annapurna region, Nepal",
+    "tagline": "A region to settle into, not rush through — Gurung villages, rhododendron forests and slow mountain mornings beneath Machhapuchhre's sacred fishtail summit.",
+    "facts": [
+      {
+        "label": "Best Season",
+        "value": "Mar–May · Oct–Nov"
+      },
+      {
+        "label": "Altitude",
+        "value": "Up to 4,130 m"
+      },
+      {
+        "label": "Region",
+        "value": "Gandaki"
+      },
+      {
+        "label": "Getting There",
+        "value": "From Pokhara"
+      },
+      {
+        "label": "Ideal Stay",
+        "value": "7–14 days"
+      },
+      {
+        "label": "Permits",
+        "value": "ACAP"
+      }
+    ],
+    "overview_kicker": "The Region",
+    "overview_title": "A sanctuary of villages, forest and snow.",
+    "overview_body": "<p>The Annapurna region rises north of Pokhara into one of the Himalaya's most layered landscapes — terraced hillsides, oak and rhododendron forest, stone-roofed villages, and a ring of giants including the unclimbed, sacred Machhapuchhre, the Fishtail. It is protected as the Annapurna Conservation Area, Nepal's largest.</p><p>Most travellers treat this as a checklist sprint to Annapurna Base Camp at 4,130 metres. We don't. The reward of Annapurna is in slowing down: a few unhurried days in Ghandruk, a Gurung village whose oldest houses are as old as the settlement itself, where meals are homemade and the porch faces the snows.</p><p>Spring brings the rhododendron bloom — whole hillsides of red and pink — while autumn offers the sharpest mountain views of the year. Either way the rhythm is the same: cool mountain mornings when the peaks catch first light, long lunches with families who have farmed these slopes for generations, and afternoons that belong to you.</p>",
+    "at_glance_title": "At a glance",
+    "at_glance": [
+      "Village stays in Gurung & Magar hamlets",
+      "Rhododendron forest & terraced hills",
+      "Sunrise on Machhapuchhre & Annapurna",
+      "Local-led, unhurried pacing"
+    ],
+    "slowways_kicker": "Travel Slow",
+    "slowways_title": "How to travel here slowly.",
+    "principles": [
+      {
+        "mark": "01",
+        "title": "Stay in Ghandruk",
+        "body": "Base yourself for several nights in a Gurung village homestay — stone houses, home-cooked dal bhat, and the Annapurna massif framed from the courtyard. Let the village set the pace."
+      },
+      {
+        "mark": "02",
+        "title": "Walk the forest, not the clock",
+        "body": "Trace oak and rhododendron trails between hamlets like Landruk, Kimche and Tadapani. Short days, long pauses, tea where you find it — the forest is the destination, not the gap between viewpoints."
+      },
+      {
+        "mark": "03",
+        "title": "Mountain mornings",
+        "body": "Rise before dawn for the light on Machhapuchhre and Annapurna South from a ridge or village rooftop — Poon Hill's famous sunrise, or a quieter perch with no one else on it."
+      },
+      {
+        "mark": "04",
+        "title": "Sit with the people",
+        "body": "Share kitchens and stories with Gurung and Magar hosts whose families have worked these terraces for centuries. The culture, not just the scenery, is what stays with you."
+      }
+    ],
+    "gallery": [
+      {
+        "image": "https://images.unsplash.com/photo-1704180724080-c923aa1ee129?auto=format&fit=crop&w=2000&q=80",
+        "alt": "Stone-roofed Gurung houses of Ghandruk village clustered on a forested hillside in the Annapurna region, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1678086029951-5154accbd21b?w=1600&q=80&auto=format&fit=crop",
+        "alt": "The Annapurna Sanctuary amphitheatre at dawn, golden-lit peaks above a sea of cloud, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1589800463007-3be49fe18b92?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Sunrise over snow peaks and a cloud sea seen from Poon Hill in the Annapurna region, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1727212082051-e4daaf1bc571?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Sharp snow-capped Himalayan peak under deep blue sky in the Annapurna Himal, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1571330177685-8415a543ecdd?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Stone cairns on a ridge with Annapurna South and the mountain wall rising behind, Nepal"
+      }
+    ],
+    "dont_miss_title": "Don't miss",
+    "dont_miss": [
+      "Ghandruk — historic Gurung village (~1,940 m) with Fishtail and Annapurna South from the doorstep",
+      "Machhapuchhre / the Fishtail — the sacred, unclimbed peak that anchors the Annapurna Sanctuary",
+      "Annapurna Base Camp (4,130 m) — the high amphitheatre of peaks, reached slowly and on your own terms",
+      "Poon Hill sunrise — a sea of cloud and a wall of snow lighting up at first light",
+      "Spring rhododendron forests — hillsides in red bloom from March to May"
+    ],
+    "know_before_title": "Know before you go",
+    "know_before": [
+      "An ACAP permit is required and easily arranged in Pokhara; TIMS is no longer mandatory for the Annapurna Base Camp route.",
+      "Best windows are spring (Mar–May, for blooms and warmth) and autumn (Oct–Nov, for the clearest views); monsoon brings rain and leeches.",
+      "Access is from Pokhara — a short drive reaches trailheads at Nayapul, Kimche or the road head near Ghandruk.",
+      "Higher days reach 4,130 m at Annapurna Base Camp; acclimatise gradually and keep the itinerary unhurried.",
+      "Lodges and homestays are simple and locally run — pack layers for cold mountain mornings, and carry some cash."
+    ],
+    "cta_kicker": "Travel With Us",
+    "cta_title": "Ready to go slow in the Annapurnas?",
+    "cta_body": "Tell us your dates and how you like to travel — we'll shape a slow journey through this region around you.",
+    "card_meta": "Gandaki · Sanctuary",
+    "card_blurb": "Rhododendron forests, terraced hills, and an amphitheatre of peaks.",
+    "card_image": "https://images.unsplash.com/photo-1704180724080-c923aa1ee129?auto=format&fit=crop&w=1600&q=80",
+    "card_image_alt": "Stone Gurung houses of Ghandruk village, Annapurna region, Nepal",
+    "thumb_image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/Annapurna_Base_Camp_Ghandruk_Nepal_Unsplash-600x810.jpg",
+    "thumb_image_alt": "Annapurna Base Camp, Ghandruk, Nepal",
+    "is_featured": false,
+    "order": 1
+  },
+  {
+    "slug": "langtang",
+    "name": "Langtang",
+    "region_kicker": "Bagmati",
+    "hero_image": "https://images.unsplash.com/photo-1643548947288-fbf86caf414a?auto=format&fit=crop&w=2560&q=80",
+    "hero_image_alt": "A Tamang village and monastery in the green Langtang valley, peaks of the Langtang range behind, Nepal",
+    "tagline": "The closest Himalaya to Kathmandu, where Tamang villages, working monasteries and glacier viewpoints crowd a single valley still rebuilding, with grace, after 2015.",
+    "facts": [
+      {
+        "label": "Best Season",
+        "value": "Mar–May · Oct–Nov"
+      },
+      {
+        "label": "Altitude",
+        "value": "Up to ~4,300 m"
+      },
+      {
+        "label": "Region",
+        "value": "Bagmati"
+      },
+      {
+        "label": "Getting There",
+        "value": "Drive to Syabrubesi"
+      },
+      {
+        "label": "Ideal Stay",
+        "value": "7–10 days"
+      },
+      {
+        "label": "Permits",
+        "value": "Langtang NP + TIMS"
+      }
+    ],
+    "overview_kicker": "The Region",
+    "overview_title": "The Himalaya, a day's drive from the city.",
+    "overview_body": "<p>Langtang is the Himalaya you can almost touch from Kathmandu. A single day's drive north to Syabrubesi, then the trail folds upward through rhododendron forest and along a glacial river, the peaks closing in slowly until Langtang Lirung (7,227 m) fills the head of the valley. No airport, no shortcut — just a road, a river, and a valley that rewards you for staying inside it.</p><p>This is Tamang country: stone houses, mani walls worn smooth by passing hands, prayer flags strung between yak pastures, and monasteries that still keep the calendar of the seasons. At Kyanjin Gompa (3,870 m) you can buy hard yak cheese from a dairy the Swiss helped found in the 1950s. Slow travel here means lingering — over butter tea, over a second night to acclimatise.</p><p>Langtang carries its grief openly and without melodrama. In 2015 an earthquake-triggered avalanche buried the old Langtang village; the valley has rebuilt itself, teahouse by teahouse, on ground its people chose to return to. To walk here now is to witness resilience as ordinary daily life — so we go gently, and spend locally.</p>",
+    "at_glance_title": "At a glance",
+    "at_glance": [
+      "Tamang heritage villages & monasteries",
+      "Kyanjin Gompa & century-old yak cheese",
+      "Glacier viewpoints below Langtang Lirung",
+      "A valley reborn after 2015"
+    ],
+    "slowways_kicker": "Travel Slow",
+    "slowways_title": "How to travel here slowly.",
+    "principles": [
+      {
+        "mark": "01",
+        "title": "Settle at Kyanjin Gompa",
+        "body": "Base for two or three nights instead of one. Acclimatise unhurried, walk a glacier moraine one morning, do nothing the next, and let the high valley reveal its weather and its quiet."
+      },
+      {
+        "mark": "02",
+        "title": "Walk the Tamang Heritage Trail",
+        "body": "A lower, gentler loop from Syabrubesi through villages like Gatlang and Tatopani — hot springs, home kitchens, and Tamang culture lived rather than performed, far from the main flow."
+      },
+      {
+        "mark": "03",
+        "title": "Sit with the cheesemakers",
+        "body": "At the Kyanjin dairy, taste hard yak cheese made the way the Swiss introduced it in the 1950s, and learn how a herding economy and a high-altitude craft hold this community together."
+      },
+      {
+        "mark": "04",
+        "title": "Climb a ridge at dawn, slowly",
+        "body": "Kyanjin Ri (~4,770 m) or the longer Tserko Ri are non-technical acclimatised day climbs — chosen by readiness, not ego — for a sweep across the Langtang range to Tibet."
+      }
+    ],
+    "gallery": [
+      {
+        "image": "https://images.unsplash.com/photo-1636513988093-126e51dee32d?auto=format&fit=crop&w=2000&q=80",
+        "alt": "Green Himalayan valley framed by high snow-streaked peaks in the Langtang region, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1668966780199-0c36f7977427?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Glacial river winding through a broad mountain valley flanked by Himalayan ridges, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1583079903715-10d17697cd92?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Stone mountain settlement set beneath cloud-wrapped Himalayan peaks, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Snow-covered Himalayan range stretching to the horizon under clear sky, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1610862784762-330117108fec?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Portrait of a Tamang man in a knit cap in a Nepali mountain village setting"
+      }
+    ],
+    "dont_miss_title": "Don't miss",
+    "dont_miss": [
+      "Kyanjin Gompa (3,870 m) — monastery, yak-cheese dairy, and the heart of the valley beneath Langtang Lirung",
+      "Kyanjin Ri (~4,770 m) and Tserko Ri (~4,980 m) — non-technical ridge viewpoints over the Langtang Himal",
+      "The Langtang Lirung glacier and moraine, an easy half-day wander into raw alpine country",
+      "Tamang villages — stone houses, mani walls, working gompas — and the optional Tamang Heritage Trail",
+      "Rhododendron and oak forest along the Langtang Khola, vivid in spring and crisp under autumn skies"
+    ],
+    "know_before_title": "Know before you go",
+    "know_before": [
+      "Permits: a Langtang National Park entry permit plus a TIMS card, arranged in Kathmandu or at the park checkpoint.",
+      "Access is by road, not air: budget a full 7–8 hour drive each way between Kathmandu and Syabrubesi — build in flex for landslides.",
+      "Best seasons are spring (Mar–May) and autumn (Oct–Nov); winter is cold with possible snow, monsoon brings cloud and slips.",
+      "Acclimatise deliberately — the valley tops 4,000 m and the ridge climbs near 5,000 m; spend extra nights at Kyanjin Gompa.",
+      "Travel with sensitivity to the 2015 recovery: spend in local teahouses, and ask before photographing people or memorials."
+    ],
+    "cta_kicker": "Travel With Us",
+    "cta_title": "Ready to go slow in Langtang?",
+    "cta_body": "Tell us your dates and how you like to travel — we'll shape a slow journey through this region around you.",
+    "card_meta": "Bagmati · Valley of Glaciers",
+    "card_blurb": "Close to Kathmandu, far from everything. Tamang heartland.",
+    "card_image": "https://images.unsplash.com/photo-1643548947288-fbf86caf414a?auto=format&fit=crop&w=1600&q=80",
+    "card_image_alt": "The green Langtang valley with Himalayan peaks behind, Nepal",
+    "thumb_image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/1653081220971-600x810.jpg",
+    "thumb_image_alt": "Langtang Valley",
+    "is_featured": false,
+    "order": 2
+  },
+  {
+    "slug": "manaslu",
+    "name": "Manaslu",
+    "region_kicker": "Gorkha",
+    "hero_image": "https://images.unsplash.com/photo-1531719555052-632b0348c404?auto=format&fit=crop&w=2560&q=80",
+    "hero_image_alt": "Stone Himalayan village beneath snow-dusted peaks in the Manaslu region, Nepal",
+    "tagline": "Encircle the world's eighth-highest peak on a quiet, restricted-area circuit through Tibetan-Buddhist villages, climbing unhurried toward the wind-scoured Larkya La.",
+    "facts": [
+      {
+        "label": "Best Season",
+        "value": "Mar–May · Sep–Nov"
+      },
+      {
+        "label": "Altitude",
+        "value": "Up to 5,106 m"
+      },
+      {
+        "label": "Region",
+        "value": "Gorkha"
+      },
+      {
+        "label": "Getting There",
+        "value": "Drive from Kathmandu"
+      },
+      {
+        "label": "Ideal Stay",
+        "value": "14–18 days"
+      },
+      {
+        "label": "Permits",
+        "value": "Restricted + MCAP + ACAP"
+      }
+    ],
+    "overview_kicker": "The Region",
+    "overview_title": "The quiet circuit round the mountain of the spirit.",
+    "overview_body": "<p>Manaslu is the long way round the eighth-highest mountain on earth, an 8,163-metre giant the Gurung call the 'mountain of the spirit.' The circuit traces the Budhi Gandaki from sub-tropical river gorge up to the bare, prayer-flag wilderness of the Larkya La. Because the whole route sits inside a restricted border zone, you walk it with a licensed guide and a small group rather than a crowd, which is exactly the point.</p><p>This is a region to be moved through slowly. The trail climbs through cardamom terraces and pine forest into stone villages like Lho and Samagaon, where Tibetan Buddhism is lived rather than displayed — gompas, mani walls, juniper smoke, the low drone of morning puja. We build in real rest days, because Samagaon at 3,530 m is where your body learns the altitude before the pass.</p><p>Threaded off the main circuit near Lokpa is the Tsum Valley, a hidden side-trip closed to outsiders until 2008, with the monasteries of Rachen and Mu Gompa and the cave where the yogi Milarepa is said to have meditated. Add it and the journey stretches deeper and quieter, the way the Manaslu region rewards those who don't rush.</p>",
+    "at_glance_title": "At a glance",
+    "at_glance": [
+      "Restricted-area circuit, far quieter than the rest",
+      "Tibetan-Buddhist villages, gompas and mani walls",
+      "The Larkya La pass at 5,106 m",
+      "Optional Tsum, the 'hidden valley of happiness'"
+    ],
+    "slowways_kicker": "Travel Slow",
+    "slowways_title": "How to travel here slowly.",
+    "principles": [
+      {
+        "mark": "01",
+        "title": "Acclimatise in Samagaon",
+        "body": "Two nights at 3,530 m, with an unhurried day walk toward Manaslu Base Camp or Birendra Lake, letting the body settle before the high pass."
+      },
+      {
+        "mark": "02",
+        "title": "Sit with the gompas",
+        "body": "Time morning and evening puja at the monasteries of Lho, Samagaon and the Tsum Valley, rather than passing their doors at a march."
+      },
+      {
+        "mark": "03",
+        "title": "Add the Tsum Valley",
+        "body": "Branch off near Lokpa into a sealed-off Tibetan side-valley of Rachen and Mu Gompa — a few extra days that change the whole rhythm of the trek."
+      },
+      {
+        "mark": "04",
+        "title": "Walk village to village",
+        "body": "Short, deliberate days between Tibetan settlements, teahouse evenings and shared kitchens, with the pass earned gradually rather than chased."
+      }
+    ],
+    "gallery": [
+      {
+        "image": "https://images.unsplash.com/photo-1531719555052-632b0348c404?auto=format&fit=crop&w=2000&q=80",
+        "alt": "Stone Himalayan village beneath snow-dusted peaks in the Manaslu region, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1718179634911-8551f8b0cccf?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Remote mountain trail winding through the high Nepal Himalaya"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1667662815327-cb80c77bfffa?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Tibetan-Buddhist monastery and mani walls in a Himalayan valley, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Prayer flags and a white stupa below bare mountain ridgelines, Nepal Himalaya"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1540876508220-988a11575ed6?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Stone-built Tibetan-Buddhist village with prayer flags at dusk, Nepal"
+      }
+    ],
+    "dont_miss_title": "Don't miss",
+    "dont_miss": [
+      "Crossing the Larkya La (5,106 m), the circuit's wind-bare high point",
+      "Samagaon and Lho — stone Tibetan villages beneath the south face of Manaslu",
+      "The hidden Tsum Valley and its monasteries, Rachen and Mu Gompa, closed to outsiders until 2008",
+      "Village gompas where Tibetan Buddhism is daily life, not performance",
+      "The slow transition from river-gorge forest to high-alpine moraine over a single unhurried walk"
+    ],
+    "know_before_title": "Know before you go",
+    "know_before": [
+      "The Manaslu Conservation Area is a restricted zone: a licensed guide is mandatory and permits issue only to groups of two or more.",
+      "Three permits are needed — the Manaslu Restricted Area Permit, MCAP and ACAP; restricted fees are higher Sep–Nov.",
+      "Trek in spring (Mar–May) or autumn (Sep–Nov); winter snow can close the Larkya La and the monsoon brings landslides.",
+      "Access is overland — an 8–9 hour drive from Kathmandu to the roadhead at Machha Khola.",
+      "Altitude is the real challenge, not technical terrain; the pass tops 5,000 m, so build in acclimatisation days."
+    ],
+    "cta_kicker": "Travel With Us",
+    "cta_title": "Ready to go slow around Manaslu?",
+    "cta_body": "Tell us your dates and how you like to travel — we'll shape a slow journey through this region around you.",
+    "card_meta": "Gorkha · Eighth-highest",
+    "card_blurb": "A circuit that still feels like a secret. Tea-house quiet.",
+    "card_image": "https://images.unsplash.com/photo-1531719555052-632b0348c404?auto=format&fit=crop&w=1600&q=80",
+    "card_image_alt": "Stone Himalayan village beneath snow-dusted peaks, Manaslu region, Nepal",
+    "thumb_image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/Manaslu-600x810.png",
+    "thumb_image_alt": "Manaslu Circuit",
+    "is_featured": false,
+    "order": 3
+  },
+  {
+    "slug": "mustang",
+    "name": "Mustang",
+    "region_kicker": "Mustang",
+    "hero_image": "https://images.unsplash.com/photo-1516009183258-eaca18512e83?auto=format&fit=crop&w=2560&q=80",
+    "hero_image_alt": "Wide view of Mustang's ochre wind-carved cliffs and high-desert badlands beneath snow-streaked ridges, Nepal",
+    "tagline": "A high Tibetan-Buddhist desert kingdom in the rain-shadow north of Annapurna, where ochre cliffs, cave gompas and walled Lo Manthang sit under impossibly clear skies.",
+    "facts": [
+      {
+        "label": "Best Season",
+        "value": "Mar–Nov (rain-shadow)"
+      },
+      {
+        "label": "Altitude",
+        "value": "Up to ~3,840 m"
+      },
+      {
+        "label": "Region",
+        "value": "Mustang"
+      },
+      {
+        "label": "Getting There",
+        "value": "Via Jomsom"
+      },
+      {
+        "label": "Ideal Stay",
+        "value": "10–16 days"
+      },
+      {
+        "label": "Permits",
+        "value": "Restricted + ACAP"
+      }
+    ],
+    "overview_kicker": "The Region",
+    "overview_title": "A Tibetan desert kingdom in the rain-shadow.",
+    "overview_body": "<p>Mustang is the part of Nepal that doesn't look like Nepal. North of the Annapurna and Dhaulagiri massifs, the monsoon clouds run out of sky, and the land turns to high desert — ochre and grey badlands, wind-scoured cliffs riddled with ancient cave dwellings, and the Kali Gandaki carving one of the deepest gorges on earth. This is the old Tibetan-Buddhist kingdom of Lo, closed to outsiders until 1992.</p><p>We treat it as two unhurried chapters. Lower Mustang is the threshold: Jomsom on the valley floor, the trading village of Marpha in its apple orchards, the pilgrim sanctuary of Muktinath, and Kagbeni — a medieval warren of mud-brick lanes at the gateway. Upper Mustang lies beyond, a controlled corridor of whitewashed walled villages climbing toward Lo Manthang (~3,840 m).</p><p>Because Mustang sits in the Himalayan rain-shadow, the season is long and generous — roughly March through November, the monsoon months included, when the rest of Nepal is under cloud. Slow travel here means giving the altitude and the silence their due: days that move at the pace of a caravan, nights in family-run lodges, and time enough to let a landscape this strange and this old actually land.</p>",
+    "at_glance_title": "At a glance",
+    "at_glance": [
+      "Tibetan high-desert kingdom",
+      "World's deepest river gorge",
+      "Walled capital of Lo Manthang",
+      "Dry through the monsoon"
+    ],
+    "slowways_kicker": "Travel Slow",
+    "slowways_title": "How to travel here slowly.",
+    "principles": [
+      {
+        "mark": "01",
+        "title": "Settle into a single village",
+        "body": "Base for several nights in Kagbeni or Marpha rather than passing through. Watch the light change on the cliffs, learn the lanes, and let the rhythm of a working Mustangi village set your day."
+      },
+      {
+        "mark": "02",
+        "title": "Walk between the gompas",
+        "body": "Cross the valley on foot to cave monasteries and clifftop chortens, pausing where pilgrims pause. The point isn't to tick off temples but to feel the distances the way they've always been crossed."
+      },
+      {
+        "mark": "03",
+        "title": "Sit with a Loba family",
+        "body": "Share butter tea and barley in a local-led homestay, hear the kingdom's history from people whose grandparents lived under the king of Lo, and let conversation outlast the itinerary."
+      },
+      {
+        "mark": "04",
+        "title": "Let the altitude be the teacher",
+        "body": "Build in spare, unscheduled days to acclimatise around 3,800 m. Read, wander, nap in the sun — the slow ascent is part of the experience, not an obstacle to it."
+      }
+    ],
+    "gallery": [
+      {
+        "image": "https://images.unsplash.com/photo-1516009183258-eaca18512e83?auto=format&fit=crop&w=2000&q=80",
+        "alt": "Wide view of Mustang's ochre wind-carved cliffs and high-desert badlands beneath snow-streaked ridges, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1592731056711-b3101e30584b?w=1600&q=80&auto=format&fit=crop",
+        "alt": "The Kali Gandaki valley floor in Mustang with a snow-capped peak rising above arid ridges, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1603540154105-16a672d14f8f?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Traditional flat-roofed stone village of Lower Mustang with prayer flags below dark mountains at dusk"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1635350328755-9b34f566476e?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A Mustang village set in a wide valley below hazy Himalayan ranges near Muktinath, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1540876391606-b23004064563?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Towering ochre wind-carved cliffs of the Mustang badlands glowing gold under a deep blue sky"
+      }
+    ],
+    "dont_miss_title": "Don't miss",
+    "dont_miss": [
+      "Lo Manthang — the four-gated walled capital of the old kingdom of Lo, with its royal palace and ancient gompas",
+      "Kagbeni — a medieval mud-brick village of dark passageways, prayer wheels and a ruined fort above the Kali Gandaki",
+      "Muktinath (~3,710 m) — a rare sanctuary sacred to both Hindus and Buddhists, with 108 water spouts and an eternal flame",
+      "The Kali Gandaki gorge — the deepest river canyon on earth, between Dhaulagiri and Annapurna",
+      "Mustang's ochre badlands — wind-carved cliffs, eroded canyons and sky-caves of Tibetan-plateau character"
+    ],
+    "know_before_title": "Know before you go",
+    "know_before": [
+      "Upper Mustang is a restricted area: a Restricted Area Permit (around USD 50/day) plus ACAP, arranged through a licensed agency, minimum two travellers and a guide.",
+      "Access is via Jomsom — a short flight from Pokhara or a jeep up the Kali Gandaki; mountain flights are weather-dependent, so we build in buffer days.",
+      "Thanks to the rain-shadow, the season runs roughly March to November, monsoon included; it's windy by afternoon and cold at night.",
+      "Altitude is real — Lo Manthang sits near 3,840 m. A gradual itinerary and acclimatisation days matter more than speed.",
+      "This is a living culture: ask before photographing people and monastery interiors, and walk clockwise around chortens and mani walls."
+    ],
+    "cta_kicker": "Travel With Us",
+    "cta_title": "Ready to go slow in Mustang?",
+    "cta_body": "Tell us your dates and how you like to travel — we'll shape a slow journey through this region around you.",
+    "card_meta": "Mustang · Forbidden Kingdom",
+    "card_blurb": "A high desert of ochre cliffs and walled cities. Tibetan to the bone.",
+    "card_image": "https://images.unsplash.com/photo-1516009183258-eaca18512e83?auto=format&fit=crop&w=1600&q=80",
+    "card_image_alt": "Ochre wind-carved cliffs of the Mustang badlands, Nepal",
+    "thumb_image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/1636308583380-600x810.jpg",
+    "thumb_image_alt": "Lo Manthang, Upper Mustang",
+    "is_featured": false,
+    "order": 4
+  },
+  {
+    "slug": "chitwan",
+    "name": "Chitwan",
+    "region_kicker": "The Terai",
+    "hero_image": "https://images.unsplash.com/photo-1541414779316-956a5084c0d4?auto=format&fit=crop&w=2560&q=80",
+    "hero_image_alt": "A greater one-horned rhinoceros standing in tall grassland in the Terai lowlands of Chitwan, Nepal",
+    "tagline": "Where Nepal flattens into sal forest and tall grass, and the Rapti drifts past basking gharial, grazing rhino, and Tharu villages that keep unhurried time.",
+    "facts": [
+      {
+        "label": "Best Season",
+        "value": "Oct–Mar"
+      },
+      {
+        "label": "Altitude",
+        "value": "150–815 m"
+      },
+      {
+        "label": "Region",
+        "value": "The Terai"
+      },
+      {
+        "label": "Getting There",
+        "value": "Drive or fly from Kathmandu"
+      },
+      {
+        "label": "Ideal Stay",
+        "value": "3–6 days"
+      },
+      {
+        "label": "Permits",
+        "value": "Park entry permit"
+      }
+    ],
+    "overview_kicker": "The Region",
+    "overview_title": "Where Nepal flattens into jungle and river.",
+    "overview_body": "<p>Chitwan is Nepal turned on its side — the cool thin air of the hills traded for thick subtropical heat, sal forest, and grasslands tall enough to swallow an elephant. This is the Terai, the lowland belt along the Indian border, and at its heart sits Chitwan National Park: Nepal's first, established in 1973, a UNESCO World Heritage Site laced by the Rapti and Narayani rivers.</p><p>It is one of the last great strongholds of the greater one-horned rhinoceros, and home to gharial and mugger crocodiles, more than 500 bird species, and the rare, almost mythical Bengal tiger. But Chitwan rewards patience over a checklist. Slow it down and the region opens up — dawn mist burning off the grasslands, a canoe slipping past a gharial on a sandbank, the slow grind of a rhino feeding at the forest edge.</p><p>Beyond the park live the Tharu, the indigenous people of the Terai, who settled this jungle generations before it had a name on any map. Their villages, longhouses and fishing weirs are not a sideshow to the wildlife — they are the human grain of the place. To stay a while here, walking and paddling rather than rushing, is to meet Chitwan on its own terms.</p>",
+    "at_glance_title": "At a glance",
+    "at_glance": [
+      "Subtropical sal forest & elephant grass",
+      "Last refuge of the one-horned rhino",
+      "Walking & canoe safaris — never elephant-back",
+      "Tharu villages along the Rapti"
+    ],
+    "slowways_kicker": "Travel Slow",
+    "slowways_title": "How to travel here slowly.",
+    "principles": [
+      {
+        "mark": "01",
+        "title": "Drift the Rapti by dugout canoe",
+        "body": "A guide poles a wooden canoe along the river at first light, past gharial sunning on the sandbanks and kingfishers working the shallows — the quietest, lowest-impact way to read the water."
+      },
+      {
+        "mark": "02",
+        "title": "Walk the forest on foot",
+        "body": "Tracking on foot with a trained naturalist trades engine noise for tracks, alarm calls, and the smell of crushed grass — slow, attentive, and far more honest than a jeep."
+      },
+      {
+        "mark": "03",
+        "title": "Sit with Tharu village life",
+        "body": "Cycle the buffer-zone lanes between Tharu homesteads, share a meal, and learn the longhouse rhythms of a people who have lived with this jungle for centuries."
+      },
+      {
+        "mark": "04",
+        "title": "Bird the wetlands at Bis Hazari Tal",
+        "body": "Spend an unhurried morning at this oxbow-lake system in the buffer zone, where migratory flocks and resident waders make it one of the Terai's richest birding spots."
+      }
+    ],
+    "gallery": [
+      {
+        "image": "https://images.unsplash.com/photo-1740978965926-7d2563a2c0c7?auto=format&fit=crop&w=2000&q=80",
+        "alt": "Two people in a wooden dugout canoe drifting along the Rapti River through the jungle in Chitwan, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1664600424021-9f9847b4c35a?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A bird flying low over a calm river in Chitwan National Park, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1664600480989-579c2ff35726?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A person cooking outdoors in a Tharu village in the Terai lowlands near Chitwan, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1698300504151-baeff85d9b1f?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A group of people walking down a dirt road through the Chitwan countryside, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1709008502171-091ceb32b28b?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A one-horned rhinoceros standing in a body of water in the Terai grasslands, Nepal"
+      }
+    ],
+    "dont_miss_title": "Don't miss",
+    "dont_miss": [
+      "Tracking the greater one-horned rhino on foot through grassland and riverine forest",
+      "Canoeing the Rapti past basking gharial — and the Kasara breeding centre that has restocked Nepal's rivers",
+      "Over 500 bird species, from the giant hornbill to wintering migrants at Bis Hazari Tal",
+      "Tharu villages, longhouses, and food around Sauraha and the park's buffer zone",
+      "The chance — never the promise — of a Bengal tiger in deep cover"
+    ],
+    "know_before_title": "Know before you go",
+    "know_before": [
+      "Best months are October to March: dry trails, cooler air, and animals drawn to shrinking water. April–May is hot but excellent for birds; the monsoon brings heat and high grass.",
+      "We do not offer elephant-back riding. All wildlife viewing is by foot, canoe, or jeep — slower, ethical, and far better for the animals.",
+      "Wildlife is wild: rhino are near-certain, tigers are rare and never guaranteed. Come for the immersion, not a tick-list.",
+      "Pack light, breathable layers in earth tones, sturdy shoes for forest walks, sun protection and insect repellent — it is subtropical and humid.",
+      "Park entry permits are required and arranged for you; always stay with your licensed naturalist inside the park."
+    ],
+    "cta_kicker": "Travel With Us",
+    "cta_title": "Ready to go slow in Chitwan?",
+    "cta_body": "Tell us your dates and how you like to travel — we'll shape a slow journey through this region around you.",
+    "card_meta": "Terai · 416 m",
+    "card_blurb": "Rhino, gharial, and tiger in the subtropical lowland jungle.",
+    "card_image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/Chitwan_national_Park-600x810.jpg",
+    "card_image_alt": "Chitwan National Park",
+    "thumb_image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/Chitwan_national_Park-600x810.jpg",
+    "thumb_image_alt": "Chitwan National Park",
+    "is_featured": false,
+    "order": 5
+  },
+  {
+    "slug": "kathmandu-valley",
+    "name": "Kathmandu Valley",
+    "region_kicker": "Bagmati",
+    "hero_image": "https://images.unsplash.com/photo-1665435246383-4103fc803522?auto=format&fit=crop&w=2560&q=80",
+    "hero_image_alt": "The Swayambhunath stupa crowned with prayer flags above the Kathmandu Valley, Nepal",
+    "tagline": "Three medieval Newar cities, seven living monument zones and a valley where potters, woodcarvers and metalsmiths still work the same courtyards their ancestors did.",
+    "facts": [
+      {
+        "label": "Best Season",
+        "value": "Year-round · best Oct–Apr"
+      },
+      {
+        "label": "Altitude",
+        "value": "~1,400 m"
+      },
+      {
+        "label": "Region",
+        "value": "Bagmati"
+      },
+      {
+        "label": "Getting There",
+        "value": "Tribhuvan Intl airport"
+      },
+      {
+        "label": "Ideal Stay",
+        "value": "3–6 days"
+      },
+      {
+        "label": "Permits",
+        "value": "Monument-zone fees"
+      }
+    ],
+    "overview_kicker": "The Region",
+    "overview_title": "Three medieval cities, one living valley.",
+    "overview_body": "<p>The Kathmandu Valley is less a city than a civilisation folded into a bowl of hills at around 1,400 metres. For more than a thousand years the Newars built three royal capitals here — Kathmandu, Patan and Bhaktapur — each clustered around its own palace square, each a dense weave of brick lanes, hidden courtyards, water spouts and tiered pagoda temples. Seven of these places form a single UNESCO World Heritage site, best understood not as monuments to tick off but as neighbourhoods still very much alive.</p><p>What sets the valley apart is that the craft never became a museum. In Bhaktapur's Pottery Square clay still turns on wheels and dries in the sun; down the alleys of Patan, metalsmiths cast bronze by the lost-wax method unchanged for generations. Boudhanath's great white dome draws a slow tide of pilgrims on their clockwise kora, while Swayambhunath watches the valley from its hilltop and Pashupati's ghats run beside the Bagmati.</p><p>For slow travellers this is a place to stay put and let the days find their own rhythm: a base in Patan or Bhaktapur, mornings in the squares before the tour buses, afternoons learning to throw a pot, evenings over a Newar feast and a clay cup of Bhaktapur's legendary juju dhau. Add a day in the hill town of Kirtipur, and the valley rewards weeks as easily as days.</p>",
+    "at_glance_title": "At a glance",
+    "at_glance": [
+      "Three royal Newar cities, one valley",
+      "Seven UNESCO monument zones",
+      "Living craft: pottery, metal, wood",
+      "Newar food, festivals & courtyards"
+    ],
+    "slowways_kicker": "Travel Slow",
+    "slowways_title": "How to travel here slowly.",
+    "principles": [
+      {
+        "mark": "01",
+        "title": "Base in Bhaktapur or Patan",
+        "body": "Skip the Thamel churn and sleep inside a heritage city. With cars banned from Bhaktapur's old core, you wake to temple bells and have the squares to yourself before the day-trippers arrive."
+      },
+      {
+        "mark": "02",
+        "title": "Learn a craft with the makers",
+        "body": "Spend a morning at a potter's wheel in Bhaktapur or in a Patan metal workshop, guided by families who have kept lost-wax casting and wood-carving alive for centuries."
+      },
+      {
+        "mark": "03",
+        "title": "Walk the squares at first light",
+        "body": "Join the dawn ritual of offerings, butter lamps and a slow kora around Boudhanath, then watch Patan Durbar Square wake up over tea before the crowds gather."
+      },
+      {
+        "mark": "04",
+        "title": "Eat your way through Newar kitchens",
+        "body": "Sit down to a samay baji platter, try chatamari and yomari, and find the clay-pot juju dhau in a back-street Bhaktapur shop — ideally over a home cooking class."
+      }
+    ],
+    "gallery": [
+      {
+        "image": "https://images.unsplash.com/photo-1665435246383-4103fc803522?auto=format&fit=crop&w=2000&q=80",
+        "alt": "The Swayambhunath stupa crowned with prayer flags above the Kathmandu Valley, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1665435246390-4557a3112924?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Tiered Newar temple architecture in Patan Durbar Square, Lalitpur, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1618851142562-ff30d09313a9?w=1600&q=80&auto=format&fit=crop",
+        "alt": "People walking the brick lanes and temples of Bhaktapur Durbar Square, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1663060010422-a4b846aa1037?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Ornate gilded Newar temple roof in Bhaktapur, Kathmandu Valley, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1620653564665-663ab1357fa5?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Aerial view of the dense rooftops of the Kathmandu Valley under cloud, Nepal"
+      }
+    ],
+    "dont_miss_title": "Don't miss",
+    "dont_miss": [
+      "Bhaktapur Durbar Square & Pottery Square — the Palace of Fifty-Five Windows, tiered temples and potters at the wheel, all car-free",
+      "Patan Durbar Square & artisan alleys — the valley's finest Newar architecture and the metalworking workshops of Lalitpur",
+      "Boudhanath — Nepal's largest stupa, ringed by monasteries, made for an unhurried clockwise kora",
+      "Swayambhunath — the valley's oldest stupa atop its hill, with prayer flags, macaques and a 360° view",
+      "Pashupatinath & Changu Narayan — the sacred Bagmati cremation ghats and the valley's earliest Newar temple"
+    ],
+    "know_before_title": "Know before you go",
+    "know_before": [
+      "Each monument zone charges its own foreign-visitor entry fee (Bhaktapur is the priciest); carry rupees in cash.",
+      "The valley is rewarding year-round; October–April brings the clearest skies and crisp Himalayan views.",
+      "It sits at ~1,400 m, so mornings and evenings are cool October–February — pack a warm layer.",
+      "Dress modestly at temples, walk clockwise around stupas, and ask before photographing people or rituals.",
+      "Distances between the three cities are short but traffic is slow; allow generous time, or base in one city and explore on foot."
+    ],
+    "cta_kicker": "Travel With Us",
+    "cta_title": "Ready to go slow in the valley?",
+    "cta_body": "Tell us your dates and how you like to travel — we'll shape a slow journey through this region around you.",
+    "card_meta": "Bagmati · Seven World Heritage sites",
+    "card_blurb": "Newar courtyards, living temples, and the slow craft of the old city.",
+    "card_image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/Screenshot-2026-06-15-210727-600x810.png",
+    "card_image_alt": "Boudhanath Stupa, Kathmandu Valley",
+    "thumb_image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/Screenshot-2026-06-15-210727-600x810.png",
+    "thumb_image_alt": "Boudhanath Stupa, Kathmandu Valley",
+    "is_featured": false,
+    "order": 6
+  },
+  {
+    "slug": "remote-nepal",
+    "name": "Remote Nepal",
+    "region_kicker": "The Far Corners",
+    "hero_image": "https://images.unsplash.com/photo-1609224584184-893bc7157d54?auto=format&fit=crop&w=2560&q=80",
+    "hero_image_alt": "The turquoise water of Phoksundo Lake in Dolpo, ringed by forested slopes beneath a snow-capped Himalayan peak, Nepal",
+    "tagline": "Beyond the trail map lie Dolpo's turquoise lakes, Limi's Tibetan villages and Kanchenjunga's wild east — places that still ask to be reached slowly, on foot.",
+    "facts": [
+      {
+        "label": "Best Season",
+        "value": "May–Oct"
+      },
+      {
+        "label": "Altitude",
+        "value": "Up to ~5,000 m"
+      },
+      {
+        "label": "Region",
+        "value": "Dolpo · Humla · Far West"
+      },
+      {
+        "label": "Getting There",
+        "value": "Fly to Juphal or Jumla"
+      },
+      {
+        "label": "Ideal Stay",
+        "value": "14–24 days"
+      },
+      {
+        "label": "Permits",
+        "value": "Restricted-area permits"
+      }
+    ],
+    "overview_kicker": "The Region",
+    "overview_title": "Beyond the trail map, on purpose.",
+    "overview_body": "<p>Some corners of Nepal were never on the way to anywhere. Dolpo sits behind the main Himalaya in a high desert rain-shadow, where Phoksundo Lake glows an impossible turquoise above the village of Ringmo, and trails climb to Shey Gompa and the Bon settlement of Dho Tarap. Far to the west, Rara — the country's largest lake — holds still inside its pine-forested park. Northwest, Humla and the Limi Valley press right against the Tibetan border.</p><p>These places are hard to reach on purpose. You fly to a Terai airstrip at Nepalgunj, then onward to a mountain runway at Juphal, Jumla or Simikot, and from there everything is walked. Roads thin out or vanish; villages keep their own rhythm, their own dialects, their festivals and gompas largely as they have been for centuries. Restricted-area permits and a licensed guide are required, and the regions see only a few hundred trekkers a year.</p><p>We travel here the slow way: fewer valleys, longer stays, days that follow the light and the herders rather than a kilometre count. You linger over butter tea in a Dolpo kitchen, walk a kora at Crystal Mountain, share a Limi village's evening prayers. The reward for the effort of getting in is a Nepal that is still wholly itself, and a solitude increasingly rare anywhere on earth.</p>",
+    "at_glance_title": "At a glance",
+    "at_glance": [
+      "True solitude — only hundreds of trekkers a year",
+      "Phoksundo, Shey, Rara, Limi & Kanchenjunga",
+      "Living Bon and Tibetan-Buddhist culture",
+      "Restricted-area permits, guide required"
+    ],
+    "slowways_kicker": "Travel Slow",
+    "slowways_title": "How to travel here slowly.",
+    "principles": [
+      {
+        "mark": "01",
+        "title": "Settle by Phoksundo",
+        "body": "Base in Ringmo for several days, walking the turquoise shoreline, visiting the Bon gompa and letting the high desert light change the lake hour by hour."
+      },
+      {
+        "mark": "02",
+        "title": "Days in Dho Tarap",
+        "body": "Stay long enough in the Tarap Valley to share meals, watch the barley harvest and sit through a monastery ritual rather than passing through in an afternoon."
+      },
+      {
+        "mark": "03",
+        "title": "Walk village to village in Limi",
+        "body": "In Humla's Limi Valley, move slowly between Halji, Til and Jang — three ancient Tibetan settlements — on foot and on local time near the Tibetan border."
+      },
+      {
+        "mark": "04",
+        "title": "Linger at Rara Lake",
+        "body": "Camp a few unhurried nights inside Rara National Park, circling the lake on foot, birdwatching the pine forest and watching the water shift from steel to deep blue."
+      }
+    ],
+    "gallery": [
+      {
+        "image": "https://images.unsplash.com/photo-1609224584184-893bc7157d54?auto=format&fit=crop&w=2000&q=80",
+        "alt": "The turquoise water of Phoksundo Lake in Dolpo, ringed by forested slopes beneath a snow-capped Himalayan peak, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1614784029309-74fc02c5c776?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Rara Lake, Nepal's largest, with bare shore trees and snow-dusted ranges across still water"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1627119703136-3964f14b7325?w=1600&q=80&auto=format&fit=crop",
+        "alt": "Golden sunrise alpenglow lighting the snow-covered Kanchenjunga massif in remote eastern Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1589803151163-b099044bb1fb?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A small terraced hill village catching morning light in a remote green Himalayan valley, Nepal"
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1600&q=80&auto=format&fit=crop",
+        "alt": "A white Buddhist stupa with prayer flags on a ridge below snow-capped Himalayan peaks, Nepal"
+      }
+    ],
+    "dont_miss_title": "Don't miss",
+    "dont_miss": [
+      "Phoksundo Lake's turquoise water above Ringmo, with Shey Gompa and Crystal Mountain's pilgrim kora deeper in Dolpo",
+      "Dho Tarap, one of the highest year-round settlements on earth, with intact Bon and Tibetan-Buddhist life",
+      "Rara Lake, Nepal's largest, ringed by pine forest and 200-plus bird species",
+      "Humla's Limi Valley and its ancient border villages of Halji, Til and Jang",
+      "Kanchenjunga in the wild east, the world's third-highest peak, seeing only a few hundred trekkers a year"
+    ],
+    "know_before_title": "Know before you go",
+    "know_before": [
+      "Restricted-area permits are mandatory for Dolpo, Humla and Kanchenjunga — you cannot trek solo; a licensed guide and registered group are required.",
+      "Access is a journey: Kathmandu to Nepalgunj, then a small-plane flight to Juphal, Jumla or Simikot, after which everything is on foot.",
+      "Dolpo sits in a rain-shadow, so the monsoon months can be a viable, drier window there; Rara and the far west are loveliest May–June and Sep–Oct.",
+      "These are remote, high regions with passes near 5,000 m — acclimatise slowly and expect basic teahouse or camping logistics.",
+      "Cultural intactness is the draw and the responsibility: ask before photographing, walk clockwise around chortens, and support village-run lodges."
+    ],
+    "cta_kicker": "Travel With Us",
+    "cta_title": "Ready to go truly remote?",
+    "cta_body": "Tell us your dates and how you like to travel — we'll shape a slow journey through this region around you.",
+    "card_meta": "Dolpo & the far west",
+    "card_blurb": "Beyond the trail map — Dolpo, Humla, and valleys few ever reach.",
+    "card_image": "https://images.unsplash.com/photo-1609224584184-893bc7157d54?auto=format&fit=crop&w=1600&q=80",
+    "card_image_alt": "Turquoise Phoksundo Lake in Dolpo, remote Nepal",
+    "thumb_image": "https://pangolinjourneys.com/wp-content/uploads/2026/06/Chorten_Dolpo_Dho-Tarap-valley-600x810.jpg",
+    "thumb_image_alt": "Remote Dolpo, chorten in the valley",
+    "is_featured": false,
+    "order": 7
+  }
+]

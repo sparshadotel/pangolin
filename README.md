@@ -1,48 +1,68 @@
 # Pangolin Journeys
 
 A boutique **slow-travel** website for Nepal — landing page, destinations, ways
-to travel, journeys, and supporting pages. Built as a static, dependency-free
-site: plain HTML, one shared stylesheet, one small script. No build step.
+to travel, journeys, and supporting pages. Now a **Django 5** application: all
+page content lives in the database and is editable from the Django admin, while
+the templates preserve the original design system.
 
 > Personal project. Not affiliated with the real Pangolin Journeys company; the
 > brand name and logo are used for a design/redesign exercise.
 
 ## Running it
 
-It's a static site, so any local server works. The repo ships a preview config
-for the Python server on port **8765**:
-
 ```bash
-python3 -m http.server 8765
-# then open http://localhost:8765/index.html
+python3 -m venv venv
+./venv/bin/python -m pip install -r requirements.txt
+./venv/bin/python manage.py migrate
+./venv/bin/python manage.py seed_content      # loads all content from journeys/seed_data/*.json
+./venv/bin/python manage.py runserver 8765
+# then open http://localhost:8765/
 ```
 
-Or just open `index.html` directly in a browser — all links are relative.
+`seed_content` is idempotent — re-run it any time to refresh content from the
+JSON in `journeys/seed_data/`.
+
+To manage content in the admin, create a superuser and visit `/admin/`:
+
+```bash
+./venv/bin/python manage.py createsuperuser
+```
+
+Tests:
+
+```bash
+./venv/bin/python manage.py test
+```
+
+### Settings via environment
+
+`config/settings.py` reads these (with dev-safe defaults):
+`DJANGO_SECRET_KEY`, `DJANGO_DEBUG`, `DJANGO_ALLOWED_HOSTS`,
+`DJANGO_EMAIL_BACKEND`, `CONTACT_NOTIFY_EMAIL`. The contact form uses the
+console email backend in development.
 
 ## Structure
 
 ```
-index.html                              Landing page (self-contained styles/script)
-site.css                                Shared design system (tokens, header, footer, components)
-site.js                                 Shared behaviour (header scroll, mobile nav, carousels, reveals)
+config/                  Django project (settings, root urlconf, wsgi/asgi)
+journeys/                Main app
+  models.py              Destination, Journey, ItineraryDay, Principle,
+                         GalleryImage, WayToTravel, Guide, FAQ, ContactSubmission
+  views.py  urls.py      Function views + URLconf (namespace "journeys")
+  forms.py               ContactForm (ModelForm)
+  admin.py               Admin with inlines for itinerary/gallery/principles
+  management/commands/seed_content.py   Loads seed_data/*.json into the DB
+  seed_data/*.json       Content extracted from the original static pages
+templates/
+  base.html              Shared header / footer / mobile nav
+  journeys/*.html        Page templates (home is self-contained per the design)
+static/css/  static/js/  site.css, site.js, and per-page-type CSS
 
-about.html  contact.html                Brand + contact
-destinations.html                       Destination grid + Featured Journeys
-ways-to-travel.html                     The six ways to travel
-faqs.html                               Pre-trip guides + FAQs
+# Original static pages are kept at the repo root for reference only
+# (index.html, everest.html, …); they are no longer served.
 
-# Destination detail pages
-everest.html  annapurna.html  langtang.html  manaslu.html
-mustang.html  chitwan.html  kathmandu-valley.html  remote-nepal.html
-
-# Journey detail pages
-nar-phu-valley-trek.html        upper-mustang-forbidden-trek.html
-chitwan-national-park-wildlife-trip.html
-pottery-making-and-heritage.html  day-retreat-in-kathmandu.html
-kathmandu-valley-heritage-tour.html
-
-PRODUCT.md                              Strategic context (register, audience, principles)
-.claude/launch.json                     Preview-server config
+PRODUCT.md               Strategic context (register, audience, principles)
+.claude/launch.json      Preview-server config (Django runserver on 8765)
 ```
 
 ## Design

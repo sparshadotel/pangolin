@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}About — Pangolin Journeys{% endblock %}
+
+{% block extra_head %}<link rel="stylesheet" href="{% static 'css/about.css' %}">{% endblock %}
+
+{% block content %}
+<!-- HERO -->
+<section class="page-hero page-hero--image">
+  <img class="page-hero__bg" src="https://images.unsplash.com/photo-1671181366687-47530c4dbe4b?auto=format&fit=crop&w=2560&q=80" sizes="100vw" alt="Snow-covered peaks of the Annapurna massif under a clear sky, Nepal Himalaya" loading="eager" fetchpriority="high">
+  <div class="page-hero__inner container">
+    <span class="kicker">Who We Are</span>
+    <h1>A different idea of travel.</h1>
+    <p>Pangolin Journeys is a small Kathmandu-based team building journeys for people who want to be in a place, not just pass through it.</p>
+  </div>
+</section>
+
+<!-- LEAD -->
+<section class="about-lead">
+  <div class="container">
+    <div class="about-lead__inner reveal">
+      <span class="kicker">What We Believe</span>
+      <p>Most travel is extraction — you arrive, you take photographs, you leave. We're built on the opposite: travel that changes you <em>slowly, and without announcement.</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="about-story">
+  <div class="container">
+    <div class="about-story__grid">
+      <div class="about-story__media reveal-fade">
+        <img src="https://pangolinjourneys.com/wp-content/uploads/2026/06/Annapurna_Base_Camp_Ghandruk_Nepal_Unsplash-600x810.jpg" alt="Walking into the Annapurna Sanctuary at Ghandruk" loading="lazy">
+      </div>
+      <div class="about-story__text reveal">
+        <h2>Named for an animal that moves quietly through its world.</h2>
+        <p>The pangolin keeps to itself, moves slowly, and leaves almost no trace. It felt like the right name for the kind of travel we wanted to make — unhurried, low-impact, and curious rather than conquering.</p>
+        <p>We started because the usual way of seeing Nepal frustrated us: rushed itineraries, fifteen sights in three days, a coach window between you and the country. So we move at the pace of the land. We eat what the valley grows. We stop when something is worth stopping for.</p>
+        <p>Every journey is shaped by hand, led by guides who grew up in these hills, and built to give more than it takes — to the places we travel and the people who live there.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRINCIPLES -->
+<section class="principles">
+  <div class="container">
+    <div class="principles__head reveal">
+      <span class="kicker">How We Work</span>
+      <h2>Five things we won't compromise on.</h2>
+    </div>
+    <div class="principles__grid">
+      <div class="principle reveal-fade">
+        <span class="principle__num">01</span>
+        <h3>Slow by design</h3>
+        <p>Fewer places, longer stays. Depth beats distance every time.</p>
+      </div>
+      <div class="principle reveal-fade">
+        <span class="principle__num">02</span>
+        <h3>Local first</h3>
+        <p>Guides, lodges, and cooks from the valleys we travel — your money stays where you walk.</p>
+      </div>
+      <div class="principle reveal-fade">
+        <span class="principle__num">03</span>
+        <h3>Light on the land</h3>
+        <p>Small groups, low impact, and a conservation mindset on every trail.</p>
+      </div>
+      <div class="principle reveal-fade">
+        <span class="principle__num">04</span>
+        <h3>Shaped to you</h3>
+        <p>No two travellers are the same, so no two journeys are. Everything is built by hand.</p>
+      </div>
+      <div class="principle reveal-fade">
+        <span class="principle__num">05</span>
+        <h3>Real, not polished</h3>
+        <p>We'd rather show you a working village than a staged one. Honesty over gloss.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="about-stats">
+  <div class="container">
+    <div class="about-stats__grid">
+      <div class="stat reveal-fade"><div class="stat__value">12+</div><span class="stat__label">Years on the trail</span></div>
+      <div class="stat reveal-fade"><div class="stat__value">8</div><span class="stat__label">Regions of Nepal</span></div>
+      <div class="stat reveal-fade"><div class="stat__value">100%</div><span class="stat__label">Local guides</span></div>
+      <div class="stat reveal-fade"><div class="stat__value">8</div><span class="stat__label">Max group size</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="container">
+    <span class="kicker">Travel With Us</span>
+    <h2>The best journeys start with a conversation.</h2>
+    <p>Tell us what pulls you toward Nepal — we'll take it from there.</p>
+    <a href="{% url 'journeys:contact' %}" class="btn btn--outline-green">Get in Touch</a>
+  </div>
+</section>
+{% endblock %}

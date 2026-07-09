@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Do I need to be very fit to trek with you?",
+    "answer": "<p>For most journeys, no — you need to be comfortable walking five to seven hours a day on uneven ground, and willing to go slow. We design itineraries around proper acclimatisation, not heroics. The harder, higher treks are clearly marked, and we'll tell you honestly if one isn't the right fit yet.</p>",
+    "order": 0
+  },
+  {
+    "question": "Are your trips private or in groups?",
+    "answer": "<p>Both. Every journey can be run privately for you, your family, or your friends. We also run small scheduled departures — never more than eight people — for travellers who'd like company on the trail.</p>",
+    "order": 1
+  },
+  {
+    "question": "How far in advance should I book?",
+    "answer": "<p>For the popular autumn and spring windows, two to four months gives the best choice of dates and the smoothest permit process. That said, we've put good trips together on shorter notice — get in touch and we'll tell you what's possible.</p>",
+    "order": 2
+  },
+  {
+    "question": "Can you tailor an itinerary for me?",
+    "answer": "<p>That's the default, not the exception. Every journey on the site is a starting point. Tell us your pace, your interests, and how far off the map you want to be, and we'll shape something that fits.</p>",
+    "order": 3
+  },
+  {
+    "question": "Is travel insurance required?",
+    "answer": "<p>Yes. We ask every traveller to carry insurance that covers high-altitude trekking and, crucially, helicopter evacuation. We're happy to point you toward providers other travellers have used.</p>",
+    "order": 4
+  }
+]

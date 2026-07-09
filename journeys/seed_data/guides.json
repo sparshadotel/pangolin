@@ -1,0 +1,38 @@
+[
+  {
+    "tag": "Paperwork",
+    "title": "Visas & permits",
+    "body": "<p>Tourist visas on arrival, TIMS cards, and the restricted-area permits some valleys require. We handle the trekking permits; here's what you sort yourself.</p>",
+    "order": 0
+  },
+  {
+    "tag": "Health",
+    "title": "Altitude & acclimatisation",
+    "body": "<p>How we pace ascents, the signs to watch for, and why \"slow is fast\" above 3,000 metres. The single most important read before a high trek.</p>",
+    "order": 1
+  },
+  {
+    "tag": "Timing",
+    "title": "When to travel",
+    "body": "<p>Spring rhododendrons, the crisp clarity of autumn, monsoon greens, winter quiet. A month-by-month look at what each season gives — and costs.</p>",
+    "order": 2
+  },
+  {
+    "tag": "Packing",
+    "title": "What to bring",
+    "body": "<p>A real, tested kit list for trek, culture, and wildlife journeys — layered for the Himalaya, light enough to carry, nothing you won't use.</p>",
+    "order": 3
+  },
+  {
+    "tag": "Ethics",
+    "title": "Responsible travel",
+    "body": "<p>How we keep groups small, money local, and our footprint light — and how you can travel these places without wearing them down.</p>",
+    "order": 4
+  },
+  {
+    "tag": "Money & connectivity",
+    "title": "Cash, SIMs & Wi-Fi",
+    "body": "<p>Where ATMs run out, how much to carry on trek, getting a local SIM, and where the signal genuinely disappears (sometimes a gift).</p>",
+    "order": 5
+  }
+]

@@ -15,6 +15,16 @@ npm-debug.log*
 # ── Node (if any tooling is added later) ───────────
 node_modules/
 
+# ── Python / Django ────────────────────────────────
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+staticfiles/
+.env
+
 # ── Claude Code machine-local settings ─────────────
 .claude/settings.local.json
 

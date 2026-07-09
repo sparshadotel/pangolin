@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Ways to Travel — Pangolin Journeys{% endblock %}
+
+{% block extra_head %}<link rel="stylesheet" href="{% static 'css/ways.css' %}">{% endblock %}
+
+{% block content %}
+<!-- HERO -->
+<section class="page-hero page-hero--image">
+  <img class="page-hero__bg" src="https://images.unsplash.com/photo-1528846328457-87c98b48ef37?auto=format&fit=crop&w=2560&q=80" sizes="100vw" alt="A lone trekker on a quiet winding mountain trail in the Nepal Himalaya" loading="eager" fetchpriority="high">
+  <div class="page-hero__inner container">
+    <span class="kicker">Ways to Travel</span>
+    <h1>How we go.</h1>
+    <p>Six ways into the same idea: slow down, go deeper, and be somewhere fully. Choose the door that fits you.</p>
+  </div>
+</section>
+
+<!-- WAYS ROWS -->
+<section class="ways-rows">
+  <div class="container">
+    <div class="ways-rows__intro reveal">
+      <p>We don't sell itineraries off a shelf. Every way of travelling below can be shaped to your pace, your season, and how far off the map you want to be.</p>
+    </div>
+
+    {% for way in ways %}
+    <article class="way-row reveal">
+      <div class="way-row__media"><img src="{{ way.card_image|default:way.hero_image }}" alt="{{ way.card_image_alt }}" loading="lazy"></div>
+      <div class="way-row__text">
+        {% if way.kicker %}<span class="way-row__index">{{ way.kicker }}</span>{% endif %}
+        <h2 class="way-row__title">{{ way.name }}</h2>
+        <p class="way-row__desc">{{ way.card_blurb }}</p>
+        <a href="{{ way.get_absolute_url }}" class="way-row__link">See {{ way.name|lower }} journeys &rarr;</a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="container">
+    <span class="kicker">Mix and match</span>
+    <h2>Most journeys blend more than one.</h2>
+    <p>Trek into a valley, stay for the festival, end with a few quiet days. Tell us what pulls you.</p>
+    <a href="{% url 'journeys:contact' %}" class="btn btn--outline-cream">Plan With Us</a>
+  </div>
+</section>
+{% endblock %}
