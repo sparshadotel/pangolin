@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_shared_list_items",
+  "info": {
+    "displayName": "List item",
+    "icon": "bulletList",
+    "description": "A single short line of text — at-a-glance points, highlights, inclusions."
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

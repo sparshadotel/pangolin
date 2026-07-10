@@ -1,0 +1,8 @@
+node_modules/
+.tmp/
+.cache/
+.env
+build/
+dist/
+.strapi/
+.strapi-updater.json

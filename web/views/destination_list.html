@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+
+
+{% block title %}Destinations — Pangolin Journeys{% endblock %}
+
+{% block extra_head %}<link rel="stylesheet" href="/static/css/destinations.css">{% endblock %}
+
+{% block content %}
+<!-- HERO -->
+<section class="page-hero page-hero--image">
+  <img class="page-hero__bg" src="/static/img/photo-1778003586047-69c68f764af5-w2560.jpg" sizes="100vw" alt="Mount Everest glowing in golden first light at sunrise, Khumbu, Nepal" loading="eager" fetchpriority="high">
+  <div class="page-hero__inner container">
+    <span class="kicker">Beyond Ordinary</span>
+    <h1>Where the journey takes you.</h1>
+    <p>From the roof of the world to the grasslands of the Terai, each region we travel asks something different of you — and gives back more.</p>
+  </div>
+</section>
+
+<!-- DESTINATIONS GRID -->
+<section class="dest-list">
+  <div class="container">
+    <div class="dest-grid">
+      {% if featured %}
+      <a href="{{ featured.url }}" class="dest-tile dest-tile--feature reveal-fade">
+        <img src="{{ featured.card_image or featured.hero_image }}" alt="{{ featured.card_image_alt }}" loading="lazy">
+        <div class="dest-tile__body">
+          <span class="dest-tile__meta">{{ featured.card_meta }}</span>
+          <h2 class="dest-tile__name">{{ featured.name }}</h2>
+          <p class="dest-tile__desc">{{ featured.card_blurb }}</p>
+          <span class="dest-tile__arrow">Explore {{ featured.name }} &rarr;</span>
+        </div>
+      </a>
+      {% endif %}
+      {% for d in destinations %}
+      <a href="{{ d.url }}" class="dest-tile reveal-fade">
+        <img src="{{ d.card_image or d.hero_image }}" alt="{{ d.card_image_alt }}" loading="lazy">
+        <div class="dest-tile__body">
+          <span class="dest-tile__meta">{{ d.card_meta }}</span>
+          <h2 class="dest-tile__name">{{ d.name }}</h2>
+          <p class="dest-tile__desc">{{ d.card_blurb }}</p>
+          <span class="dest-tile__arrow">Explore {{ d.name }} &rarr;</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% if journeys | length %}
+<!-- FEATURED JOURNEYS -->
+<section class="jrn-section" id="journeys">
+  <div class="container">
+    <div class="jrn-section__head reveal">
+      <span class="kicker">Our Journeys</span>
+      <h2>Featured journeys</h2>
+      <p>Hand-shaped slow journeys across these regions — each one unhurried, local-led, and built around the pace of the land.</p>
+    </div>
+    <div class="jrn-grid">
+      {% for j in journeys %}
+      {% set journey = j %}{% include "_journey_card.html" %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="container">
+    <span class="kicker">Not sure where to begin?</span>
+    <h2>Tell us how you like to travel.</h2>
+    <p>We'll match you to the valley, the season, and the pace that fits.</p>
+    <a href="/contact/" class="btn btn--outline-cream">Start a Conversation</a>
+  </div>
+</section>
+{% endblock %}

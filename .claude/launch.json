@@ -2,10 +2,18 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "django",
-      "runtimeExecutable": "venv/bin/python",
-      "runtimeArgs": ["manage.py", "runserver", "8765"],
-      "port": 8765
+      "name": "web",
+      "cwd": "web",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["server.js"],
+      "port": 3000
+    },
+    {
+      "name": "cms",
+      "cwd": "cms",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "develop"],
+      "port": 1337
     }
   ]
 }

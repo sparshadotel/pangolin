@@ -12,30 +12,26 @@ Thumbs.db
 *.log
 npm-debug.log*
 
-# ── Node (if any tooling is added later) ───────────
+# ── Node ───────────────────────────────────────────
 node_modules/
-
-# ── Python / Django ────────────────────────────────
-venv/
-.venv/
-__pycache__/
-*.py[cod]
-*.sqlite3
-db.sqlite3
-staticfiles/
 .env
+*.sqlite3
 
 # ── Claude Code machine-local settings ─────────────
 .claude/settings.local.json
 
-# ── Reference snapshot of the original WordPress site ─
+# ── Reference snapshot of the original site ────────
 # Kept on disk for reference, not part of the rebuilt site.
 original.html
 
 # ── Scratch screenshots / scratch HTML ─────────────
-# The site uses remote imagery only — no local raster assets are committed.
 *.png
 *.jpg
 *.jpeg
 *.webp
 _shot*.html
+
+# …except the site's self-hosted imagery and the placeholder favicon
+# Strapi's required favicon middleware serves.
+!web/static/img/*
+!cms/favicon.png

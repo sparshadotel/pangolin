@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_shared_itinerary_days",
+  "info": {
+    "displayName": "Itinerary day",
+    "icon": "calendar",
+    "description": "A day (or range of days) within a journey itinerary."
+  },
+  "options": {},
+  "attributes": {
+    "days_label": {
+      "type": "string",
+      "required": true,
+      "maxLength": 60
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "maxLength": 200
+    },
+    "body": {
+      "type": "text"
+    }
+  }
+}

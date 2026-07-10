@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_shared_gallery_images",
+  "info": {
+    "displayName": "Gallery image",
+    "icon": "picture",
+    "description": "An image in a destination or journey gallery (remote URL)."
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "string",
+      "required": true,
+      "maxLength": 600
+    },
+    "alt": {
+      "type": "string",
+      "maxLength": 300
+    }
+  }
+}

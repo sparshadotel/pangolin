@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+
+
+{% block title %}{{ destination.name }} — Pangolin Journeys{% endblock %}
+
+{% block extra_head %}<link rel="stylesheet" href="/static/css/detail-destination.css">{% endblock %}
+
+{% block content %}
+<!-- HERO -->
+<section class="page-hero page-hero--image">
+  {% if destination.hero_image %}<img class="page-hero__bg" src="{{ destination.hero_image }}" sizes="100vw" alt="{{ destination.hero_image_alt }}" loading="eager" fetchpriority="high">{% endif %}
+  <div class="page-hero__inner container">
+    <span class="kicker">Destination{% if destination.region_kicker %} · {{ destination.region_kicker }}{% endif %}</span>
+    <h1>{{ destination.name }}</h1>
+    {% if destination.tagline %}<p>{{ destination.tagline }}</p>{% endif %}
+  </div>
+</section>
+
+{% if destination.facts | length %}
+<!-- FACTS -->
+<section class="facts">
+  <div class="container">
+    <div class="facts__grid">
+      {% for fact in destination.facts %}
+      <div class="fact"><span class="fact__label">{{ fact.label }}</span><span class="fact__value">{{ fact.value }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- OVERVIEW + AT A GLANCE -->
+<section class="overview">
+  <div class="container">
+    <div class="overview__grid">
+      <div class="overview__body reveal">
+        {% if destination.overview_kicker %}<span class="kicker">{{ destination.overview_kicker }}</span>{% endif %}
+        {% if destination.overview_title %}<h2>{{ destination.overview_title }}</h2>{% endif %}
+        {{ destination.overview_body|safe }}
+      </div>
+      {% if destination.at_glance | length %}
+      <aside class="enquiry reveal">
+        <span class="enquiry__from">{{ destination.at_glance_title }}</span>
+        <ul class="enquiry__list">
+          {% for item in destination.at_glance %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+        <a href="/contact/" class="btn btn--solid-green">Plan a Journey Here</a>
+        <p class="enquiry__note">Every journey here is shaped by hand.</p>
+      </aside>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% if destination.principles | length %}
+<!-- SLOW WAYS -->
+<section class="slowways">
+  <div class="container">
+    <div class="slowways__head reveal">
+      <span class="kicker">{{ destination.slowways_kicker }}</span>
+      {% if destination.slowways_title %}<h2>{{ destination.slowways_title }}</h2>{% endif %}
+    </div>
+    <div class="slowways__grid">
+      {% for p in destination.principles %}
+      <article class="principle reveal-fade">
+        <span class="principle__mark">{{ p.mark }}</span>
+        <h3 class="principle__title">{{ p.title }}</h3>
+        <p class="principle__body">{{ p.body }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if destination.gallery | length %}
+<!-- GALLERY -->
+<section class="gallery">
+  <div class="container">
+    <div class="gallery__grid">
+      {% for img in destination.gallery %}
+      <a href="#" class="reveal-fade"><img src="{{ img.image }}" alt="{{ img.alt }}" loading="lazy"></a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if destination.dont_miss | length or destination.know_before | length %}
+<!-- GOOD TO KNOW -->
+<section class="includes">
+  <div class="container">
+    <div class="includes__grid">
+      <div class="includes__col includes__yes reveal">
+        <h3>{{ destination.dont_miss_title }}</h3>
+        <ul>
+          {% for item in destination.dont_miss %}
+          <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="includes__col includes__no reveal">
+        <h3>{{ destination.know_before_title }}</h3>
+        <ul>
+          {% for item in destination.know_before %}
+          <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.6"/></svg>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="container">
+    <span class="kicker">{{ destination.cta_kicker }}</span>
+    {% if destination.cta_title %}<h2>{{ destination.cta_title }}</h2>{% endif %}
+    {% if destination.cta_body %}<p>{{ destination.cta_body }}</p>{% endif %}
+    <a href="/contact/" class="btn btn--outline-green">Plan a Journey Here</a>
+  </div>
+</section>
+{% endblock %}

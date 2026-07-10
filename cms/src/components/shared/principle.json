@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_shared_principles",
+  "info": {
+    "displayName": "Slow-travel principle",
+    "icon": "feather",
+    "description": "A \"travel slowly\" principle card (mark, title, body)."
+  },
+  "options": {},
+  "attributes": {
+    "mark": {
+      "type": "string",
+      "maxLength": 8
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "maxLength": 200
+    },
+    "body": {
+      "type": "text"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "kind": "collectionType",
+  "collectionName": "journeys",
+  "info": {
+    "singularName": "journey",
+    "pluralName": "journeys",
+    "displayName": "Journey",
+    "description": "A bookable journey / tour detail page."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "maxLength": 180
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "way": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::way.way",
+      "inversedBy": "journeys"
+    },
+    "destination": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::destination.destination",
+      "inversedBy": "journeys"
+    },
+    "location": {
+      "type": "string",
+      "maxLength": 160
+    },
+    "hero_image": {
+      "type": "string",
+      "maxLength": 600
+    },
+    "hero_image_alt": {
+      "type": "string",
+      "maxLength": 300
+    },
+    "tagline": {
+      "type": "text"
+    },
+    "facts": {
+      "type": "component",
+      "component": "shared.fact",
+      "repeatable": true
+    },
+    "overview_kicker": {
+      "type": "string",
+      "maxLength": 120,
+      "default": "The Journey"
+    },
+    "overview_title": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "overview_body": {
+      "type": "richtext"
+    },
+    "price_currency": {
+      "type": "string",
+      "maxLength": 8,
+      "default": "$"
+    },
+    "price_from": {
+      "type": "integer",
+      "min": 0
+    },
+    "price_per": {
+      "type": "string",
+      "maxLength": 120,
+      "default": "per person · small group"
+    },
+    "highlights": {
+      "type": "component",
+      "component": "shared.list-item",
+      "repeatable": true
+    },
+    "included_title": {
+      "type": "string",
+      "maxLength": 120,
+      "default": "What's included"
+    },
+    "whats_included": {
+      "type": "component",
+      "component": "shared.list-item",
+      "repeatable": true
+    },
+    "not_included_title": {
+      "type": "string",
+      "maxLength": 120,
+      "default": "Not included"
+    },
+    "not_included": {
+      "type": "component",
+      "component": "shared.list-item",
+      "repeatable": true
+    },
+    "itinerary_days": {
+      "type": "component",
+      "component": "shared.itinerary-day",
+      "repeatable": true
+    },
+    "gallery": {
+      "type": "component",
+      "component": "shared.gallery-image",
+      "repeatable": true
+    },
+    "cta_kicker": {
+      "type": "string",
+      "maxLength": 120,
+      "default": "Ready When You Are"
+    },
+    "cta_title": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "cta_body": {
+      "type": "text"
+    },
+    "card_image": {
+      "type": "string",
+      "maxLength": 600
+    },
+    "card_image_alt": {
+      "type": "string",
+      "maxLength": 300
+    },
+    "card_meta": {
+      "type": "component",
+      "component": "shared.fact",
+      "repeatable": true
+    },
+    "duration_days": {
+      "type": "integer",
+      "min": 0
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "order": {
+      "type": "integer",
+      "default": 0,
+      "min": 0
+    }
+  }
+}

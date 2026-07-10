@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "contact_submissions",
+  "info": {
+    "singularName": "contact-submission",
+    "pluralName": "contact-submissions",
+    "displayName": "Contact Submission",
+    "description": "An inbound enquiry from the contact form."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "maxLength": 200
+    },
+    "email": {
+      "type": "email",
+      "required": true
+    },
+    "interest": {
+      "type": "string",
+      "maxLength": 60
+    },
+    "timing": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "message": {
+      "type": "text",
+      "required": true
+    },
+    "handled": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

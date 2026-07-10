@@ -1,0 +1,125 @@
+{% extends "base.html" %}
+
+
+{% block title %}{{ journey.title }} — Pangolin Journeys{% endblock %}
+
+{% block extra_head %}<link rel="stylesheet" href="/static/css/detail-journey.css">{% endblock %}
+
+{% block content %}
+<!-- HERO -->
+<section class="page-hero page-hero--image">
+  {% if journey.hero_image %}<img class="page-hero__bg" src="{{ journey.hero_image }}" sizes="100vw" alt="{{ journey.hero_image_alt }}" loading="eager" fetchpriority="high">{% endif %}
+  <div class="page-hero__inner container">
+    <span class="kicker">{% if journey.way %}{{ journey.way.name }}{% else %}Journey{% endif %}{% if journey.location %} · {{ journey.location }}{% endif %}</span>
+    <h1>{{ journey.title }}</h1>
+    {% if journey.tagline %}<p>{{ journey.tagline }}</p>{% endif %}
+  </div>
+</section>
+
+{% if journey.facts | length %}
+<!-- FACTS -->
+<section class="facts">
+  <div class="container">
+    <div class="facts__grid">
+      {% for fact in journey.facts %}
+      <div class="fact"><span class="fact__label">{{ fact.label }}</span><span class="fact__value">{{ fact.value }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- OVERVIEW + ENQUIRY -->
+<section class="overview">
+  <div class="container">
+    <div class="overview__grid">
+      <div class="overview__body reveal">
+        {% if journey.overview_kicker %}<span class="kicker">{{ journey.overview_kicker }}</span>{% endif %}
+        {% if journey.overview_title %}<h2>{{ journey.overview_title }}</h2>{% endif %}
+        {{ journey.overview_body|safe }}
+      </div>
+      <aside class="enquiry reveal">
+        {% if journey.price_from %}
+        <span class="enquiry__from">From</span>
+        <div class="enquiry__price">{{ journey.price_currency }}{{ journey.price_from|intcomma }}</div>
+        <div class="enquiry__per">{{ journey.price_per }}</div>
+        {% endif %}
+        {% if journey.highlights | length %}
+        <ul class="enquiry__list">
+          {% for item in journey.highlights %}<li>{{ item }}</li>{% endfor %}
+        </ul>
+        {% endif %}
+        <a href="/contact/" class="btn btn--solid-green">Enquire About Dates</a>
+        <p class="enquiry__note">A real person replies within a day or two.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+{% if journey.itinerary_days | length %}
+<!-- ITINERARY -->
+<section class="itinerary">
+  <div class="container">
+    <div class="itinerary__head reveal">
+      <span class="kicker">Day by Day</span>
+      <h2>How the journey unfolds.</h2>
+    </div>
+    {% for day in journey.itinerary_days %}
+    <details class="day"{% if loop.first %} open{% endif %}>
+      <summary><span class="day__num">{{ day.days_label }}</span><span class="day__title">{{ day.title }}</span><span class="day__sign">+</span></summary>
+      <div class="day__body"><p>{{ day.body }}</p></div>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if journey.gallery | length %}
+<!-- GALLERY -->
+<section class="gallery">
+  <div class="container">
+    <div class="gallery__grid">
+      {% for img in journey.gallery %}
+      <a href="#" class="reveal-fade"><img src="{{ img.image }}" alt="{{ img.alt }}" loading="lazy"></a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if journey.whats_included | length or journey.not_included | length %}
+<!-- INCLUDES -->
+<section class="includes">
+  <div class="container">
+    <div class="includes__grid">
+      <div class="includes__col includes__yes reveal">
+        <h3>{{ journey.included_title }}</h3>
+        <ul>
+          {% for item in journey.whats_included %}
+          <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3.5 3.5L13 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="includes__col includes__no reveal">
+        <h3>{{ journey.not_included_title }}</h3>
+        <ul>
+          {% for item in journey.not_included %}
+          <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="container">
+    <span class="kicker">{{ journey.cta_kicker }}</span>
+    {% if journey.cta_title %}<h2>{{ journey.cta_title }}</h2>{% endif %}
+    {% if journey.cta_body %}<p>{{ journey.cta_body }}</p>{% endif %}
+    <a href="/contact/" class="btn btn--outline-green">Enquire About This Journey</a>
+  </div>
+</section>
+{% endblock %}

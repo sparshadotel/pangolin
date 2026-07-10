@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_shared_facts",
+  "info": {
+    "displayName": "Fact",
+    "icon": "bulletList",
+    "description": "A label/value pair — facts bar entries and journey-card meta chips."
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true,
+      "maxLength": 120
+    },
+    "value": {
+      "type": "string",
+      "required": true,
+      "maxLength": 200
+    }
+  }
+}
